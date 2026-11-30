@@ -1,0 +1,87 @@
+{
+  "guest_info": {
+    "name": "Eirik Davy Gislason",
+    "title": "Master Certified Negotiation Expert",
+    "company": "Brown Harris Stevens",
+    "production_level": "Top 1% producer",
+    "specialty": "Collaborative negotiation, value proposition, and persuasion",
+    "location": "New York City"
+  },
+  "main_topics": [
+    "Collaborative negotiation strategies",
+    "Value proposition in real estate",
+    "Skills-based market adaptation",
+    "Role of coaching in real estate",
+    "Importance of understanding client needs"
+  ],
+  "problems_addressed": [
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Agents not effectively negotiating deals",
+      "solution_summary": "Understand the other party's needs and integrate them into your negotiation strategy to create a win-win situation.",
+      "timestamp": "15:30"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Agents feeling demotivated in a tough market",
+      "solution_summary": "Focus on improving skills and doing more of what you love to stay motivated.",
+      "timestamp": "21:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode provides strategies for improving negotiation skills, which can help intermediate agents close more deals.",
+      "key_takeaway": "Tailor your negotiation approach to the specific needs and decision-making styles of your clients."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode discusses advanced negotiation techniques and the importance of value proposition.",
+      "key_takeaway": "Developing a strong value proposition and negotiation strategy can differentiate you in a competitive market."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "19:11",
+      "end_timestamp": "20:05",
+      "quote": "If I can identify what the other side wants and needs and identify ways to exchange things of lesser value to me to get things of greater value to me from the other side and do that strategically, I can actually make that pie bigger.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a clear strategy for negotiation that can be immediately applied.",
+      "suggested_hook": "Want to win more in negotiations? Here's a strategy that could change the game."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Identify and integrate the other party's needs into your negotiation strategy.",
+      "context": "Use this tactic to create win-win situations and increase the value of the deal.",
+      "timestamp": "18:30"
+    },
+    {
+      "tactic": "Role-play negotiation scenarios to improve your skills.",
+      "context": "Practice with a partner to prepare for real-life negotiations.",
+      "timestamp": "46:00"
+    }
+  ],
+  "quotable_insights": [
+    "Acting is reacting, and in real estate, it's about reading people and reacting to them effectively."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "course",
+      "name": "Certified Negotiation Expert (CNE)",
+      "context": "Recommended for agents to improve negotiation skills and differentiate themselves in the market."
+    },
+    {
+      "type": "book",
+      "name": "Getting to Yes",
+      "context": "Referenced for its SAM model in negotiation strategies."
+    }
+  ],
+  "episode_summary": "In this episode, Eirik Gislason discusses the importance of collaborative negotiation and understanding client needs to improve real estate transactions. He emphasizes the value of role-playing and tailored negotiation strategies to enhance success rates. The conversation also highlights the benefits of obtaining a Certified Negotiation Expert designation to stand out in a competitive market.",
+  "_metadata": {
+    "source_file": "2023-07-28_item6696_Eirik-Gislason",
+    "analyzed_at": "2026-11-30T13:29:37.524222",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}
