@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Chris Linsell",
+    "title": "Chief Marketing Officer",
+    "company": "The Mitten Group",
+    "production_level": "Two-time Inman Marketing All-Star",
+    "specialty": "AI and future of real estate business",
+    "location": "Traverse City, Michigan"
+  },
+  "main_topics": [
+    "Importance of company culture in real estate",
+    "Impact of leadership behavior on business",
+    "Changes in real estate agent production requirements",
+    "Strategies for effective client follow-up",
+    "Market trends and predictions for 2027"
+  ],
+  "problems_addressed": [
+    {
+      "category": "client_management",
+      "specific_problem": "Agents not staying in touch with past clients",
+      "solution_summary": "Use specific, non-salesy reasons to reach out to past clients, such as driving by their house and thinking of them.",
+      "timestamp": "34:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Key person risk in brokerages",
+      "solution_summary": "Diversify business reliance away from single mega producers to prevent business collapse.",
+      "timestamp": "14:00"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Casual agents losing ground in the market",
+      "solution_summary": "Focus on consistent lead generation and client follow-up to capture business from exiting agents.",
+      "timestamp": "24:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode discusses strategies for improving client follow-up and lead generation.",
+      "key_takeaway": "Consistent, value-driven communication with your sphere can significantly increase your business."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode highlights market opportunities for growth as casual agents exit the industry.",
+      "key_takeaway": "Position yourself to capture new business by being proactive and maintaining strong client relationships."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "34:00",
+      "end_timestamp": "35:00",
+      "quote": "I drove by your house and was just thinking about you. How's the house?",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a simple, actionable script for agents to reconnect with past clients.",
+      "suggested_hook": "Struggling to reconnect with past clients? Here's a script that works every time."
+    },
+    {
+      "timestamp": "14:00",
+      "end_timestamp": "15:00",
+      "quote": "If your brokerage suffers from key person risk, this needs to be alleviated immediately.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the reliance on single mega producers in brokerages.",
+      "suggested_hook": "Is your brokerage at risk of collapse? Here's why diversification is crucial."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use non-salesy reasons to call past clients",
+      "context": "Mention driving by their house or a recent market activity near them.",
+      "timestamp": "34:00"
+    },
+    {
+      "tactic": "Revisit saved searches for past clients",
+      "context": "Use them to identify potential new leads or referrals.",
+      "timestamp": "39:00"
+    }
+  ],
+  "quotable_insights": [
+    "If you make people a lot of money, you can basically do whatever you want.",
+    "The future of this company is much more stable with Jensen Wong here, despite the baggage."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "Story Brand by Donald Miller",
+      "context": "Recommended for improving marketing and communication strategies."
+    }
+  ],
+  "episode_summary": "This episode explores the importance of company culture and leadership behavior in real estate, with insights into how agents can effectively maintain client relationships and capitalize on market changes. Chris Linsell shares actionable strategies for client follow-up and discusses the implications of recent industry shifts, such as Compass's new production requirements.",
+  "_metadata": {
+    "source_file": "2026-11-30_item9110_Chris-Linsell",
+    "analyzed_at": "2026-12-01T20:55:53.266822",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

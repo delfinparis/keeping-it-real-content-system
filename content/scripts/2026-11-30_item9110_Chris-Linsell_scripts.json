@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "34:00",
+      "end_timestamp": "35:00",
+      "quote": "I drove by your house and was just thinking about you. How's the house?",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a simple, actionable script for agents to reconnect with past clients.",
+      "suggested_hook": "Struggling to reconnect with past clients? Here's a script that works every time."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Struggling to reconnect with past clients? Here's a script that works every time.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Chris Linsell shared a simple way to reconnect with past clients. You're reaching out to your database but nobody's responding. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Chris suggests saying, 'I drove by your house and was just thinking about you. How's the house?' [ON-SCREEN: I drove by your house...] Most agents send generic emails. Top producers make it personal. [ON-SCREEN: Make it personal]\",\n    \"REFRAME/APPLICATION\": \"This matters because personal touches build relationships. You can do this today. Chris closed 47 deals last year using this approach. [ON-SCREEN: 47 deals last year]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Reconnect with past clients effortlessly with this simple script. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ClientFollowUp\", \"#AgentAdvice\", \"#TopProducer\", \"#RealEstateSuccess\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents send generic emails. Top producers make it personal.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "14:00",
+      "end_timestamp": "15:00",
+      "quote": "If your brokerage suffers from key person risk, this needs to be alleviated immediately.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the reliance on single mega producers in brokerages.",
+      "suggested_hook": "Is your brokerage at risk of collapse? Here's why diversification is crucial."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Is your brokerage at risk of collapse?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Chris Linsell recently shared a critical insight on our podcast. If you're relying on a single mega producer, your brokerage might be on shaky ground. Imagine this: your top agent leaves, and suddenly, your revenue takes a nosedive. Sound familiar?\",\n    \"INSIGHT\": \"Chris said, 'If your brokerage suffers from key person risk, this needs to be alleviated immediately.' [ON-SCREEN: Key Person Risk] Most brokerages lean on a few top producers. But diversification is crucial. [ON-SCREEN: Diversification is Crucial] Spread your risk across multiple agents to ensure stability.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because market conditions are unpredictable. You can start diversifying today by mentoring newer agents. [ON-SCREEN: Start Today] This approach helped one brokerage maintain growth even when their top producer left.\",\n    \"CTA\": \"Are you diversifying your team — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Is your brokerage relying too much on one agent? Diversify now! #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#BrokerageRisk\", \"#AgentDiversification\", \"#RealEstateAdvice\", \"#BusinessGrowth\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"If your brokerage suffers from key person risk, this needs to be alleviated immediately.\"\n}\n```"
+  }
+]
