@@ -177,11 +177,11 @@ bullet('', 'When the Cooke Report started. "20 years" implies about 2006. Don\'t
 h3('Episode')
 bullet('The Core Topic: ', 'Explaining the market instead of selling it: how a local market report built a family brokerage, and how any agent can start one.')
 bullet('Overasked questions to avoid: ', '"What\'s it like working with your mom?" (HousingWire covered the warm version). "Is now a good time to buy?" (market-update drift). "How did you get started?" (she was five).')
-bullet('The "I\'ve interviewed hundreds" moment: ', 'Q10 only. "I\'ve interviewed hundreds of agents, and almost all of them say they send a market update. Almost none can tell me who read it."')
+bullet('The "I\'ve interviewed hundreds" moment: ', 'Q9 only. "I\'ve interviewed hundreds of agents, and almost all of them say they send a market update. Almost none can tell me who read it."')
 bullet('Live stream title: ', LIVE_TITLE + ' (' + str(len(LIVE_TITLE)) + ' characters)')
-bullet('Watch out for: ', 'Rapid Fire RF2. Her worst advice, "Your job is to SELL. Nothing else matters," IS the episode. Say "Love it, and we\'re coming back to that." Q2 is the callback. RF4 (day-to-day) will probably spend the winery. That\'s fine. Let it go.')
+bullet('Watch out for: ', 'Rapid Fire RF2. Her worst advice, "Your job is to SELL. Nothing else matters," IS the episode. Say "Love it, and we\'re coming back to that." Q1 is the callback. RF4 (day-to-day) will probably spend the winery. That\'s fine. Let it go.')
 bullet('Drift guard: ', 'She loves macro data. If it turns into a national economy lecture, say "Bring it down to one Durham seller. What do you tell them?"')
-bullet('Story bank (from her intake): ', 'House with zero records (Q11). Dumpster fire that wrecked insurance and lending (Q11 follow-up). Wrong house with a sign AND a lockbox (release valve after Q12). The bong with the helicopter parent (only if the room is loose).')
+bullet('Story bank (from her intake): ', 'Wrong house with a sign AND a lockbox (scripted Story Break before Block 4). House with zero records (Q10). Dumpster fire that wrecked insurance and lending (Q10 follow-up). The bong with the helicopter parent (only if the room is loose).')
 rich([('ASK THE SHORT VERSION.  COUNT TO THREE BEFORE YOU RESPOND.', True)], space=4)
 
 doc.add_page_break()
@@ -192,13 +192,13 @@ doc.add_page_break()
 h1('2. Episode Framework')
 h2('2A. Title Options')
 table(['#', 'Title', 'Why it works'], [
-    ['1', 'Her Worst Advice Ever: "Your Job Is to Sell." Allison Zimmerman on What Works Instead', 'Her own words, a contradiction, guest name. Opens the gap: then what is the job?'],
-    ['2', 'One Market Report, 20 Years, a Family Brokerage (Allison Zimmerman)', 'Number plus specific claim. Searchable for "real estate market report."'],
-    ['3', 'How to Write a Local Market Report Clients Actually Read (Allison Zimmerman, Cooke Residential)', 'Pure how-to search query. Weakest hook, best long-tail.'],
+    ['1', 'The Worst Advice Every Agent Gets: "Your Job Is to Sell" (Allison Zimmerman)', 'Her quote, but the listener\'s problem. Guest name. Opens the gap: then what is the job?'],
+    ['2', 'Her Worst Advice Ever: "Your Job Is to Sell." What Allison Zimmerman Does Instead', 'Same quote, guest as the hero. The A/B against #1.'],
+    ['3', 'How to Write a Local Market Report Clients Actually Read (Allison Zimmerman)', 'Pure how-to search query. Weakest hook, best long-tail.'],
 ], widths=[0.3, 3.9, 2.6])
 
 h2('2B. Cold Open Hook')
-p('"Allison Zimmerman says the worst advice she ever got was this: your job is to sell, and nothing else matters. Her family has spent close to 20 years doing the opposite, explaining the market to people instead of selling to them, and it built a business she now runs. We\'re going to talk about that today. Stay tuned."', italic=True)
+p('"Allison Zimmerman says the worst advice she ever got was this: your job is to sell, and nothing else matters. Her family\'s firm has spent almost 20 years ignoring it, and what they do instead is something any agent can start this week. We\'re going to talk about that today. Stay tuned."', italic=True)
 
 h2('2B-2. Guest Intro (read after the cold open)')
 p('Use the firm name she picks pre-show.', italic=True)
@@ -207,7 +207,7 @@ rich([('Longer (show notes): ', True), ('Allison C. Zimmerman is the broker in c
 
 h2('2C. Episode Arc')
 rich([('Core Topic: ', True), ('Explaining the market instead of selling it: how a local market report built a family brokerage, and how any agent can start one this quarter.', False)])
-rich([('Why this topic: ', True), ('It\'s the one thing she has that most agents don\'t (a 20-year publishing habit), it\'s copyable by the largest audience segment, and her own worst-advice answer sets it up. The succession story is great but it\'s a broker-owner topic and HousingWire already told it, so it\'s Block 4, not the episode.', False)])
+rich([('Why this topic: ', True), ('It\'s the one thing she has that most agents don\'t (a 20-year publishing habit), it\'s copyable by the largest audience segment, and her own worst-advice answer sets it up. The succession story is great but it\'s a broker-owner topic and HousingWire already told it, so it\'s Block 4, not the episode. The lockbox story runs as a 60-second Story Break before Block 4.', False)])
 table(['Block', 'Angle', 'Ends on'], [
     ['1', 'Explaining, not selling', 'The one number to learn by Friday'],
     ['2', 'How the report gets made', 'A one-page report with no budget'],
@@ -221,7 +221,7 @@ doc.add_page_break()
 # 3. INTERVIEW QUESTIONS
 # =====================================================================
 h1('3. Interview Questions')
-p('Questions are numbered 1 to 15 across all blocks, so you can call one out by number.', italic=True)
+p('Questions are numbered 1 to 14 across all blocks, plus one scripted Story Break, so you can call one out by number.', italic=True)
 
 h2('Rapid Fire (0:00-2:00, read as written, no follow-ups)')
 for i, rq in enumerate([
@@ -236,30 +236,24 @@ p('Say "Love it" or "Great answer" and move on. After RF2 ("your job is to SELL"
 # ---------------- BLOCK 1
 h2('Block 1: Explaining, Not Selling (2:00-12:00)')
 p('Audience note: individual agents who feel like salespeople and hate it. This block gives them a different job description.', italic=True)
-p('Arc: the report, the callback, the method, the one number.', italic=True)
+p('Arc: the callback, the report, the one number.', italic=True)
 
-q(1, "Your family has put out The Cooke Report for close to 20 years. Most agents' market update is a screenshot of a chart on Instagram. Why did your family decide to write an actual report?",
-  'Who was the first edition for, and how many people got it?',
-  'The origin of the habit and what it was meant to do (win listings, keep the sphere, prove expertise). Sets the stakes for the whole episode.',
-  'Individual agents, broker-owners',
-  short="Close to 20 years of a market report. Why write one at all?")
-
-q(2, "At the top you said the worst advice you ever got was \"Your job is to sell, nothing else matters.\" Who told you that, and if your job isn't to sell, what is it?",
+q(1, "A minute ago you said the worst advice you ever got was \"Your job is to sell, nothing else matters.\" Who told you that, and if your job isn't to sell, what is it?",
   'Give me the job description in one sentence.',
   'Her real philosophy in her own words. This is the clip that names the episode.',
   'All segments',
   short="Your worst advice was \"your job is to sell.\" So what's the job?",
-  note='The callback from RF2. Don\'t skip it even if Q1 runs long.')
+  note='The callback from RF2. Go straight here from Rapid Fire while the line is still in the air.')
 
-q(3, "Your bio says understanding a market starts with the economic trends that shape it. When a buyer sits down with you, what do you explain that most agents skip?",
-  'Give me a real example from this year.',
-  'The specific economic story she tells clients (jobs, inventory, rates, new construction) and how she keeps it short.',
-  'Individual agents, new agents',
-  short="What do you explain to buyers that most agents skip?")
+q(2, "Your family has put out The Cooke Report for close to 20 years. Most agents' market update is a screenshot of a chart on Instagram. Why did your family decide to write an actual report?",
+  'Who was the first edition for, and how many people got it?',
+  'The origin of the habit and what it was meant to do (win listings, keep the sphere, prove expertise). Sets the stakes for the episode.',
+  'Individual agents, broker-owners',
+  short="Close to 20 years of a market report. Why write one at all?")
 
-q(4, "An agent's never explained the economy to a client in their life. What's the one number they should be able to explain by Friday?",
-  'Where do they find it, and what do they say about it?',
-  'One metric (months of inventory, days on market, list-to-sale ratio) plus where to pull it. Sets up the homework.',
+q(3, "An agent's never explained the economy to a client in their life. What's the one number they should be able to explain by Friday?",
+  'Where do they find it, and what do they say about it to a buyer?',
+  'One metric (months of inventory, days on market, list-to-sale ratio), where to pull it, and the one sentence she says about it. Sets up the homework.',
   'Individual agents, new agents',
   short="One number every agent should be able to explain by Friday?")
 
@@ -270,27 +264,27 @@ h2('Block 2: How the Report Gets Made (12:00-22:00)')
 p('Audience note: agents and team leads who want a repeatable piece of marketing that isn\'t a postcard.', italic=True)
 p('Arc: the process, the cost, the miss, the first page.', italic=True)
 
-q(5, "Walk me through one edition. Where does the data come from, who writes it, how long does it take, and who gets it?",
+q(4, "Walk me through one edition. Where does the data come from, who writes it, how long does it take, and who gets it?",
   'Is it printed, emailed, or both? How many copies?',
   'The real system: Triangle MLS pulls, county breakdowns, Issuu, print copies at the Durham office, the list it goes to. Push for hours and headcount.',
   'Individual agents, team leaders',
   short="Walk me through one edition, from data to doorstep.")
 
-q(6, "What does it cost you per edition, in dollars and in hours?",
+q(5, "What does it cost you per edition, in dollars and in hours?",
   'Rough number is fine. Hundreds or thousands?',
   'A real number. Don\'t accept "it\'s worth it." Agents need to know if they can afford this.',
   'Individual agents, broker-owners',
   short="What does an edition cost you, dollars and hours?",
   permission="Tell me if this is none of my business, but")
 
-q(7, "You've been putting predictions in print for almost 20 years. What's one you got wrong, and what happened when clients read it?",
+q(6, "You've been putting predictions in print for almost 20 years. What's one you got wrong, and what happened when clients read it?",
   'Did anyone call you on it?',
   'A real miss and how she handled it. Credibility for the whole idea: being wrong in public didn\'t kill the business.',
   'All segments',
   short="What's a call you got wrong in print?",
   permission="Do you mind if I ask about a miss?")
 
-q(8, "An agent wants to start their own version this quarter. No designer, no budget. One page. What goes on it?",
+q(7, "An agent wants to start their own version this quarter. No designer, no budget. One page. What goes on it?",
   'Give me the three sections, in order.',
   'A copyable template (one neighborhood, three numbers, a short "what this means for you"). The screenshot moment.',
   'Individual agents, new agents',
@@ -299,57 +293,63 @@ q(8, "An agent wants to start their own version this quarter. No designer, no bu
 bridge("So anybody can make the report. The harder part is using it across the table from a seller who doesn't want to hear it, and your market is giving you that conversation right now.")
 
 # ---------------- BLOCK 3
-h2('Block 3: Data in the Room, Right Now (22:00-32:00)')
+h2('Block 3: Data in the Room, Right Now (22:00-31:00)')
 p('Audience note: listing agents having tough pricing conversations in a slower market.', italic=True)
 p('Arc: the market now, the skeptic, the missing data, the exact words.', italic=True)
 
-q(9, "Your Q3 2026 report says the Triangle has steady prices, more inventory, and homes taking longer to sell. How is the pricing conversation with sellers different this fall than it was two years ago?",
+q(8, "Your Q3 2026 report says the Triangle has steady prices, more inventory, and homes taking longer to sell. How is the pricing conversation with sellers different this fall than it was two years ago?",
   'What does a seller push back on most right now?',
   'The current-moment beat with her real local numbers. Keep it to one market, hers.',
   'Individual agents, team leaders',
   short="Steady prices, more inventory, slower sales. How's the seller conversation different now?")
 
-q(10, "I've interviewed hundreds of agents, and almost all of them say they send a market update. Almost none can tell me who read it. There's an agent listening thinking, \"My clients don't read reports. They want me to sell the house.\" Answer that agent.",
+q(9, "I've interviewed hundreds of agents, and almost all of them say they send a market update. Almost none can tell me who read it. There's an agent listening thinking, \"My clients don't read reports. They want me to sell the house.\" Answer that agent.",
   'How do you know anyone reads yours?',
   'The objection said out loud. How the report actually turns into business: a listing call, a referral, a seller who shows up already convinced.',
   'Individual agents, broker-owners',
   short="\"My clients don't read reports.\" Answer that agent.")
 
-q(11, "You had a house with no records at all. The last thing on file said it was a trailer that burned down in the '70s, and it was a site-built home. You run on data. What do you do when the data doesn't exist?",
+q(10, "You had a house with no records at all. The last thing on file said it was a trailer that burned down in the '70s, and it was a site-built home. You run on data. What do you do when the data doesn't exist?",
   'How did you price it? How did it end?',
-  'Her method when MLS and public records fail, and a great story. If she has time, the dumpster fire that wrecked insurance and lending fits here as the follow-up: what the data never warns you about.',
+  'Her method when MLS and public records fail, and a great story. Follow-up if there\'s time: the dumpster fire that wrecked insurance and lending. What does the data never warn you about?',
   'Individual agents',
   short="The house with zero records. What do you do when there's no data?")
 
-q(12, "A seller says, \"My neighbor got 600, so I want 650.\" What are your exact words?",
+q(11, "A seller says, \"My neighbor got 600, so I want 650.\" What are your exact words?",
   'Say it like you\'d say it at the kitchen table.',
   'A script agents can steal, built on the report instead of an opinion. The do-it-tomorrow moment for Block 3.',
   'Individual agents, new agents',
-  short="\"My neighbor got 600, I want 650.\" Your exact words?",
-  note='Release valve if Block 3 feels heavy: "Tell me about the time you tried to get into the wrong house." (Sign and lockbox on the wrong house.)')
+  short="\"My neighbor got 600, I want 650.\" Your exact words?")
 
-bridge("So the report does the arguing for you. Last thing, because you're in the middle of something most agents never plan for: taking over the business.")
+bridge("So the report does the arguing for you. Before we get to the business side, I have to ask about the time you tried to break into the wrong house.")
+
+# ---------------- STORY BREAK
+h2('Story Break (31:00-32:00)')
+p('Sixty seconds. A laugh before the heaviest block, and a re-hook at the spot where attention usually dips. Don\'t follow up. Laugh, then read the bridge.', italic=True)
+rich([('SAY THIS: ', True), ('"Tell me about the house you tried to get into that wasn\'t even for sale."', True)], space=4)
+quoted('What happened:', 'The listing agent put the sign AND the lockbox on the wrong house. Let her tell it.')
+bridge("So even the best data can't save you from a lockbox on the wrong house. Last thing, because you're in the middle of something most agents never plan for: taking over the family business.")
 
 # ---------------- BLOCK 4
 h2('Block 4: The Hand-Off (32:00-40:00)')
 p('Audience note: broker-owners and team leads, but also every agent with a book of business and no plan for it.', italic=True)
 p('Arc: the plan, the hard year, the first step.', italic=True)
 
-q(13, "HousingWire wrote about you and your mom building a succession plan over two decades, and you said \"I think, in many ways, I've always succession planned.\" What does that look like on a Tuesday? Which decisions are yours now, and which are still hers?",
+q(12, "HousingWire wrote about you and your mom building a succession plan over two decades, and you said \"I think, in many ways, I've always succession planned.\" What does that look like on a Tuesday? Which decisions are yours now, and which are still hers?",
   'What\'s the last decision you two disagreed on?',
   'The real division of labor. Push past the warm version HousingWire printed to an actual disagreement.',
   'Broker-owners, team leaders',
   short="Which decisions are yours now, and which are still your mom's?",
   note='Her dad, Cecil, was part owner and passed away in June 2025. Don\'t bring it up. If she does, give it room: "What did he build that you still use?" Then count to three.')
 
-q(14, "In late 2023 you had an injury that kept you off your feet for almost six months. You came out of it and applied to Harvard, and you wrote that you'd been a \"big fish in a small pond.\" What did you realize you didn't know?",
+q(13, "In late 2023 you had an injury that kept you off your feet for almost six months. You came out of it and applied to Harvard, and you wrote that you'd been a \"big fish in a small pond.\" What did you realize you didn't know?",
   'What\'s one thing you changed in the business because of it?',
   'The vulnerable beat. Her honest self-assessment, and the line between local expertise and getting comfortable. Ties back to her best advice: always learning.',
   'All segments',
   short="Six months off your feet, then Harvard. What did you realize you didn't know?",
   permission="Tell me if this is too personal, but")
 
-q(15, "For the agent listening who has a book of business and no plan for what happens to it, what's step one this year?",
+q(14, "For the agent listening who has a book of business and no plan for what happens to it, what's step one this year?",
   'What happens to their clients if they don\'t do it?',
   'A concrete first step (write down who your clients go to, bring someone in early, overlap for years, not months). The perspective flip to the individual agent.',
   'Individual agents, broker-owners',
@@ -362,17 +362,18 @@ p('"Here\'s what I want you to do before the next episode. Pick one neighborhood
 rich([('Guest close: ', True), ('"Allison, where can people find you and read The Cooke Report?" (cookeresidential.com, Instagram @cookeresidential.) Ask pre-show if she\'ll let us link the current edition in the show notes. If the winery came up in RF4, let her plug it here.', False)])
 
 h3('If you\'re running long, cut these first')
-bullet('Q3 ', '(what you explain that agents skip). Q4 makes the same point more usefully.')
-bullet('Q11 ', '(the house with no records). Great story, but the block works without it. Save it for a clip if you have to cut.')
-bullet('Q7 ', '(a prediction you got wrong). Cut only if Q6 already got a real answer about risk.')
-bullet('Q15 ', '(step one of succession). Fold it into Q13 as the follow-up.')
+bullet('Q10 ', '(the house with no records). Great story, but Block 3 works without it, and the Story Break already gives you one story.')
+bullet('Q6 ', '(a prediction you got wrong). Cut only if Q5 already got a real answer.')
+bullet('Q14 ', '(step one of succession). Fold it into Q12 as the follow-up.')
+bullet('Q5 ', '(cost). Fold it into Q4: "and what does that cost you?"')
+p('The Story Break goes only after all four of these. It\'s 60 seconds and it\'s the likeliest clip.', italic=True)
 
 h3('Never cut')
-bullet('Q2 ', '(if your job isn\'t to sell, what is it). The callback that names the episode.')
-bullet('Q8 ', '(the one-page report). The thing people screenshot.')
-bullet('Q10 ', '("my clients don\'t read reports"). The objection said out loud.')
-bullet('Q12 ', '(the exact words for the overpriced seller). The script.')
-bullet('Q14 ', '(big fish, small pond). The only question that costs her something.')
+bullet('Q1 ', '(if your job isn\'t to sell, what is it). The callback that names the episode.')
+bullet('Q7 ', '(the one-page report). The thing people screenshot.')
+bullet('Q9 ', '("my clients don\'t read reports"). The objection said out loud.')
+bullet('Q11 ', '(the exact words for the overpriced seller). The script.')
+bullet('Q13 ', '(big fish, small pond). The only question that costs her something.')
 
 doc.add_page_break()
 
@@ -423,11 +424,11 @@ bullet('Podcasts: ', 'None found. This may be her first long-form audio intervie
 
 h2('4F. Their Own Words')
 table(['Quote', 'Where and when', 'Confidence', 'How D.J. uses it'], [
-    ['"Your job is to SELL. Nothing else matters." (worst advice)', 'Her intake form', 'Verbatim', 'Callback in Q2. Read it back word for word.'],
-    ['"You are always learning - even if you are learning how NOT to do it." (best advice)', 'Her intake form', 'Verbatim', 'Hold for Q14: "You said you\'re always learning. What did you learn how not to do?"'],
-    ['"I think, in many ways, I\'ve always succession planned."', 'HousingWire, Oct 2026', 'Verbatim', 'Opens Q13.'],
-    ['"For too long, I have been a \'big fish\' in a \'small pond.\'"', 'Harvard GSD page', 'Verbatim', 'Opens Q14.'],
-    ['Most certifications "cared more about a yearly fee than an advancement of true knowledge."', 'Harvard GSD page', 'Verbatim', 'Reserve. If Q14 runs short: "Which designations would you tell an agent to skip?"'],
+    ['"Your job is to SELL. Nothing else matters." (worst advice)', 'Her intake form', 'Verbatim', 'Callback in Q1. Read it back word for word.'],
+    ['"You are always learning - even if you are learning how NOT to do it." (best advice)', 'Her intake form', 'Verbatim', 'Hold for Q13: "You said you\'re always learning. What did you learn how not to do?"'],
+    ['"I think, in many ways, I\'ve always succession planned."', 'HousingWire, Oct 2026', 'Verbatim', 'Opens Q12.'],
+    ['"For too long, I have been a \'big fish\' in a \'small pond.\'"', 'Harvard GSD page', 'Verbatim', 'Opens Q13.'],
+    ['Most certifications "cared more about a yearly fee than an advancement of true knowledge."', 'Harvard GSD page', 'Verbatim', 'Reserve. If Q13 runs short: "Which designations would you tell an agent to skip?"'],
     ['"Do not answer questions the way you think others want to hear."', 'Harvard GSD page', 'Verbatim', 'Reserve. If she hedges anywhere: "You said not to answer the way people want to hear. So what\'s the real answer?"'],
 ], widths=[2.4, 1.4, 0.9, 2.1])
 
@@ -452,9 +453,9 @@ p('This doesn\'t have to match the published episode title. Pick that after the 
 
 h2('5B. Platform Descriptions')
 rich([('Facebook: ', True), ("Allison Zimmerman's worst advice ever was \"your job is to sell.\" Her family has spent almost 20 years explaining the market instead, and it built their brokerage. Drop your questions in the comments!", False)])
-rich([('Instagram: ', True), ("Your job isn't to sell. Allison Zimmerman explains what it is. #MarketReport #RealEstateMarketing #KeepingItReal", False)])
+rich([('Instagram: ', True), ("What's the worst real estate advice you ever got? Allison Zimmerman's was \"your job is to sell.\" Tell us yours. #MarketReport #RealEstateMarketing #KeepingItReal", False)])
 rich([('TikTok: ', True), ("Worst real estate advice ever: \"your job is to sell.\" #realtortips #realestate #marketupdate", False)])
-rich([('YouTube: ', True), ("How do you write a local real estate market report clients actually read? Allison Zimmerman, broker in charge of a family brokerage in North Carolina's Triangle, joins D.J. Paris on the Keeping It Real Podcast to share 20 years of The Cooke Report, how to talk pricing in a slower market, and how she's taking over the family business.", False)])
+rich([('YouTube: ', True), ("How do you write a local real estate market report clients actually read? Allison Zimmerman, broker in charge of a family brokerage in North Carolina's Triangle, joins D.J. Paris on the Keeping It Real Podcast to share how her family's 20-year market report built their business, how to talk pricing in a slower market, and how she's taking over the family business.", False)])
 rich([('LinkedIn: ', True), ("Allison Zimmerman co-owns a family brokerage in Raleigh-Durham that has published its own market report for almost 20 years. We talk about turning market data into business, pricing conversations in a slowing market, and a succession plan built over two decades.", False)])
 
 h2('5C. Hashtags')
@@ -469,9 +470,8 @@ h1('6. YouTube Chapter Markers')
 table(['Timestamp', 'Chapter'], [
     ['0:00', 'The Worst Real Estate Advice: "Your Job Is to Sell"'],
     ['[post-ads]', 'Rapid Fire: Best and Worst Advice'],
-    ['', 'Why a Family Brokerage Wrote a Market Report for 20 Years'],
     ['', 'If Your Job Isn\'t to Sell, What Is It?'],
-    ['', 'What to Explain to Buyers That Most Agents Skip'],
+    ['', 'Why a Family Brokerage Wrote a Market Report for 20 Years'],
     ['', 'The One Market Number Every Agent Should Know'],
     ['', 'How a Local Market Report Gets Made'],
     ['', 'What a Market Report Costs to Produce'],
@@ -480,7 +480,8 @@ table(['Timestamp', 'Chapter'], [
     ['', 'Pricing Conversations in a Slower Market'],
     ['', '"My Clients Don\'t Read Market Reports"'],
     ['', 'Selling a House With No Records'],
-    ['', 'What to Say When a Seller Wants Their Neighbor\'s Price Plus 10%'],
+    ['', 'What to Say When a Seller Wants $50K Over Their Neighbor'],
+    ['', 'The Wrong House With a Lockbox'],
     ['', 'Taking Over the Family Brokerage'],
     ['', 'Big Fish, Small Pond: Why She Went to Harvard'],
     ['', 'Step One of a Real Estate Succession Plan'],
@@ -496,65 +497,73 @@ h1('7. Stress Test, Council Review and EP Polish')
 h2('7A. Stress Test')
 table(['#', 'What broke', 'Fix applied'], [
     ['1', 'Firm name conflict: "Cooke Property Inc." (bio, Harvard) vs. "Cooke Residential" (site, HousingWire).', 'Pre-show check on the card. Intro uses Cooke Residential with a note to swap.'],
-    ['2', 'Rapid Fire RF2 spends her worst advice, which is the core topic.', 'Callback line on the card and Q2 built as the callback. Q2 on the never-cut list.'],
+    ['2', 'Rapid Fire RF2 spends her worst advice, which is the core topic.', 'Callback line on the card. Q1 is now the callback, asked right out of Rapid Fire.'],
     ['3', 'UNC archive and "oldest wine label" come only from her own bio.', 'Moved to "guest supplied." Kept out of the cold open, titles and intro.'],
-    ['4', 'Draft cold open tied the report to the 2008 crash. Not verified, and "20th year" points to about 2006.', 'Removed. Card warns not to link them unless she does.'],
-    ['5', 'Drift risk: macro economics lecture, or a general market update.', 'Drift guard line on the card. Q9 limited to her one market.'],
-    ['6', 'Q6 (cost) dodgeable with "it\'s worth every penny."', 'Follow-up asks hundreds or thousands. Producer guidance says don\'t accept "worth it."'],
-    ['7', 'Draft Q14 asked about her dad\'s death and her injury in one question. Two jobs, and grief can\'t be ambushed.', 'Dad moved to a producer note on Q13, only if she raises it. Q14 is the injury and Harvard, with a permission clause.'],
-    ['8', 'Gotcha risk on Q7 (a prediction she got wrong).', 'Permission clause added and framed as a credibility point, not a trap.'],
-    ['9', 'Overlap with HousingWire on the mother-daughter story.', 'Q13 asks for a real disagreement and the decision split, not "what\'s it like."'],
-    ['10', 'Runtime: 15 questions plus Rapid Fire is the ceiling for 43 minutes.', 'Cut list and never-cut list written.'],
+    ['4', 'First draft tied the report to the 2008 crash. Not verified, and "20th year" points to about 2006.', 'Removed. Card warns not to link them unless she does.'],
+    ['5', 'Drift risk: macro economics lecture, or a general market update.', 'Drift guard line on the card. Q8 limited to her one market.'],
+    ['6', 'Q5 (cost) dodgeable with "it\'s worth every penny."', 'Follow-up asks hundreds or thousands. Guidance says don\'t accept "worth it."'],
+    ['7', 'First draft asked about her dad\'s death and her injury in one question. Two jobs, and grief can\'t be ambushed.', 'Dad is a note on Q12, only if she raises it. Q13 is the injury and Harvard, with a permission clause.'],
+    ['8', 'Gotcha risk on Q6 (a prediction she got wrong).', 'Permission clause added and framed as a credibility point, not a trap.'],
+    ['9', 'Overlap with HousingWire on the mother-daughter story.', 'Q12 asks for a real disagreement and the decision split, not "what\'s it like."'],
+    ['10', 'Draft Q3 ("what do you explain that agents skip") and Q4 ("one number by Friday") asked the same thing.', 'Cut the weaker one. Block 1 is three questions.'],
+    ['11', 'A chapter title said "Plus 10%." $600K to $650K is about 8%.', 'Chapter now says "$50K Over Their Neighbor."'],
+    ['12', 'Runtime: 15 questions plus Rapid Fire was at the 43-minute ceiling with no room for a story.', 'Now 14 questions plus a 60-second Story Break. Cut list and never-cut list rewritten.'],
 ], widths=[0.3, 3.2, 3.3])
 
 h2('7B. Council Review')
-p('Convened: Hormozi, Miller, Chris Do, Eric Simon, Kane, MrBeast. Witnesses: Heath, Berger.', italic=True)
+p('Run as a separate pass on the finished draft. Convened: MrBeast, Hormozi, Eric Simon, Kane, Miller, Welsh, Youshaei, GaryVee. Witnesses: Heath, Berger. Goal: clips and reach.', italic=True)
 table(['Member', 'What they\'d change'], [
-    ['Alex Hormozi', '"Q8 and Q12 are the value. A template and a script. Make her say them out loud, word for word."'],
-    ['Donald Miller', '"The hero is the agent who hates feeling like a salesperson. Succession is a different movie. Keep it to one block."'],
-    ['Chris Do', '"Q14 is where she\'s human. Big fish, small pond is a confession. Don\'t rush it."'],
-    ['Eric Simon', '"The wrong-house lockbox story is the clip agents send each other. Don\'t let it get cut."'],
-    ['Brendan Kane', '"Your strongest title is her own quote. People click on the worst advice. Run Title 1."'],
-    ['MrBeast', '"Block 2 is process. Process sags. Q7, the miss, has to land in the middle of it."'],
+    ['MrBeast', '"Your Block 1 opened on an origin question right after Rapid Fire. That\'s a dip at minute two. Lead with the worst-advice callback while it\'s still hot."'],
+    ['Alex Hormozi', '"Q3 and Q4 were the same question, and Q4 was the better one. Kill Q3. And skip the stories. Spend the minutes on the template."'],
+    ['Eric Simon', '"The wrong-house lockbox is the one agents will send each other, and you buried it as a maybe. Guarantee it."'],
+    ['Brendan Kane', '"Her quote is the hook. Keep it in the title. But test two framings of it, not one."'],
+    ['Donald Miller', '"\'Her worst advice\' makes her the hero. Make it the advice every agent got. The listener is the hero."'],
+    ['Justin Welsh', '"Fine, add the story. But a numbered story break bends the block format. Don\'t make it a habit."'],
+    ['Jon Youshaei', '"Your chapter says plus 10%, and 600 to 650 isn\'t 10%. A wrong number in a headline gets corrected in the comments."'],
+    ['Gary Vaynerchuk', '"Instagram is the Facebook copy cut shorter. Instagram lives on comments. Ask them something."'],
 ], widths=[1.4, 5.4])
 
-table(['#', 'Title', 'Ingredient', 'Curiosity mechanism'], [
-    ['1', 'Her Worst Advice Ever: "Your Job Is to Sell." Allison Zimmerman on What Works Instead', 'Personality + insight', 'Huh (that\'s the advice everyone gets) before the aha (then what?)'],
-    ['2', 'One Market Report, 20 Years, a Family Brokerage (Allison Zimmerman)', 'Stat', 'How did one report build a company?'],
-    ['3', 'How to Write a Local Market Report Clients Actually Read (Allison Zimmerman, Cooke Residential)', 'Insight', 'Answers a question agents already search'],
-], widths=[0.3, 3.4, 0.9, 2.2])
-p('Recommended: #1 for the episode and the clips. Use #3 as the YouTube title if the goal is long-tail search.', italic=True)
+rich([('The disagreement: ', True), ('Hormozi wants the story minutes spent on the template. Eric wants the lockbox story guaranteed. The goal is clips and reach, so Berger rules for Eric: a funny "this is us" story is high-arousal and gives the sharing agent Social Currency. Decision: the lockbox becomes a scripted 60-second Story Break before Block 4, which also re-hooks the dip MrBeast flagged around minute 32. Cutting the old Q3 pays for the time, so Hormozi still gets his cut.', False)])
 
-rich([('Cold open (sharpened): ', True), ('Kept as written in 2B. It leads with her quote, holds back what the job actually is, and uses only verified facts.', False)])
+table(['#', 'Title', 'Ingredient', 'Curiosity mechanism'], [
+    ['1', 'The Worst Advice Every Agent Gets: "Your Job Is to Sell" (Allison Zimmerman)', 'Personality + insight', 'Huh (everyone got this advice) before the aha (so what\'s the job?)'],
+    ['2', 'Her Worst Advice Ever: "Your Job Is to Sell." What Allison Zimmerman Does Instead', 'Personality', 'Same gap, guest as the hero. The A/B variant.'],
+    ['3', 'How to Write a Local Market Report Clients Actually Read (Allison Zimmerman)', 'Insight', 'Answers a question agents already search'],
+], widths=[0.3, 3.4, 0.9, 2.2])
+p('Recommended: #1. Miller and Kane both get what they wanted: her quote stays, and the listener is the one who got the bad advice. Use #3 as the YouTube title only if the goal shifts to long-tail search.', italic=True)
+
+rich([('Cold open (sharpened): ', True), ('"Allison Zimmerman says the worst advice she ever got was this: your job is to sell, and nothing else matters. Her family\'s firm has spent almost 20 years ignoring it, and what they do instead is something any agent can start this week. We\'re going to talk about that today. Stay tuned."', False, True)])
+p('Heath: the first draft said "explaining the market instead," which answered Q1 before the ads. The new version holds the answer back.', italic=True)
 
 table(['Q#', 'Question', 'Berger emotion', 'Heath gap'], [
-    ['Q2', 'Your worst advice was "your job is to sell." So what\'s the job?', 'Excitement / mild anger', 'Everyone heard that advice. What\'s the replacement?'],
-    ['Q12', '"My neighbor got 600, I want 650." Your exact words?', 'Anxiety', 'Every listing agent has had this seller this month'],
-    ['Q11', 'The house with zero records', 'Amusement / awe', 'How do you sell a house that doesn\'t exist on paper?'],
-], widths=[0.5, 3.1, 1.3, 1.9])
+    ['Q1', 'Your worst advice was "your job is to sell." So what\'s the job?', 'Excitement / mild anger', 'Everyone heard that advice. What replaces it?'],
+    ['Story Break', 'The house you tried to get into that wasn\'t for sale', 'Amusement', 'How does a lockbox end up on the wrong house?'],
+    ['Q11', '"My neighbor got 600, I want 650." Your exact words?', 'Anxiety', 'Every listing agent has this seller this month'],
+], widths=[0.9, 2.9, 1.2, 1.8])
 
 table(['Platform', 'Verdict + fix'], [
     ['Facebook', 'Keep. Her quote does the work. Ends on the comment ask.'],
-    ['Instagram', 'Keep. Short.'],
+    ['Instagram', 'Fixed. Was the Facebook copy shortened. Now asks followers for their worst advice, which drives comments.'],
     ['TikTok', 'Keep. The quote works as a scroll stopper.'],
-    ['YouTube', 'Keep. "Market report," "real estate," guest name and the show name all appear.'],
+    ['YouTube', 'Fixed. "The Cooke Report" assumed people know it (Curse of Knowledge). Now "her family\'s 20-year market report."'],
     ['LinkedIn', 'Keep. Leads with the business, not the quote.'],
 ], widths=[1.2, 5.6])
 
-rich([('Arc fix: ', True), ('Block 2 is the most likely sag (process talk). Q7, the prediction she got wrong, sits between the cost question and the template to put tension in the middle of it.', False)])
-rich([('Why it should work: ', True), ('Heath: the cold open quotes the bad advice and holds the replacement until Q2. Berger: Q12 is a high-anxiety, high-recognition moment agents share with each other. MrBeast: every block ends on something to do, so there\'s a payoff every 10 minutes.', False)])
-rich([('The dissent: ', True), ('Eric Simon wants the funny stories up front as the cold open. Test it: cut the wrong-house lockbox story as a standalone Short and compare it to the Q2 clip after 7 days.', False)])
+rich([('Arc fix: ', True), ('Two sag points. Minute two: fixed by opening Block 1 on the callback instead of the origin question. Minute 32: fixed by the Story Break between the pricing script and the succession block.', False)])
+rich([('Why it should work: ', True), ('Heath: the cold open quotes the bad advice and holds the replacement until Q1. Berger: the lockbox story is high-arousal and easy to retell, and Q11 is the anxiety every listing agent is living this month. MrBeast: every block ends on something to do, and the two weakest minutes now have re-hooks.', False)])
+rich([('The dissent: ', True), ('Welsh still objects to the Story Break bending the block format. Test it: after this episode publishes, check YouTube audience retention at the Story Break timestamp. If retention holds or rises there, make a 60-second story break a standard slot. If it dips, go back to pure blocks.', False)])
 
 h2('7C. EP Polish (pass 3)')
 for line in [
-    'Made the core topic the market report, not the succession story, because it\'s the copyable part for the biggest audience and HousingWire already told the family story.',
-    'Built Q2 as the RF2 callback and added the callback line to the card.',
-    'Removed the 2008 crash link from the cold open because it wasn\'t verified.',
-    'Moved the UNC archive and the winery claim out of everything said as fact.',
-    'Split the grief and injury question. Her dad is now a note on Q13 only if she raises him.',
-    'Added permission clauses to Q6 (money), Q7 (a public miss) and Q14 (the injury) and nowhere else.',
-    'Turned her intake stories into a story bank on the card, with the no-records house as Q11 and the lockbox story as a release valve.',
-    'Made sure every short version is under 20 words and every block ends on an action.',
+    'Moved the worst-advice callback to Q1 so Block 1 opens on the episode\'s hottest line instead of an origin question.',
+    'Cut the old Q3 because it repeated the "one number by Friday" question.',
+    'Promoted the wrong-house lockbox story from a maybe to a scripted 60-second Story Break before Block 4, with its own bridge lines in and out.',
+    'Renumbered every question (now 1 to 14) and updated the card, 4F, the cut lists and the never-cut list to match.',
+    'Rewrote the cold open so it holds back what the firm does instead of selling.',
+    'Replaced Title 1 with a version where the listener got the bad advice, and kept the guest-as-hero version as the A/B.',
+    'Fixed the "Plus 10%" chapter math to "$50K Over Their Neighbor" and added a chapter for the lockbox story.',
+    'Rewrote the Instagram description as a comment prompt and removed "The Cooke Report" from the YouTube description.',
+    'Rewrote the cut list so the Story Break goes only after four other questions.',
 ]:
     bullet('', line)
 
