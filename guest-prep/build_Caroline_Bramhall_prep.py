@@ -126,8 +126,8 @@ def bridge(text):
 
 
 
-LIVE_TITLE = "Her Dad Said Skip Instagram. Caroline Bramhall Never Paid for a Lead"
-LIVE_BACKUP = "The Listing Video That Out-Pulls Zillow (Caroline Bramhall)"
+LIVE_TITLE = "Her Dad Said Skip Instagram. Her Listing Videos Proved Him Wrong | Caroline Bramhall"
+LIVE_BACKUP = "How to Make a Listing Video Sellers Want (Caroline Bramhall)"
 
 # =====================================================================
 # TITLE
@@ -179,7 +179,7 @@ bullet('The "I\'ve interviewed hundreds" moment: ', 'Q12 only. "I\'ve interviewe
 bullet('Live stream title: ', LIVE_TITLE + ' (' + str(len(LIVE_TITLE)) + ' characters)')
 bullet('Watch out for: ', 'RF2. Her worst advice (Dad said don\'t build on Instagram) IS the episode. Say "Love it, and we\'re coming back to that." Q1 is the callback. RF1 will spend "You can if you want to" and Mom\'s $300K condo story. Let both go. RF3 may be an AI tool. If it is, "Love it, we\'re coming back to that too." Block 4 picks it up.')
 bullet('Drift guard: ', 'Social media talk slides into "be authentic, post consistently." If it does: "Give me the exact listing. What did you shoot first?"')
-bullet('Story bank (from her intake): ', 'The cat in the ceiling in Tewksbury (scripted Story Break before Block 4). Turning on the lights for a dollar a house (guest intro, and a reserve laugh).')
+bullet('Story bank (from her intake): ', 'The cat in the ceiling in Tewksbury (scripted Story Break before Block 4). Turning on the lights for a dollar a house. The intro teases it. If she bites, let her tell it, including the line about negotiating a better comp structure. 30 seconds, then Q1.')
 rich([('ASK THE SHORT VERSION.  COUNT TO THREE BEFORE YOU RESPOND.', True)], space=4)
 
 doc.add_page_break()
@@ -190,17 +190,17 @@ doc.add_page_break()
 h1('2. Episode Framework')
 h2('2A. Title Options')
 table(['#', 'Title', 'Why it works'], [
-    ['1', 'Your Broker Says Skip Instagram. Caroline Bramhall Never Paid for a Lead.', 'The listener is the one getting the bad advice. Specific claim plus guest name. Opens the gap: so how?'],
-    ['2', 'Her Dad Told Her Not to Use Instagram. She Never Paid for a Lead. (Caroline Bramhall)', 'Same claim, the family story as the hook. The A/B against #1.'],
-    ['3', 'How to Make a Listing Video That Out-Pulls Zillow (Caroline Bramhall)', 'Pure how-to search. Weakest hook, best long-tail.'],
+    ['1', 'Her Dad Said Skip Instagram. Her Listing Videos Proved Him Wrong. (Caroline Bramhall)', 'Family conflict plus the core topic. Specific claim plus guest name. Opens the gap: what\'s in the videos?'],
+    ['2', 'Your Broker Says Skip Instagram. Caroline Bramhall Never Paid for a Lead.', 'The listener gets the bad advice. Lead-gen framing. The A/B against #1.'],
+    ['3', 'How to Make a Listing Video Sellers Actually Want (Caroline Bramhall)', 'Pure how-to search. Weakest hook, best long-tail.'],
 ], widths=[0.3, 3.9, 2.6])
-p('If she confirms the $60 million on air and explains how she counts it, swap it into #1 or #2 when you pick the published title. Not before.', italic=True)
+p('If she confirms the $60 million on air and explains how she counts it, you can test it in #2 at publish. Not before.', italic=True)
 
 h2('2B. Cold Open Hook')
-p('"Caroline Bramhall works at the brokerage her parents founded, and her dad told her not to build her business on Instagram. She did it anyway, and she says she has never paid for a lead or sent a single mailer. So which one of them was right? We\'re going to talk about that today. Stay tuned."', italic=True)
+p('"Caroline Bramhall works at the brokerage her parents founded, and her dad told her not to build her business on Instagram. She did it anyway, with listing videos that spend half their time on the local businesses down the street, and she says she has never paid for a lead. So what did she see that her dad didn\'t? We\'re going to talk about that today. Stay tuned."', italic=True)
 
 h2('2B-2. Guest Intro (read after the cold open)')
-rich([('Short (about 20 seconds): ', True), ('"Caroline Bramhall co-founded The Bramhall Team with her husband, Jared, at Churchill Properties, serving Boston, the North Shore and MetroWest. She\'s a second-generation Realtor who left an executive software sales career to sell real estate full time, and her career technically started as a kid, when her mom paid her a dollar a house to turn on the lights before showings."', False, True)])
+rich([('Short (about 20 seconds): ', True), ('"Caroline Bramhall co-founded The Bramhall Team with her husband, Jared, at Churchill Properties, serving Boston, the North Shore and MetroWest. She\'s a second-generation Realtor who left an executive software sales career to sell real estate full time, and she\'ll tell you her first real estate job paid a dollar a house."', False, True)])
 rich([('Longer (show notes): ', True), ('Caroline Bramhall co-founded and runs The Bramhall Team with her husband, Jared, at Churchill Properties in Massachusetts, serving Boston, the North Shore and MetroWest. A second-generation Realtor and North Shore native, she left a corporate software sales career to go full time in real estate and built her business on Instagram, using listing videos that feature local businesses to give sellers more exposure. She was named to Boston Agent Magazine\'s 2026 Who\'s Who in Boston Real Estate.', False)])
 
 h2('2C. Episode Arc')
@@ -236,7 +236,7 @@ h2('Block 1: The Bet Against Dad (2:00-11:00)')
 p('Audience note: agents who\'ve been told social media isn\'t real lead gen by someone they respect. Which is most of them.', italic=True)
 p('Arc: the callback, the leap, the brokerage, the safe test.', italic=True)
 
-q(1, "A minute ago you said the worst advice you ever got came from your dad: don't make Instagram your main lead source. He's been in this business a long time and your parents founded the brokerage you work at. Why did you ignore him?",
+q(1, "A minute ago you said the worst advice you ever got came from your dad: don't make Instagram your main lead source. And your parents founded the brokerage you work at. Why did you ignore him?",
   'What did he say, exactly? And what did you see that he didn\'t?',
   'Her read on why the old guard dismisses Instagram, and what she saw that made her bet on it. The clip that names the episode.',
   'All segments',
@@ -244,13 +244,13 @@ q(1, "A minute ago you said the worst advice you ever got came from your dad: do
   note='The callback from RF2. Go straight here while the line is still in the air.')
 
 q(2, "You left an executive software sales job with great benefits, and you've said it was half your household income. That's a big leap to make on a strategy your own dad didn't believe in. What was the moment you decided to do it?",
-  'How long did you give yourself before it had to work?',
-  'The real risk, the deadline she set, and what the first months looked like. The vulnerable beat.',
+  'Was there a month you thought your dad might be right?',
+  'The real risk, the doubt, and what the first months looked like. The vulnerable beat. If she answers fast, count to three.',
   'Individual agents, new agents',
   short="You walked away from half your household income. What was the moment?",
   permission="Tell me if this is too personal, but")
 
-q(3, "So what does your dad say now? And has the brokerage changed how it markets because of what you did?",
+q(3, "So what does your dad say now? And has anything changed at Churchill because of what you did?",
   'Has anyone else at Churchill copied your approach?',
   'The payoff of the family story, and the broker-owner flip: what happens when a brokerage watches one team out-market the old playbook.',
   'Broker-owners, team leaders',
@@ -262,30 +262,30 @@ q(4, "There's an agent listening whose broker or mentor says Instagram is a wast
   'Individual agents, new agents',
   short="How does an agent test Instagram without betting the business?")
 
-bridge("So the bet paid off and you can test it small. Now I want to take one of your listing videos apart, piece by piece.")
+bridge("So the bet paid off and you can test it small. Now I want to take your listing videos apart, starting with the ones that blow up.")
 
 # ---------------- BLOCK 2
 h2('Block 2: Anatomy of a Listing Video (11:00-21:00)')
 p('Audience note: listing agents who post a slideshow of the MLS photos and wonder why nobody watches.', italic=True)
-p('Arc: the process, the local business, the 80K video, the shot list.', italic=True)
+p('Arc: the 80K video, the process, the local business, the shot list.', italic=True)
 
-q(5, "Walk me through one listing video, from the moment you get the listing to the moment it posts. Who films it, how long is it, what does it cost, and when does it go up?",
+q(5, "You've told us your listing videos usually get 20,000 to 80,000 views in the first day. What's the difference between the one that gets 80,000 and the one that gets 20,000?",
+  'Show me the first three seconds of the 80K one. What happens?',
+  'The hook, the house type, the price point, the caption. Don\'t accept "the algorithm." Then: "And one that flopped?"',
+  'Individual agents',
+  short="What separates the 80,000-view video from the 20,000 one?")
+
+q(6, "Walk me through one listing video, from the moment you get the listing to the moment it posts. Who films it, how long is it, what does it cost, and when does it go up?",
   'Phone or videographer? How many hours from shoot to post?',
   'The real system: who does the work, the cost per video, the length, posting timing relative to MLS. Push for hours and dollars.',
   'Individual agents, team leaders',
   short="Walk me through one listing video, from listing to post.")
 
-q(6, "You feature local businesses in your listing videos. A seller is paying you to sell their house. Why spend airtime on the coffee shop down the street?",
+q(7, "You feature local businesses in your listing videos. A seller is paying you to sell their house. Why spend airtime on the coffee shop down the street?",
   'Do the businesses share it? Has a business ever sent you a client?',
   'How the local feature sells the lifestyle, gets reshared by the business, and builds her own community brand. The mechanism behind the reach.',
   'Individual agents',
   short="Why put the coffee shop in a listing video?")
-
-q(7, "You've told us your listing videos usually get 20,000 to 80,000 views in the first day. What's the difference between the one that gets 80,000 and the one that gets 20,000?",
-  'Show me the first three seconds of the 80K one. What happens?',
-  'The hook, the house type, the price point, the caption. Don\'t accept "the algorithm." Then: "And one that flopped?"',
-  'Individual agents',
-  short="What separates the 80,000-view video from the 20,000 one?")
 
 q(8, "An agent has a listing going live next week and only a phone. Give me the shot list, in order.",
   'How long should it run?',
@@ -313,7 +313,7 @@ q(10, "You've told us Instagram has generated over $60 million in sales in about
   short="Help me say the $60 million right. How do you count it?",
   permission="So I get this right on air,")
 
-q(11, "The industry spent the last year fighting about who controls listing exposure: Zillow, Compass, private listings, Clear Cooperation. You built your own channel that out-pulls Zillow. Does that fight matter to you?",
+q(11, "The industry has spent the last couple of years fighting about who controls listing exposure: Zillow, Compass, private listings, Clear Cooperation. You built your own channel that out-pulls Zillow. Does that fight matter to you?",
   'Does a listing ever hit Instagram before the MLS?',
   'The current-moment take from someone who owns her audience. If she posts before MLS, let her explain her process. Don\'t argue policy.',
   'Individual agents, broker-owners',
@@ -368,14 +368,14 @@ q(16, "An agent wants to hand AI one task this week. Not a description. What sho
 # ---------------- CLOSE
 h2('The Close (40:00-43:00)')
 rich([('Homework (read verbatim): ', True)], space=2)
-p('"Here\'s what I want you to do before the next episode. Pull up your last listing on Zillow and write down how many views it got. Then pick one local business near your next listing, or near your own house, and shoot a 30-second phone video there. Post it and tag the business. In 24 hours, compare your views to that Zillow number. Not next month. This week."', italic=True)
+p('"Here\'s what I want you to do before the next episode. Find the view count on your most recent listing, wherever you can see it: Zillow, Realtor.com, your MLS stats. Then pick one local business near your next listing, or near your own house, and shoot a 30-second phone video there. Post it and tag the business. In 24 hours, compare your views to that number. Not next month. This week."', italic=True)
 rich([('Guest close: ', True), ('"Caroline, where can people follow you and see these videos?" (Instagram @carolinebramhall_realtor, bramhallteam.com.) Ask pre-show if she\'ll let us link one of her best listing videos in the show notes.', False)])
 
 h3('If you\'re running long, cut these first')
 bullet('Q11 ', '(the listing-exposure fight). Great for Byron-style newsjacking, but the block works without it.')
 bullet('Q15 ', '(what she took back from AI). Fold it into Q14 as the follow-up.')
 bullet('Q3 ', '(what Dad says now). Fold it into Q1: "And what does he say now?"')
-bullet('Q6 ', '(the coffee shop). Fold it into Q5 as the follow-up.')
+bullet('Q7 ', '(the coffee shop). Fold it into Q6 as the follow-up.')
 p('The Story Break goes only after all four. It\'s 60 seconds and the likeliest clip.', italic=True)
 
 h3('Never cut')
@@ -459,11 +459,11 @@ rich([('Backup: ', True), (LIVE_BACKUP + ' (' + str(len(LIVE_BACKUP)) + ' charac
 p('This doesn\'t have to match the published episode title. Pick that after the interview.', italic=True)
 
 h2('5B. Platform Descriptions')
-rich([('Facebook: ', True), ("Caroline Bramhall's dad told her not to build her business on Instagram. She did it anyway, and she's never paid for a lead. We're going live to find out how. Drop your questions in the comments!", False)])
+rich([('Facebook: ', True), ("Caroline Bramhall's dad told her not to build her business on Instagram. She did it anyway, and she says she's never paid for a lead. We're going live to find out how. Drop your questions in the comments!", False)])
 rich([('Instagram: ', True), ("Did anyone ever tell you Instagram isn't real lead gen? Caroline Bramhall's dad did. Tell us who told you. #RealEstateMarketing #ListingVideo #KeepingItReal", False)])
-rich([('TikTok: ', True), ("Her dad said skip Instagram. She never paid for a lead. #realtortips #realestate #listingvideo", False)])
+rich([('TikTok: ', True), ("Her dad said skip Instagram. She built her business on it. #realtortips #realestate #listingvideo", False)])
 rich([('YouTube: ', True), ("How do you make a real estate listing video that gets more views than Zillow? Caroline Bramhall of The Bramhall Team in Massachusetts joins D.J. Paris on the Keeping It Real Podcast to break down her listing videos, how Instagram DMs turn into showings, and how she uses AI as an assistant.", False)])
-rich([('LinkedIn: ', True), ("Caroline Bramhall left an executive software sales career and built a real estate business on Instagram with no paid leads. We talk about listing video as seller marketing, turning views into showings, and using AI for real work.", False)])
+rich([('LinkedIn: ', True), ("Caroline Bramhall left an executive software sales career and built a real estate business on Instagram listing videos instead of paid leads. We talk about listing video as seller marketing, turning views into showings, and using AI for real work.", False)])
 
 h2('5C. Hashtags')
 bullet('Universal: ', '#KeepingItReal #RealEstatePodcast #DJParis #RealtorLife #RealEstateAgent')
@@ -481,9 +481,9 @@ table(['Timestamp', 'Chapter'], [
     ['', 'Leaving a Software Sales Career for Real Estate'],
     ['', 'What Her Dad Says Now'],
     ['', 'How to Test Instagram Without Betting Your Business'],
+    ['', 'What Makes a Listing Video Get 80,000 Views'],
     ['', 'How a Real Estate Listing Video Gets Made'],
     ['', 'Why Feature Local Businesses in Listing Videos'],
-    ['', 'What Makes a Listing Video Get 80,000 Views'],
     ['', 'Phone-Only Listing Video Shot List'],
     ['', 'Turning Instagram DMs Into Showings'],
     ['', 'How to Track Business From Instagram'],
@@ -506,12 +506,12 @@ h1('7. Stress Test, Council Review and EP Polish')
 h2('7A. Stress Test')
 table(['#', 'What broke', 'Fix applied'], [
     ['1', 'Draft title #1 and the cold open led with "$60M in 2 years." Her intake only. RealTrends shows $23.05M for 2025 and Who\'s Who says $26M+.', 'Pulled from titles, cold open, live title and descriptions. Q10 asks how she counts it, with a permission clause. Note under 2A to swap it in only if she confirms on air.'],
-    ['2', 'Draft title #2 used "20x more views than Zillow." Also intake only.', 'Removed. Q7 has her say the view numbers herself ("you\'ve told us").'],
+    ['2', 'Draft title #2 used "20x more views than Zillow." Also intake only.', 'Removed. Q5 has her say the view numbers herself ("you\'ve told us").'],
     ['3', 'RF2 spends her worst advice (Dad and Instagram), which is the core topic. Draft Block 1 started on the lights-for-a-dollar story instead.', 'Callback on the card. Q1 is now the callback. Lights story moved to the guest intro.'],
     ['4', 'RF1 spends "You can if you want to" and the Mom story. RF3 may spend AI.', 'Card tells D.J. to let RF1 go and use the callback line on RF3. Q14 has a note to open from her RF3 tool.'],
     ['5', '"14 years in the industry" (Who\'s Who) vs licensed 2014 vs 11 years (Agent Pronto).', 'Card and intro say "licensed 2014, full time 2023." No year count on air.'],
     ['6', 'Draft Q4 ("advice for an agent afraid to leave their day job") drifted into career advice.', 'Replaced with the low-risk Instagram test, which stays on the core topic.'],
-    ['7', 'Draft Q7 ("a video that flopped") was dodgeable with "every video teaches you something."', 'Rewritten as the 80K vs 20K comparison, which forces specifics. The flop is the follow-up.'],
+    ['7', 'Draft Q7 ("a video that flopped") was dodgeable with "every video teaches you something."', 'Rewritten as the 80K vs 20K comparison, which forces specifics. The flop is the follow-up. Now Q5.'],
     ['8', 'Drift risk: generic "be authentic, post consistently" social media talk.', 'Drift guard line on the card.'],
     ['9', 'No current-moment question in the draft.', 'Added Q11 on the listing-exposure fight, with a note to keep D.J.\'s own Zillow v. MRED position out of it.'],
     ['10', 'Gotcha risk on Q10 ($60M) and Q11 (posting before MLS).', 'Q10 framed as "help me say it right." Q11 asks if the fight matters to her, with pre-MLS only as the follow-up.'],
@@ -519,60 +519,91 @@ table(['#', 'What broke', 'Fix applied'], [
 ], widths=[0.3, 3.2, 3.3])
 
 h2('7B. Council Review')
-p('Run as a separate pass on the pass 1 draft (titles leading with $60M and 20x, Block 1 on growing up, AI as a full block, cat story optional). Convened: MrBeast, Hormozi, Kane, Miller, Eric Simon, Byron Lazine, Chris Do, GaryVee. Witnesses: Heath, Berger. Goal: clips and reach.', italic=True)
+p('Two rounds. Round 1 ran on the pass 1 outline. Round 2 ran on the finished document, after D.J. asked whether the council had seen the full draft (it hadn\'t). The title, cold open, clip engine and scrub below are the round 2 results.', italic=True)
+
+h3('Round 1, on the pass 1 outline')
+p('Convened: MrBeast, Hormozi, Kane, Miller, Eric Simon, Byron Lazine, Chris Do, GaryVee. Witnesses: Heath, Berger. Goal: clips and reach.', italic=True)
 table(['Member', 'What they\'d change'], [
-    ['MrBeast', '"You opened Block 1 on turning on lights for a dollar. Cute, but it\'s an origin story at minute two. Her dad just said no to Instagram in rapid fire. Go there."'],
-    ['Alex Hormozi', '"Four questions about her life before a single system. Get to the listing video by minute 11. Cut the day-job question, it\'s a different episode."'],
-    ['Brendan Kane', '"$60M is a great stat hook. But it\'s her number, not a verified one, and your own rules say no. Use the claim you can stand on: never paid for a lead."'],
-    ['Donald Miller', '"\'The worst advice she ever got\' makes her the hero. Every agent has a broker telling them Instagram is a waste. Make it theirs."'],
-    ['Byron Lazine', '"She out-pulls Zillow on listing exposure in the year Zillow and Compass are suing over it, and you didn\'t ask. That\'s the take."'],
-    ['Eric Simon', '"A cat peeing from the ceiling, and the buyer is an exterminator who can\'t catch it. That\'s the share. Don\'t leave it as \'if time.\'"'],
-    ['Chris Do', '"Half the household income on a bet her own dad doubted. That\'s the honest beat. Give her the permission line."'],
-    ['Gary Vaynerchuk', '"The AI block is the 11th AI episode on this feed. And every live description leads with $60M. Make each platform its own thing, and make AI about real tasks."'],
+    ['MrBeast', '"You opened Block 1 on turning on lights for a dollar. Origin story at minute two. Her dad just said no to Instagram in rapid fire. Go there."'],
+    ['Alex Hormozi', '"Four questions about her life before a single system. Cut the day-job question, it\'s a different episode."'],
+    ['Brendan Kane', '"$60M is a great stat hook, but it\'s her number, not a verified one. Use a claim you can stand on."'],
+    ['Byron Lazine', '"She out-pulls Zillow on exposure in the years Zillow and Compass are suing over it, and you didn\'t ask."'],
+    ['Eric Simon', '"The cat in the ceiling is the share. Don\'t leave it as \'if time.\'"'],
+    ['Chris Do', '"Half the household income on a bet her dad doubted. Give her the permission line."'],
+    ['Gary Vaynerchuk', '"Every live description leads with $60M, and this is the 11th AI episode on the feed. Make AI about real tasks."'],
 ], widths=[1.4, 5.4])
+rich([('Round 1 disagreement: ', True), ('GaryVee and Hormozi wanted the AI block cut to one question. Chris Do argued to keep it because she asked for it and it\'s her first podcast. Decision: three questions, each asking for a real task or prompt, placed last, first to fold if long.', False)])
 
-rich([('The disagreement: ', True), ('GaryVee and Hormozi wanted the AI block cut to a single question: KIR has covered AI heavily and it pulls off the core topic. Chris Do argued for keeping it: she asked to talk about it, and her "assistant, not writer" line is a specific angle. The goal is clips and reach, but this is her first podcast and the guest relationship matters. Decision: keep Block 4 at three questions, make every one ask for a real task and the actual prompt, put it last, and put Q15 first in line to fold if the episode runs long.', False)])
+h3('Round 2, on the finished document')
+p('Convened: Miller, Kane, Heath (witness), MrBeast, Chris Do, Eric Simon, Byron Lazine, GaryVee, Berger (witness), Hormozi, Welsh. Goal: clips and reach, with the guest relationship close behind (first podcast).', italic=True)
+table(['Member', 'What they\'d change'], [
+    ['Donald Miller', '"Your core topic is the listing video for sellers. All three titles sell \'never paid for a lead.\' That\'s a different promise. Pick one."'],
+    ['Brendan Kane', '"The lead-gen title is a commodity. KIR already has Instagram lead-gen episodes. The family fight plus the listing video is the version only she has."'],
+    ['Heath (witness)', '"The cold open asks \'which one of them was right?\' after telling you she did it anyway and never paid for a lead. You answered it. Ask what she saw that he didn\'t."'],
+    ['MrBeast', '"Block 2 opens on \'walk me through one listing video.\' That\'s a four-minute monologue at minute 11. Open on 80K versus 20K. That\'s the hook."'],
+    ['Chris Do', '"Q2\'s follow-up asks for a deadline. Ask if there was a month she thought her dad was right. That\'s the honest answer."'],
+    ['Eric Simon', '"Your intro tells her dollar-a-house story for her. That\'s her joke. Tease it and let her land it."'],
+    ['Byron Lazine', '"\'The last year\' is wrong. Compass and Zillow have been at it since 2025. Say the last couple of years or someone in the comments will."'],
+    ['Gary Vaynerchuk', '"TikTok copy is good. \'She never paid for a lead\' as a flat fact is punchy."'],
+    ['Berger (witness)', '"Overruled on TikTok. It\'s her claim, and the house rule says don\'t state guest claims as fact. \'She built her business on it\' retells just as well."'],
+    ['Hormozi', '"Homework says pull Zillow views on your last listing. If it sold, a lot of agents can\'t see that. Make it any view count they can actually find."'],
+    ['Justin Welsh', '"Block 3 has five questions and every other block has three or four. Fine, as long as Q11 stays first on the cut list."'],
+], widths=[1.4, 5.4])
+rich([('Round 2 disagreement: ', True), ('Kane and Miller wanted the listing video in the title. Berger argued "never paid for a lead" is the more retellable sentence and gives the sharing agent Social Currency. Decision, tied to clips and reach: the title has to promise what the episode delivers, and a listener who clicks for lead gen gets 20 minutes of video production. Title #1 is now the family fight plus the listing videos. "Never paid for a lead" stays as the A/B in #2. Berger\'s point lives in the cold open, which keeps the claim.', False)])
 
+h3('Round 2 results')
 table(['#', 'Title', 'Ingredient', 'Curiosity mechanism'], [
-    ['1', 'Your Broker Says Skip Instagram. Caroline Bramhall Never Paid for a Lead.', 'Insight + personality', 'Huh (the advice you got) before the aha (so how did she do it?)'],
-    ['2', 'Her Dad Told Her Not to Use Instagram. She Never Paid for a Lead. (Caroline Bramhall)', 'Personality', 'Family conflict gap. Who was right? The A/B.'],
-    ['3', 'How to Make a Listing Video That Out-Pulls Zillow (Caroline Bramhall)', 'Insight', 'Answers a search agents already make'],
+    ['1', 'Her Dad Said Skip Instagram. Her Listing Videos Proved Him Wrong. (Caroline Bramhall)', 'Personality + concept', 'Family conflict, verdict given, method withheld: what\'s in the videos?'],
+    ['2', 'Your Broker Says Skip Instagram. Caroline Bramhall Never Paid for a Lead.', 'Insight + personality', 'The listener\'s own bad advice, then: how?'],
+    ['3', 'How to Make a Listing Video Sellers Actually Want (Caroline Bramhall)', 'Insight', 'Answers a search agents already make'],
 ], widths=[0.3, 3.4, 0.9, 2.2])
-p('Recommended: #1. The listener is the one getting bad advice (Miller), and it uses only a claim she owns (Kane). If Q10 confirms the $60M with a clear method, test "$60M" in #2 at publish.', italic=True)
+p('Recommended: #1. It\'s the only title that promises the episode\'s core topic, and "proved him wrong" is her own framing from the intake. Test #2 against it at publish. If she confirms the $60M on air, try it in #2.', italic=True)
 
-rich([('Cold open (sharpened): ', True), ('"Caroline Bramhall works at the brokerage her parents founded, and her dad told her not to build her business on Instagram. She did it anyway, and she says she has never paid for a lead or sent a single mailer. So which one of them was right? We\'re going to talk about that today. Stay tuned."', False, True)])
-p('Heath: the draft cold open handed over the result ($60M) in sentence one, so there was no gap. The new one opens a family argument and holds the answer.', italic=True)
+rich([('Cold open (sharpened): ', True), ('"Caroline Bramhall works at the brokerage her parents founded, and her dad told her not to build her business on Instagram. She did it anyway, with listing videos that spend half their time on the local businesses down the street, and she says she has never paid for a lead. So what did she see that her dad didn\'t? We\'re going to talk about that today. Stay tuned."', False, True)])
+p('Producer check: "half their time on the local businesses" is a guess at the ratio. Confirm pre-show or say "that feature the local businesses down the street."', italic=True)
 
 table(['Q#', 'Question', 'Berger emotion', 'Heath gap'], [
-    ['Q1', 'Your dad said don\'t build on Instagram. Why\'d you ignore him?', 'Excitement / mild defiance', 'The founder\'s daughter vs. the founder'],
+    ['Q5', 'What separates the 80,000-view video from the 20,000 one?', 'Awe + Practical Value', 'Same agent, same phone, 4x the views. Why?'],
+    ['Q12', '"My clients aren\'t on Instagram." Answer that agent.', 'Anger / anxiety', 'Every skeptic\'s excuse, answered by someone who proved it wrong'],
     ['Story Break', 'The cat in the ceiling', 'Amusement', 'How does a cat end up as part of a closing?'],
-    ['Q12', '"My clients aren\'t on Instagram." Answer that agent.', 'Anxiety / anger', 'Every skeptic\'s excuse, answered by someone who proved it wrong'],
 ], widths=[0.9, 2.9, 1.2, 1.8])
 
 table(['Platform', 'Verdict + fix'], [
-    ['Facebook', 'Fixed. Led with $60M. Now leads with the dad story and ends on the comment ask.'],
-    ['Instagram', 'Fixed. Was the Facebook copy cut down. Now asks who told them Instagram isn\'t lead gen, to drive comments.'],
-    ['TikTok', 'Fixed. Now one line with no number in it.'],
-    ['YouTube', 'Fixed. Rewritten around the search phrase "listing video that gets more views than Zillow."'],
-    ['LinkedIn', 'Fixed. Leads with the software sales career and no paid leads, which is the business angle.'],
+    ['Facebook', 'Fixed. "She\'s never paid for a lead" became "she says she\'s never paid for a lead."'],
+    ['Instagram', 'Keep. Asks who told them Instagram isn\'t lead gen, which drives comments.'],
+    ['TikTok', 'Fixed. "She never paid for a lead" became "She built her business on it."'],
+    ['YouTube', 'Keep. Built on the search phrase.'],
+    ['LinkedIn', 'Fixed. "No paid leads" became "Instagram listing videos instead of paid leads," so it says what the episode is about.'],
 ], widths=[1.2, 5.6])
 
-rich([('Arc fix: ', True), ('Two sag points. Minute two: the origin story replaced with the Dad callback. Minute 31: the cat story moved from "if time" to a fixed Story Break between the listing-pitch script and the AI block.', False)])
-rich([('Why it should work: ', True), ('Heath: the cold open sets up a father-daughter argument and holds the verdict for Q1. Berger: the cat story is high-arousal and retellable, and Q12 hands every Instagram-skipping agent\'s excuse back to them. MrBeast: each block ends on something to do with a phone this week.', False)])
-rich([('The dissent: ', True), ('Kane still wants $60M in the title and thinks a vague claim will lose the click. Test it: if she confirms the number on air, publish with title #2 using "$60M" and run #1 as the YouTube A/B thumbnail test. Compare click-through after 7 days.', False)])
+rich([('Arc fix: ', True), ('Minute 11. Block 2 opened on a process monologue. Now it opens on the 80K versus 20K question, and the walk-through follows once the listener wants it.', False)])
+rich([('Why it should work: ', True), ('Heath: the cold open now ends on a question the episode answers in Q1 and Block 2. Berger: Q5 hands the listener something to copy and a number to brag about, and the cat story is the retell. MrBeast: every block now opens on its sharpest question.', False)])
+rich([('The dissent: ', True), ('Hormozi still thinks Block 4 is the 11th AI episode and will sag. Test it: check YouTube retention at the Block 4 start. If the drop there is steeper than at the Story Break, cut AI blocks to one question on future episodes unless the guest has a tool nobody\'s covered.', False)])
 
 h2('7C. EP Polish (pass 3)')
+p('Two lists. The first is outline to first full draft. The second is the real pass 3 rewrite of the finished document after round 2.', italic=True)
+h3('Outline to first full draft')
 for line in [
     'Pulled every unverified number ($60M, 20x, 80K views) out of the titles, cold open, live title and live descriptions.',
-    'Rewrote the cold open around her dad\'s advice and held the answer back.',
-    'Replaced Block 1\'s origin-story opener with the RF2 callback and moved the lights-for-a-dollar story into the guest intro.',
+    'Replaced Block 1\'s origin-story opener with the RF2 callback.',
     'Cut the "afraid to leave your day job" question and replaced it with the low-risk Instagram test.',
     'Rewrote the flop question as the 80K vs 20K comparison, with the flop as the follow-up.',
-    'Added Q10 (how she counts the $60M) with a permission clause, and Q11 (the listing-exposure fight) with a note to keep D.J.\'s own position out.',
-    'Promoted the cat story from optional to a scripted 60-second Story Break in the same slot as the Allison Zimmerman episode, so the retention test has two data points.',
-    'Kept the AI block at three questions but rewrote each one to ask for a real task or the actual prompt.',
-    'Rewrote all five live descriptions so each one reads native to its platform.',
-    'Wrote the cut list and never-cut list and renumbered questions 1 to 16.',
+    'Added Q10 (how she counts the $60M) with a permission clause, and Q11 (the listing-exposure fight).',
+    'Made the cat story a scripted 60-second Story Break in the same slot as the Allison Zimmerman episode.',
+    'Rewrote each AI question to ask for a real task or the actual prompt.',
+]:
+    bullet('', line)
+h3('Pass 3 rewrite after round 2')
+for line in [
+    'Replaced Title #1 with "Her Dad Said Skip Instagram. Her Listing Videos Proved Him Wrong." and moved "Never Paid for a Lead" to #2. Changed the live stream title and backup to match.',
+    'Rewrote the cold open\'s last line from "which one of them was right?" to "what did she see that her dad didn\'t?" and added the local-business detail.',
+    'Moved the 80K vs 20K question to open Block 2 (now Q5). The walk-through is Q6 and the coffee shop is Q7. Updated the block arc, the bridge into Block 2, the cut list and the chapter order.',
+    'Took "he\'s been in this business a long time" out of Q1 and the assumption that her dad runs the brokerage out of Q3. Neither is verified.',
+    'Changed Q11 from "the last year" to "the last couple of years."',
+    'Changed Q2\'s follow-up to "Was there a month you thought your dad might be right?"',
+    'Rewrote the guest intro to tease the dollar-a-house story instead of telling it, and added it to the story bank with her punchline.',
+    'Rewrote the Facebook, TikTok and LinkedIn descriptions so no guest claim reads as verified fact.',
+    'Changed the homework to use any view count the agent can actually see, not just Zillow on a past listing.',
 ]:
     bullet('', line)
 
