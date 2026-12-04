@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Julia Boland",
+    "title": "Team Leader",
+    "company": "The Corcoran Group",
+    "production_level": "Top Producer",
+    "specialty": "Manhattan Real Estate",
+    "location": "New York City"
+  },
+  "main_topics": [
+    "Real estate market in New York City",
+    "Challenges of buying co-ops",
+    "Agent recruitment and training",
+    "Importance of community involvement",
+    "Strategies for winning listings"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Understanding the complexities of buying co-ops in NYC",
+      "solution_summary": "Educate clients on the financial and board approval processes unique to co-ops.",
+      "timestamp": "14:01"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Handling transaction wrinkles",
+      "solution_summary": "Focus on what clients need to resolve issues, whether emotional support or deal restructuring.",
+      "timestamp": "27:12"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Building a client base as a new agent",
+      "solution_summary": "Leverage team experience, focus on video marketing, and conduct open houses to understand the market.",
+      "timestamp": "20:26"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Julia shares insights on becoming a top producer in a competitive market like NYC.",
+      "key_takeaway": "Develop deep market knowledge and leverage team resources to grow your business."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Julia discusses strategies for recruiting and training new agents effectively.",
+      "key_takeaway": "Provide intensive training and allow agents to leverage team success for personal growth."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "10:01",
+      "end_timestamp": "10:45",
+      "quote": "I started off as a lowly assistant and worked my way up.",
+      "clip_type": "personal_story",
+      "why_clipworthy": "Inspires new agents by showing the potential for growth in real estate.",
+      "suggested_hook": "From assistant to top producer: Julia Boland's journey in real estate."
+    },
+    {
+      "timestamp": "27:12",
+      "end_timestamp": "27:45",
+      "quote": "Ask yourself, what do my clients need right now to get through this?",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Emphasizes client-focused problem-solving in transactions.",
+      "suggested_hook": "The key question every REALTOR should ask during a transaction hiccup."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Leverage team experience for new agents",
+      "context": "New agents can use the team's track record to build credibility.",
+      "timestamp": "20:26"
+    },
+    {
+      "tactic": "Use video marketing extensively",
+      "context": "Create consistent video content to capture market share.",
+      "timestamp": "20:43"
+    },
+    {
+      "tactic": "Conduct open houses to understand the market",
+      "context": "Gain firsthand knowledge of available properties and market conditions.",
+      "timestamp": "20:49"
+    }
+  ],
+  "quotable_insights": [
+    "Givers get. When I pivot to helping others, opportunities come my way.",
+    "Meet people where they are and understand what sellers need."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "CitySnap",
+      "context": "A resource for NYC agents to access comprehensive real estate data."
+    }
+  ],
+  "episode_summary": "Julia Boland shares her journey from fashion to real estate, highlighting the unique challenges of the NYC market, especially with co-ops. She emphasizes the importance of leveraging team experience, video marketing, and community involvement to succeed. Julia also provides insights into client management and winning listings by understanding and meeting client needs.",
+  "_metadata": {
+    "source_file": "2023-07-21_item6680_Julia-Boland",
+    "analyzed_at": "2026-12-04T05:24:12.517293",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

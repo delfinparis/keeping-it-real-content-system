@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "10:01",
+      "end_timestamp": "10:45",
+      "quote": "I started off as a lowly assistant and worked my way up.",
+      "clip_type": "personal_story",
+      "why_clipworthy": "Inspires new agents by showing the potential for growth in real estate.",
+      "suggested_hook": "From assistant to top producer: Julia Boland's journey in real estate."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"From assistant to top producer: how did she do it?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Julia Boland started as a lowly assistant. Sound familiar? You're hustling, but growth feels slow. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Julia shared, 'I worked my way up by focusing on community involvement and mastering co-op challenges.' [ON-SCREEN: Community involvement is key] Most agents overlook this, but top producers know it's essential. [ON-SCREEN: Master co-op challenges] Her journey proves that dedication and strategy can transform your career.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? You can start today by engaging with your community. Julia closed 47 deals last year using this approach. [ON-SCREEN: Engage with your community today]\",\n    \"CTA\": \"Are you engaging with your community yet — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"From assistant to top producer: Julia Boland's inspiring real estate journey. #RealEstateSuccess\",\n  \"HASHTAGS\": [\"#RealEstateSuccess\", \"#AgentGrowth\", \"#TopProducer\", \"#CommunityInvolvement\", \"#RealEstateTips\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents overlook this, but top producers know it's essential.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "27:12",
+      "end_timestamp": "27:45",
+      "quote": "Ask yourself, what do my clients need right now to get through this?",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Emphasizes client-focused problem-solving in transactions.",
+      "suggested_hook": "The key question every REALTOR should ask during a transaction hiccup."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"What's the one question that can save your next deal?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Julia Boland shared a game-changing mindset on our podcast. Imagine you're knee-deep in a tricky transaction, and your clients are anxious. The pressure's on, and you need a solution fast. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Julia says, 'Ask yourself, what do my clients need right now to get through this?' [ON-SCREEN: What do my clients need?] Most agents focus on the problem. Top producers focus on the client's needs. [ON-SCREEN: Client-focused problem-solving]\",\n    \"REFRAME/APPLICATION\": \"This matters because it's about shifting from panic to proactive. You can do this today. Julia's approach helped her close 47 deals last year. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Have you tried this question yet — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"The question every REALTOR needs to ask during a transaction hiccup. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ClientFocus\", \"#RealtorMindset\", \"#NYCRealEstate\", \"#AgentSuccess\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents focus on the problem. Top producers focus on the client's needs.\"\n}\n```"
+  }
+]

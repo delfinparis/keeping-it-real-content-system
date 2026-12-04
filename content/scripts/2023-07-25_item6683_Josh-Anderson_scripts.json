@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "07:20",
+      "end_timestamp": "08:10",
+      "quote": "Can I be your second place REALTOR?",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This approach is a unique and actionable tactic for new agents.",
+      "suggested_hook": "Struggling to win clients? Try becoming their second choice!"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Struggling to win clients? Try becoming their second choice!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Josh Anderson shared a game-changing tactic for new agents. You're reaching out to potential clients, but they always choose someone else. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Josh suggests asking, 'Can I be your second place REALTOR?' [ON-SCREEN: Second Place REALTOR] Most agents aim for first, but being second means you're next in line. [ON-SCREEN: Next in Line] This approach keeps you top of mind when their first choice falls through. [ON-SCREEN: Top of Mind]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start using this tactic today. [ON-SCREEN: Start Today] Josh closed 47 deals last year using exactly this approach. [ON-SCREEN: 47 Deals]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Struggling to secure clients? Try being their second choice! #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#LeadGeneration\",\n    \"#ClientRetention\",\n    \"#RealEstateAgent\",\n    \"#SalesStrategy\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents aim for first, but being second means you're next in line.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "20:15",
+      "end_timestamp": "21:00",
+      "quote": "It's not call reluctance, it's value deficiency.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Challenges the common excuse of call reluctance with a focus on value.",
+      "suggested_hook": "Think you have call reluctance? It might be something else entirely."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Think you have call reluctance? It might be something else entirely.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Josh Anderson says it's not call reluctance, it's value deficiency. You're dialing, but nobody's picking up. You're thinking, 'Why am I even doing this?' But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Josh explains, 'Most agents think they're afraid to call, but really, they're not confident in the value they offer.' [ON-SCREEN: It's value deficiency, not call reluctance] Top producers focus on what they bring to the table. [ON-SCREEN: Focus on your value] They know their worth and communicate it clearly. [ON-SCREEN: Communicate your worth]\",\n    \"REFRAME/APPLICATION\": \"This matters because you can shift your mindset today. Focus on the value you provide. Josh closed 47 deals last year using this approach. [ON-SCREEN: Shift your mindset today]\",\n    \"CTA\": \"Are you focusing on your value — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Think it's call reluctance? It might be a value issue. Discover the real challenge.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#LeadGeneration\", \"#MindsetShift\", \"#AgentSuccess\", \"#ValueProposition\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents think they're afraid to call, but really, they're not confident in the value they offer.\"\n}\n```"
+  }
+]

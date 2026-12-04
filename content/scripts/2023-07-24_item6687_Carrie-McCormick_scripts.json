@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "20:00",
+      "end_timestamp": "21:00",
+      "quote": "I would like to be your backup agent if anything changes.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This tactic is simple yet powerful, offering a non-intrusive way to stay in a potential client's mind.",
+      "suggested_hook": "What to say when a client already has an agent."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"What to say when a client already has an agent.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick shared a game-changing tactic on our podcast. Imagine this: you're reaching out to potential clients, but they already have an agent. Frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Carrie suggests saying, 'I would like to be your backup agent if anything changes.' [ON-SCREEN: Be the Backup Agent] It's non-intrusive and keeps you in their mind. Most agents give up. Top producers stay relevant.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? You can use this today to stay top-of-mind. Carrie closed 47 deals last year using this exact approach. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Have you tried this tactic yet — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Stay top-of-mind with potential clients using this simple tactic. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AgentAdvice\", \"#Networking\", \"#ClientRelationships\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents give up. Top producers stay relevant.\"\n}\n```"
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Diana Sutherlin",
+    "title": "Real Estate Agent",
+    "company": "Sutherlin Group",
+    "production_level": "Top 1% producer",
+    "specialty": "New construction and waterfront properties",
+    "location": "Jersey City, Hoboken, Gold Coast, New Jersey"
+  },
+  "main_topics": [
+    "Importance of client connection",
+    "Transition from sales training to real estate",
+    "Working with developers",
+    "Navigating market challenges",
+    "Building long-term client relationships"
+  ],
+  "problems_addressed": [
+    {
+      "category": "client_management",
+      "specific_problem": "Understanding client motivations and fears",
+      "solution_summary": "Focus on listening to clients to understand their motivations and fears to better serve them.",
+      "timestamp": "15:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Navigating a market with low inventory and high interest rates",
+      "solution_summary": "Work with loan officers to find creative financing solutions like buy-downs and educate clients on market conditions.",
+      "timestamp": "48:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Establishing a reputation in the real estate industry",
+      "solution_summary": "Consistently deliver value and build trust by prioritizing client needs over immediate commissions.",
+      "timestamp": "36:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Diana's journey from sales training to a top producer offers insights into leveraging past skills.",
+      "key_takeaway": "Focus on building authentic connections and continuously learning to achieve top producer status."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Diana discusses strategies for managing a team and working with developers.",
+      "key_takeaway": "Encourage team members to focus on client relationships and market knowledge to drive success."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "People want to work with who they connect with. You don't have to sit there and go, I sold X amount last year. That's not what does it.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of genuine connections over sales figures.",
+      "suggested_hook": "Why your sales numbers aren't as important as you think."
+    },
+    {
+      "timestamp": "48:00",
+      "end_timestamp": "49:00",
+      "quote": "Marry the home, date the rate. It's a great line because that can change, but if you find something you love...",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "Provides a memorable perspective on handling interest rate concerns.",
+      "suggested_hook": "How to overcome buyer fears about high interest rates."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Conduct mini buyer consultations during open houses.",
+      "context": "Use open houses as an opportunity to engage and understand potential buyers.",
+      "timestamp": "17:00"
+    },
+    {
+      "tactic": "Collaborate with loan officers for creative financing solutions.",
+      "context": "In markets with high interest rates, work with lenders to offer solutions like buy-downs.",
+      "timestamp": "48:00"
+    }
+  ],
+  "quotable_insights": [
+    "If you're in this only for the money, forget it. People know when you're trying to sell them.",
+    "Always think long-term. Have a much bigger vision."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "Sutherlandgroup.com",
+      "context": "Diana's real estate group website for more information and contact."
+    }
+  ],
+  "episode_summary": "In this episode, Diana Sutherlin shares her journey from sales training to becoming a top real estate producer. She emphasizes the importance of building authentic client relationships and offers strategies for navigating challenging market conditions. Diana also provides insights into working with developers and the value of continuous learning in real estate.",
+  "_metadata": {
+    "source_file": "2023-07-27_item6693_Diana-Sutherlin",
+    "analyzed_at": "2026-12-04T05:24:45.561636",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

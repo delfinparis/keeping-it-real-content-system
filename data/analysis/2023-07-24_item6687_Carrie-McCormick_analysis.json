@@ -1,0 +1,88 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Top Producer",
+    "company": "Carrie McCormick Real Estate Group, At Properties Christie's International",
+    "production_level": "Top 1% producer",
+    "specialty": "First-time home buyers, veteran investors, luxury properties, high-end developments",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Referrals and networking",
+    "Effective use of LinkedIn",
+    "In-person networking strategies",
+    "Handling existing client-agent relationships",
+    "Upcoming live property showcase"
+  ],
+  "problems_addressed": [
+    {
+      "category": "client_management",
+      "specific_problem": "Receiving irrelevant referrals that waste time",
+      "solution_summary": "Ensure referrals are beneficial by understanding both parties' needs before making introductions.",
+      "timestamp": "06:00"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Ineffective LinkedIn outreach",
+      "solution_summary": "Avoid copy-pasting messages; personalize outreach by understanding the recipient's needs.",
+      "timestamp": "11:00"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Losing potential clients to existing agents",
+      "solution_summary": "Offer to be the 'backup agent' if anything changes with their current agent.",
+      "timestamp": "20:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides strategies for effective networking and client management, crucial for scaling a real estate business.",
+      "key_takeaway": "Building genuine connections and offering value can lead to long-term business relationships."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "20:00",
+      "end_timestamp": "21:00",
+      "quote": "I would like to be your backup agent if anything changes.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This tactic is simple yet powerful, offering a non-intrusive way to stay in a potential client's mind.",
+      "suggested_hook": "What to say when a client already has an agent."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Offer to be a 'backup agent' for clients already working with another REALTOR.",
+      "context": "When a potential client is already committed to another agent.",
+      "timestamp": "20:00"
+    },
+    {
+      "tactic": "Conduct due diligence before making referrals to ensure they are mutually beneficial.",
+      "context": "When connecting two professionals for potential business opportunities.",
+      "timestamp": "06:00"
+    }
+  ],
+  "quotable_insights": [
+    "Every home has a story, and it's our job to tell it in a way that resonates with buyers."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended for real estate sales and marketing solutions."
+    },
+    {
+      "type": "tool",
+      "name": "Modwell",
+      "context": "Used for virtually renovating listings to show potential buyers the possibilities."
+    }
+  ],
+  "episode_summary": "In this episode, Carrie McCormick shares insights on effective networking and referral strategies, emphasizing the importance of personalized connections. She introduces the concept of being a 'backup agent' to maintain relationships with potential clients already committed to other REALTORS. The episode also teases an upcoming live property showcase to provide an inside look at high-end Chicago real estate.",
+  "_metadata": {
+    "source_file": "2023-07-24_item6687_Carrie-McCormick",
+    "analyzed_at": "2026-12-04T05:24:24.560811",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}
