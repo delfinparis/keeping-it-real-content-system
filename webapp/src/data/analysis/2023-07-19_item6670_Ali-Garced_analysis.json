@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Ali Garced",
+    "title": "Real Estate Agent",
+    "company": "Ali, the Agent brokerage with eXp",
+    "production_level": "Closed 55 transactions in her first two years",
+    "specialty": "Checklist systems and processes",
+    "location": "Not specified"
+  },
+  "main_topics": [
+    "Developing checklist systems for real estate transactions",
+    "Transitioning from military to real estate",
+    "Effective communication with clients and other agents",
+    "Strategies for winning offers in competitive markets",
+    "Tracking productivity and income"
+  ],
+  "problems_addressed": [
+    {
+      "category": "systems_operations",
+      "specific_problem": "Managing repetitive tasks and client inquiries",
+      "solution_summary": "Develop video series and checklists for FAQs to automate responses and save time.",
+      "timestamp": "10:03"
+    },
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Getting offers accepted in competitive markets",
+      "solution_summary": "Use escalation clauses, non-refundable earnest money, and personalized video messages to stand out.",
+      "timestamp": "28:01"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Building a recognizable and trustworthy brand",
+      "solution_summary": "Be authentic and consistent in communication, leveraging personal strengths and military background.",
+      "timestamp": "27:01"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Ali's success in closing 55 transactions in two years provides a roadmap for high achievers.",
+      "key_takeaway": "Systematizing processes and leveraging personal strengths can significantly boost productivity and success."
+    },
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents can learn how to structure their business from the start.",
+      "key_takeaway": "Implementing checklists and automating responses can help manage workload and improve client service."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "28:01",
+      "end_timestamp": "29:10",
+      "quote": "Offer non-refundable earnest money and use escalation clauses to get your offer accepted.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a specific, actionable tactic for winning offers.",
+      "suggested_hook": "Struggling to get your offers accepted? Try this unconventional tactic!"
+    },
+    {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "I don't answer phone calls. I send a text saying I'm with a client, can I help you via text?",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the norm of always answering calls, suggesting a more efficient communication method.",
+      "suggested_hook": "Think you have to answer every call? Think again!"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Create video series for FAQs",
+      "context": "To save time and provide consistent information to clients.",
+      "timestamp": "10:03"
+    },
+    {
+      "tactic": "Use non-refundable earnest money",
+      "context": "To show seriousness and stand out in competitive offers.",
+      "timestamp": "28:01"
+    },
+    {
+      "tactic": "Send video texts to listing agents",
+      "context": "To personalize communication and increase response rates.",
+      "timestamp": "35:01"
+    }
+  ],
+  "quotable_insights": [
+    "You answered my questions before I even knew I had them.",
+    "I don't answer phone calls unless it's an existing client under contract."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Trello",
+      "context": "Used for managing checklists and processes."
+    }
+  ],
+  "episode_summary": "Ali Garced shares her journey from military service to becoming a successful real estate agent, closing 55 transactions in her first two years. She emphasizes the importance of systematizing processes through checklists and video series to manage client interactions efficiently. Ali also provides tactical advice for getting offers accepted in competitive markets, highlighting the use of non-refundable earnest money and personalized communication.",
+  "_metadata": {
+    "source_file": "2023-07-19_item6670_Ali-Garced",
+    "analyzed_at": "2026-12-05T11:53:57.736244",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

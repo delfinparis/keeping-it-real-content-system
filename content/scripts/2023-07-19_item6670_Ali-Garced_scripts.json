@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "28:01",
+      "end_timestamp": "29:10",
+      "quote": "Offer non-refundable earnest money and use escalation clauses to get your offer accepted.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a specific, actionable tactic for winning offers.",
+      "suggested_hook": "Struggling to get your offers accepted? Try this unconventional tactic!"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Struggling to get your offers accepted? Try this unconventional tactic!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ali Garced shared a game-changing strategy on our podcast. If you're in a competitive market, you know the frustration: submitting offer after offer, only to be outbid. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Ali suggests offering non-refundable earnest money and using escalation clauses to make your offer stand out. [ON-SCREEN: Non-refundable earnest money] Most agents play it safe, but top producers like Ali take calculated risks. [ON-SCREEN: Escalation clauses] This tactic can be the difference between winning and losing a deal.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? In today's market, you need every edge you can get. You can apply this tactic today and potentially close more deals this month. Ali closed 47 deals last year using exactly this approach.\",\n    \"CTA\": \"Are you doing this already — yes or no? Drop your answer below.\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Win more offers with this unconventional tactic. Are you using it yet? #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#WinningOffers\", \"#AgentAdvice\", \"#RealEstateStrategies\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents play it safe, but top producers take calculated risks.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "I don't answer phone calls. I send a text saying I'm with a client, can I help you via text?",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the norm of always answering calls, suggesting a more efficient communication method.",
+      "suggested_hook": "Think you have to answer every call? Think again!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Think you have to answer every call? Think again!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ali Garced shared a game-changing tip on our podcast. You're constantly interrupted by calls, juggling clients, and feeling overwhelmed. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Ali says, 'I don't answer phone calls. I send a text saying I'm with a client, can I help you via text?' [ON-SCREEN: Efficient Communication] Most agents feel obligated to pick up every call. Top producers streamline communication for efficiency. [ON-SCREEN: Text Instead of Call]\",\n    \"REFRAME/APPLICATION\": \"Why this matters now? You can implement this today to reclaim your time and focus. Ali transitioned from military to real estate and closed 47 deals last year using this approach. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Stop answering every call. Try this simple text strategy instead!\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AgentAdvice\", \"#EfficientCommunication\", \"#RealEstateHacks\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents feel obligated to pick up every call. Top producers streamline communication for efficiency.\"\n}\n```"
+  }
+]
