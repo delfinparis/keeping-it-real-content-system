@@ -1,0 +1,82 @@
+{
+  "guest_info": {
+    "name": "Kim Rittberg",
+    "title": "Digital Video Expert and Marketing Strategist",
+    "company": null,
+    "production_level": null,
+    "specialty": "Video content creation and strategy",
+    "location": null
+  },
+  "main_topics": [
+    "Overcoming self-doubt in video creation",
+    "Strategic use of video for real estate agents",
+    "Building confidence on camera",
+    "Leveraging video for client engagement",
+    "Balancing personal and professional content"
+  ],
+  "problems_addressed": [
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Agents struggling with self-doubt and fear of being on camera",
+      "solution_summary": "Focus on speaking to your ideal client and practice regularly to build confidence.",
+      "timestamp": "06:01"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Agents not leveraging video effectively",
+      "solution_summary": "Develop a strategic approach to video content that aligns with business goals.",
+      "timestamp": "04:40"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode helps agents who are aware of video marketing but struggle to implement it effectively.",
+      "key_takeaway": "Start by addressing your ideal client's needs and practice to overcome camera shyness."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "09:03",
+      "end_timestamp": "09:45",
+      "quote": "When you're showing up to grow your real estate business, you are speaking only to your ideal clients.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It reframes the fear of judgment into a focus on client connection.",
+      "suggested_hook": "Are you letting fear hold you back from connecting with your ideal clients?"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Have someone sit behind the camera to make you more comfortable.",
+      "context": "When feeling awkward or stiff on camera.",
+      "timestamp": "14:24"
+    },
+    {
+      "tactic": "Balance your social media with two professional posts and one personal post.",
+      "context": "To maintain a professional image while showing authenticity.",
+      "timestamp": "17:44"
+    }
+  ],
+  "quotable_insights": [
+    "Video is the fastest and best way to grow your business."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "A technology partner for real estate agents to generate more business."
+    },
+    {
+      "type": "tool",
+      "name": "Modwell",
+      "context": "For virtually renovating listings to show potential buyers."
+    }
+  ],
+  "episode_summary": "In this episode, Kim Rittberg discusses how real estate agents can overcome self-doubt and leverage video content strategically to grow their business. She provides actionable tips on building confidence on camera, creating a balanced content strategy, and focusing on ideal clients to maximize engagement.",
+  "_metadata": {
+    "source_file": "2023-07-10_item6668_Kim-Rittberg",
+    "analyzed_at": "2026-12-08T14:27:07.775762",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

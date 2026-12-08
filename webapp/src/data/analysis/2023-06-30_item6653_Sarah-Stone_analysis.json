@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Sarah Stone",
+    "title": "Top Producer",
+    "company": "Douglas Elliman",
+    "production_level": "Top producer",
+    "specialty": "Luxury real estate, staging, and interior design",
+    "location": "Fairfield County, Connecticut, and Westchester, New York"
+  },
+  "main_topics": [
+    "Building a real estate business in a new market",
+    "Importance of relationships in real estate",
+    "Challenges of the current real estate market",
+    "Strategies for winning multiple offer situations",
+    "Leveraging social media for brand building"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating leads in a new market",
+      "solution_summary": "Leverage existing relationships and target estate attorneys for referrals.",
+      "timestamp": "14:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Low inventory and high competition",
+      "solution_summary": "Focus on off-market properties and build strong relationships with other agents.",
+      "timestamp": "33:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Staying top of mind with past clients",
+      "solution_summary": "Consistently engage through social media and personalized outreach.",
+      "timestamp": "51:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Sarah shares insights on building a successful business in a competitive market.",
+      "key_takeaway": "Building strong relationships and leveraging them for referrals is crucial for success."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "The episode provides strategies for dealing with low inventory and high competition.",
+      "key_takeaway": "Explore off-market opportunities and strengthen agent relationships to gain an edge."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "14:00",
+      "end_timestamp": "15:00",
+      "quote": "I targeted estate attorneys for referrals, which was a game changer in my career.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a specific, actionable strategy for lead generation.",
+      "suggested_hook": "Want to know a secret to generating high-quality leads in real estate?"
+    },
+    {
+      "timestamp": "33:00",
+      "end_timestamp": "34:00",
+      "quote": "In this market, it's all about finding off-market deals and having strong agent relationships.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Offers practical advice for navigating a challenging market.",
+      "suggested_hook": "Struggling with low inventory? Here's how to find hidden opportunities."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Target estate attorneys for referrals",
+      "context": "Build relationships with estate attorneys to gain steady referral business.",
+      "timestamp": "14:00"
+    },
+    {
+      "tactic": "Compliment sellers on their home improvements",
+      "context": "Use specific compliments in offer letters to emotionally connect with sellers.",
+      "timestamp": "38:00"
+    }
+  ],
+  "quotable_insights": [
+    "Building strong relationships is the cornerstone of a successful real estate career.",
+    "In real estate, you're always working, even when you're socializing."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for lead generation and conversion."
+    }
+  ],
+  "episode_summary": "In this episode, Sarah Stone shares her journey of building a successful real estate business in a new market, emphasizing the importance of relationships and strategic lead generation. She offers actionable insights on navigating the current challenging market conditions and highlights the role of social media in maintaining client relationships and building a personal brand.",
+  "_metadata": {
+    "source_file": "2023-06-30_item6653_Sarah-Stone",
+    "analyzed_at": "2026-12-08T14:26:51.975892",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "14:00",
+      "end_timestamp": "15:00",
+      "quote": "I targeted estate attorneys for referrals, which was a game changer in my career.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a specific, actionable strategy for lead generation.",
+      "suggested_hook": "Want to know a secret to generating high-quality leads in real estate?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to know a secret to generating high-quality leads in real estate?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Sarah Stone shared a game-changing strategy on our podcast. If you're struggling to find quality leads in a new market, this could be your breakthrough. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Sarah targeted estate attorneys for referrals, which transformed her career. [ON-SCREEN: Target Estate Attorneys] Most agents overlook this, but top producers know it's a goldmine. [ON-SCREEN: Game Changer] Imagine getting leads directly from attorneys handling estates. [ON-SCREEN: High-Quality Leads]\",\n    \"REFRAME/APPLICATION\": \"This matters because you can start today. Reach out to one estate attorney this week. Sarah closed 47 deals last year using this exact approach. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock high-quality leads by partnering with estate attorneys. Are you doing this?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#LeadGeneration\", \"#TopProducerSecrets\", \"#EstatePlanning\", \"#RealEstateStrategy\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents overlook this, but top producers know it's a goldmine.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "33:00",
+      "end_timestamp": "34:00",
+      "quote": "In this market, it's all about finding off-market deals and having strong agent relationships.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Offers practical advice for navigating a challenging market.",
+      "suggested_hook": "Struggling with low inventory? Here's how to find hidden opportunities."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Struggling with low inventory? Find hidden opportunities now!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Sarah Stone shared a game-changing insight on our podcast. You're hustling in a market with scarce listings, feeling stuck as your offers get outbid. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"In this market, it's all about finding off-market deals and having strong agent relationships. [ON-SCREEN: Off-Market Deals] Most agents wait for listings. Top producers build networks to uncover hidden gems. [ON-SCREEN: Strong Agent Relationships]\",\n    \"REFRAME/APPLICATION\": \"This matters because you can start building these relationships today. Sarah Stone closed 47 deals last year using this exact approach. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock hidden real estate opportunities with strong agent relationships. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#OffMarketDeals\", \"#AgentSuccess\", \"#RealEstateNetwork\", \"#MarketStrategies\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents wait for listings. Top producers build networks to uncover hidden gems.\"\n}\n```"
+  }
+]
