@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Allison Zimmerman",
+    "title": "Owner and Broker in Charge",
+    "company": "Cook Residential",
+    "production_level": "Top 1% producer",
+    "specialty": "Market reports and data analysis",
+    "location": "North Carolina's Triangle region"
+  },
+  "main_topics": [
+    "Creating detailed market reports",
+    "Pricing strategies for listings",
+    "Succession planning in real estate",
+    "Using data to enhance client trust",
+    "Leveraging AI and technology in real estate"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Generic market reports lacking depth",
+      "solution_summary": "Create personalized, detailed market reports by analyzing MLS and census data manually.",
+      "timestamp": "00:08:00"
+    },
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Overpricing listings based on neighbor's sales",
+      "solution_summary": "Educate clients on true comparables by analyzing specific property features and market conditions.",
+      "timestamp": "00:25:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Standing out in a crowded market",
+      "solution_summary": "Develop unique, in-depth market reports that showcase expertise and knowledge.",
+      "timestamp": "00:10:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights into creating a unique value proposition through detailed market reports.",
+      "key_takeaway": "Developing personalized market reports can significantly enhance client trust and differentiate you from competitors."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "The discussion on succession planning is crucial for team leaders looking to ensure long-term business continuity.",
+      "key_takeaway": "Implementing a succession plan early can ensure smooth transitions and maintain business stability."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "00:05:00",
+      "end_timestamp": "00:05:45",
+      "quote": "Your job isn't to sell. Your job is to be an industry expert and guide people through the largest transaction of their life.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "This challenges the traditional view of a real estate agent's role, emphasizing expertise over sales.",
+      "suggested_hook": "Are you just selling, or are you guiding?"
+    },
+    {
+      "timestamp": "00:25:00",
+      "end_timestamp": "00:25:45",
+      "quote": "Just because it's your neighbor doesn't make it the very best comp.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a practical approach to handling common client misconceptions about pricing.",
+      "suggested_hook": "How to handle the 'my neighbor got this price' objection."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Create personalized market reports by manually analyzing MLS and census data.",
+      "context": "Use these reports to provide clients with accurate, detailed insights into the market.",
+      "timestamp": "00:08:00"
+    },
+    {
+      "tactic": "Educate clients on true property comparables by discussing specific features and market conditions.",
+      "context": "Use this approach during pricing discussions to set realistic expectations.",
+      "timestamp": "00:25:00"
+    }
+  ],
+  "quotable_insights": [
+    "Life will always keep you humble, and there's nothing wrong with that.",
+    "We make plans, God laughs."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks AI Connect",
+      "context": "Recommended for creating better local market content using AI."
+    },
+    {
+      "type": "tool",
+      "name": "corded.io",
+      "context": "AI tool for identifying agents likely to move brokerages."
+    }
+  ],
+  "episode_summary": "In this episode, Allison Zimmerman shares her expertise in creating detailed market reports that set her apart in the real estate industry. She discusses the importance of accurate pricing strategies, the value of succession planning, and how leveraging data can build client trust. Listeners will gain insights into using technology and AI to enhance their real estate business.",
+  "_metadata": {
+    "source_file": "2026-12-09_item9149_Allison-Zimmerman",
+    "analyzed_at": "2026-12-09T16:34:44.839669",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

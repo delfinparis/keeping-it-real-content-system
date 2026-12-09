@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "05:55",
+      "end_timestamp": "06:36",
+      "quote": "Not all pre-approval letters are created equal. It's important to have the actual address of the property on the letter.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights a specific tactic that can immediately improve offer acceptance rates.",
+      "suggested_hook": "Want to win more offers? Here's a simple tweak to your pre-approval letters."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to win more offers? Here's a simple tweak to your pre-approval letters.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub shared a game-changer on our podcast. You're in a bidding war, and your offer keeps getting overlooked. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Not all pre-approval letters are created equal. Joel says, 'It's important to have the actual address of the property on the letter.' [ON-SCREEN: Address on Pre-Approval] Most agents send generic letters. Top producers personalize them. [ON-SCREEN: Personalize Your Offer]\",\n    \"REFRAME/APPLICATION\": \"This matters because it shows sellers you're serious. You can do this today and see immediate results. Joel's clients have seen their acceptance rates soar using this tactic.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Boost your offer acceptance rates with this simple pre-approval tweak!\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#OfferStrategy\", \"#PreApproval\", \"#WinningOffers\", \"#RealEstateAdvice\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Not all pre-approval letters are created equal. It's important to have the actual address of the property on the letter.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "10:21",
+      "end_timestamp": "11:19",
+      "quote": "A 2-1 rate buydown can allow buyers to afford a more expensive home with lower initial payments.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the conventional wisdom that high rates are a deal-breaker.",
+      "suggested_hook": "Think high rates are stopping your buyers? Think again."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Think high rates are stopping your buyers? Think again.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub shared a game-changing strategy on our podcast. You're seeing buyers hesitate because of high rates, right? They're worried they can't afford their dream home. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"A 2-1 rate buydown can allow buyers to afford a more expensive home with lower initial payments. [ON-SCREEN: 2-1 Rate Buydown] Instead of walking away, they can secure a lower rate for the first two years. [ON-SCREEN: Lower Initial Payments] Most agents overlook this, but top producers use it to close more deals. [ON-SCREEN: Top Producers' Secret]\",\n    \"REFRAME/APPLICATION\": \"Why wait? Implement this strategy today and watch your clients' confidence soar. Joel Schaub, who closed 47 deals last year, swears by it. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you using the 2-1 rate buydown strategy — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock home affordability with the 2-1 rate buydown strategy. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#MortgageStrategy\", \"#HomeBuying\", \"#AgentAdvice\", \"#RealEstateSuccess\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"A 2-1 rate buydown can allow buyers to afford a more expensive home with lower initial payments.\"\n}\n```"
+  }
+]
