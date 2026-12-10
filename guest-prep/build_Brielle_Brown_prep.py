@@ -160,30 +160,32 @@ h3('Who she is')
 bullet('Name: ', 'Brielle Brown. REALTOR at Agresti Real Estate, Erie, PA. PA license 347340 (Redfin, AgentPronto).')
 bullet('Market: ', 'Erie County: Girard, Edinboro, Millcreek, Fairview, McKean, Summit, City of Erie. Born and raised there. Says she recently added a Florida license for Southwest Florida (her bio, not verified).')
 bullet('Track record (third party): ', 'Redfin: 35 homes closed. AgentPronto: 34 transactions all-time. Both profiles look a year or more out of date. Don\'t say a number on air.')
-bullet('Awards: ', 'Two-time Erie\'s Choice Real Estate Agent finalist, 2020 and 2022 (her Redfin profile, self-reported).')
-bullet('School: ', 'Business marketing degree, PennWest Edinboro.')
-bullet('Started: ', 'At 22, right before COVID (her intake). Her sphere couldn\'t afford houses, so she paid for leads.')
-bullet('Team: ', 'Identical twin sister Shayla joined her team this year (her bio).')
+bullet('Background: ', 'Business marketing degree, PennWest Edinboro. Erie\'s Choice agent finalist 2020 and 2022 (self-reported). Started at 22, right before COVID, and paid lead referral platforms (her intake). Twin sister Shayla joined her team this year.')
 bullet('Preferral: ', 'preferralapp.com. Referral network and tracker for agents. Find an agent, send the referral, track it from Sent to Accepted to Under Contract to Closed, store your own agreement. Site says "No commissions taken. Ever." Waitlist is open. Founding members get 3 months free.')
-bullet('KIR connection: ', 'No prior appearance. No sponsor tie. Handles not found. Get her Instagram and the Preferral handle pre-show.')
-bullet('Guest type: ', 'C (founder of a tool) built on A (producing agent). One product question, in the Close.')
+bullet('Guest type: ', 'C (founder of a tool) built on A (producing agent). No prior KIR appearance. One product question, in the Close.')
+
+h3('Pre-show (5 minutes, before you hit record)')
+bullet('1. ', '"Roughly how many referrals have you sent and received?" If it\'s a handful, lean on Q5 to Q8 and Q16 (method) over Q2, Q9 and Q15 (her stories).')
+bullet('2. ', '"Do you have one referral that went badly, and have you ever had to chase a fee?" Q2, Q9 and Q15 each have a fallback if the answer is no.')
+bullet('3. ', 'Tell her Preferral gets its own segment at the end, with the waitlist. Guests who know their plug is coming stop pitching in every answer.')
+bullet('4. ', 'Get her Instagram and the Preferral handle. Ask when it goes live so you\'re not surprised on air.')
 
 h3('Do not state as verified (let her say it)')
 bullet('', 'Launch date. The site said "Targeting Fall 2026" and it\'s still a waitlist on Dec. 10. Don\'t mention fall. Ask only "When does it go live?"')
 bullet('', 'Price. The site appears to show a $9.97/month founding rate. We couldn\'t read it cleanly. Let her give the number.')
-bullet('', '"Other platforms take 25 to 35%." That\'s Preferral\'s marketing line. The common agent-to-agent fee is about 25% (The Close, 2026 guide).')
+bullet('', '"Other platforms take 25 to 35%." Preferral\'s line, not a verified number. The common agent-to-agent fee is about 25% (The Close).')
 bullet('', '"Multimillion-dollar producer," "more than six years," and the Florida license. Her bio. Say "you told us."')
 bullet('', 'The waitlist counter ("1,011 founding spots") and the "latest activity" ticker. Don\'t cite either.')
 
 h3('Episode')
 bullet('The Core Topic: ', 'What happens after you send a referral: how to vet the agent, track the client to closing, and become the agent other agents trust with theirs.')
-bullet('Overasked questions to avoid: ', 'No past podcasts found for her. But KIR has done a lot of past-client referral episodes. Skip "how do you get more referrals from your sphere." This episode is agent to agent only.')
+bullet('Overasked: ', 'None found for her. KIR has done plenty of past-client referral episodes, so skip "how do you get referrals from your sphere." Agent to agent only.')
 bullet('The "I\'ve interviewed hundreds" moment: ', 'Q14 only. "I\'ve interviewed hundreds of agents, and almost every one gets referrals from other agents. Do you know which markets yours come from?"')
 bullet('Live stream title: ', LIVE_TITLE + ' (' + str(len(LIVE_TITLE)) + ' characters)')
 bullet('Watch out for: ', 'RF2. Her worst advice ("don\'t pay for leads") sets up Block 4. Say "Love it, and we\'re coming back to that." Q13 is the callback, and it\'s on the never-cut list because you promised it. RF3 may be Preferral. If so: "Love it, we\'ll get to that at the end." RF4 may pull the twin story. If it doesn\'t, say "Wait, tell them the staircase story." 30 seconds, then Q1.')
-bullet('Drift guard: ', 'Two drifts. (1) Product demo, most likely in Block 3. If she starts describing the app: "Before Preferral existed, what did you use?" (2) Sphere and past-client referrals. Pull back: "Agent to agent, though. Another market."')
-bullet('Numbers, not stories: ', 'Q4, Q8, Q9 and Q10 each have a number in the follow-up. Don\'t accept the story in place of the number.')
-bullet('Story bank (her intake): ', 'Twin at the open house: buyers met Shayla downstairs, then Brielle upstairs. "How did you beat us up here?" She said "secret staircase." Sellers asleep at a showing, acting like they knew.')
+bullet('Drift guard: ', '(1) Product demo, most likely in Block 3: "Before Preferral existed, what did you use?" (2) Past-client referrals: "Agent to agent, though. Another market." (3) A paid-leads debate in Q13. Real Geeks is a sponsor. Keep it on what she learned, not which lead companies are good or bad.')
+bullet('Numbers, not stories: ', 'Q4, Q8, Q9 and Q10 each have a number in the follow-up. Don\'t accept a story instead.')
+bullet('Story bank: ', 'Twin at the open house ("How did you beat us up here?" "Secret staircase."). Sellers asleep at a showing, acting like they knew.')
 rich([('ASK THE SHORT VERSION.  COUNT TO THREE BEFORE YOU RESPOND.', True)], space=4)
 
 doc.add_page_break()
@@ -194,16 +196,16 @@ doc.add_page_break()
 h1('2. Episode Framework')
 h2('2A. Title Options')
 table(['#', 'Title', 'Why it works'], [
-    ['1', 'You Referred a Client for 25%. Do You Know If They Closed? (Brielle Brown)', 'Verified stat plus a question about the listener\'s own client. Recommended.'],
+    ['1', 'You\'re Owed 25% on That Referral. Do You Know Where It Stands? (Brielle Brown)', 'Verified stat plus a question about a deal the listener has open right now. Recommended.'],
     ['2', 'You Sent the Referral. Then What? Brielle Brown\'s System for Tracking It to Closing', 'Names the step nobody does. The live stream title and the A/B.'],
     ['3', 'Before You Refer a Client Out of State, Check What a Bio Can\'t Fake (Brielle Brown)', 'How-to search with a hidden-information gap.'],
 ], widths=[0.3, 3.9, 2.6])
 
 h2('2B. Cold Open Hook')
-p('"When you refer a client to another market, you hand over the most trusted relationship you have for about a 25% fee, and then most of us just wait and hope. Brielle Brown, an agent in Erie, Pennsylvania, stopped waiting, and what she does before and after the handoff is the part nobody taught you. We\'re going to talk about that today. Stay tuned."', italic=True)
+p('"When you refer a client to another market, you hand over the most trusted relationship you have, and then you wait and hope. Brielle Brown, an agent in Erie, Pennsylvania, stopped waiting, and what she does before and after the handoff is the part nobody taught you. We\'re going to talk about that today. Stay tuned."', italic=True)
 
 h2('2B-2. Guest Intro (read after the cold open)')
-rich([('Short (about 20 seconds): ', True), ('"Brielle Brown is a REALTOR with Agresti Real Estate in Erie County, Pennsylvania, and she tells us she\'s now licensed in Florida too. This year her identical twin sister Shayla joined her team. She\'s also the founder of Preferral, a platform for agents who send and receive referrals."', False, True)])
+rich([('Short (about 20 seconds): ', True), ('"Brielle Brown is a REALTOR with Agresti Real Estate in Erie County, Pennsylvania, and she recently added a Florida license too. This year her identical twin sister Shayla joined her team. She\'s also the founder of Preferral, a platform for agents who send and receive referrals."', False, True)])
 rich([('Longer (show notes): ', True), ('Brielle Brown is a REALTOR with Agresti Real Estate in Erie County, Pennsylvania, and says she recently added a Florida license to serve clients in Southwest Florida. She has a business marketing degree from PennWest Edinboro, and this year her identical twin sister, Shayla, joined her team. She\'s the founder of Preferral, a referral networking and tracking platform built for real estate agents.', False)])
 
 h2('2C. Episode Arc')
@@ -251,7 +253,8 @@ q(2, "What did that one cost you? The fee, the client, the relationship with tha
   'The real cost, in dollars if she\'ll share it, and the human moment of facing the client. The mistake question and the vulnerable beat.',
   'Individual agents',
   short="What did losing that one cost you? And what did you tell the client?",
-  permission="Tell me if this is too personal, but")
+  permission="Tell me if this is too personal, but",
+  note='Fallback if Q1 was a pattern, not one referral: "When a referral goes dark, what does it cost the agent who sent it?"')
 
 q(3, "Referral fees took heat this year. A consumer group report in February went after portal referral fees. Set the portals aside. When you refer a client, do you tell them a fee is coming out of their agent's side, and how do you say it?",
   'Yes or no: should every client be told?',
@@ -261,7 +264,7 @@ q(3, "Referral fees took heat this year. A consumer group report in February wen
   note='Source: Real Estate News, Feb. 24, 2026, on the Consumer Policy Center report. Zillow disputed it. Don\'t say more than that on air.')
 
 q(4, "Before you send the next referral, what do you now agree on with the receiving agent that you used to skip?",
-  'What percent, and how often do you expect an update? Give me the number.',
+  'What percent, and is it signed before you make the intro?',
   'The upfront terms: fee, agreement signed before the intro, update cadence. The do-it-tomorrow for Block 1.',
   'Individual agents, new agents',
   short="What do you agree on up front now that you used to skip?")
@@ -306,12 +309,12 @@ p('Audience note: agents with referral fees outstanding right now who don\'t kno
 p('Arc: the chase, the cadence, the line, the check-in text.', italic=True)
 
 q(9, "Have you ever had to chase a referral fee? What happened?",
-  'How much was it, and how many months did it take to get paid? Was there a signed agreement before the intro?',
+  'How much was it, and how many months did it take to get paid?',
   'The money failure and the lesson. Opens Block 3 on stakes instead of process.',
   'Individual agents, broker-owners',
   short="Have you ever had to chase a referral fee?",
   permission="Tell me if this one\'s touchy, but",
-  note='Perspective flip for broker-owners, ask after her answer: "Should that agreement go broker to broker, so the brokerage sees every referral?"')
+  note='If she says no: "Why not? What do you do that the agents who chase fees don\'t?" Perspective flip for broker-owners, after her answer: "Should that agreement go broker to broker, so the brokerage sees every referral?"')
 
 q(10, "Once you hand off the client, how do you keep track? Walk me through what you check and how often, from the intro to closing.",
   'How many days between check-ins? Give me the number.',
@@ -326,25 +329,25 @@ q(11, "Where\'s the line between checking in and micromanaging another agent\'s 
   'Individual agents',
   short="When does checking in turn into micromanaging?")
 
-q(12, "Pick one referral you have out right now. What text do you send that agent tomorrow morning to find out where it stands? Give me the actual words.",
+q(12, "Say you\'ve got a referral out and you haven\'t heard a word in a month. What do you text that agent tomorrow morning? Give me the actual words.",
   'And if they don\'t answer in a week?',
   'A copyable check-in text. The do-it-tomorrow for Block 3, and it sets up the homework.',
   'Individual agents, new agents',
-  short="One referral's out right now. What do you text that agent tomorrow?")
+  short="A month with no update. What do you text that agent tomorrow?")
 
-bridge("That\'s the sending side. Now flip it, because the agent who keeps the referrer in the loop is the one who gets the next client.")
+bridge("That\'s the sending side. You told us the agent who keeps the referrer in the loop is the one who gets the next client, so let\'s flip it.")
 
 # ---------------- BLOCK 4
 h2('Block 4: Being the Agent They Send To (29:00-38:00)')
 p('Audience note: agents who want more inbound referrals from agents in other markets.', italic=True)
 p('Arc: the callback, the markets, the partner she lost, the update.', italic=True)
 
-q(13, "You told us the worst advice you got was don\'t pay for leads, just work your sphere. At 22 you paid anyway. Were those referral-company leads, where someone takes a cut at closing? And what did that teach you about what the sending side wants?",
-  'What did you do with those clients that made them come back and send friends?',
+q(13, "You told us the worst advice you got was don\'t pay for leads, just work your sphere. At 22 you paid lead referral companies anyway, and they took a big piece of your commission. What did being on that receiving end teach you about what the sending side wants?",
+  'Preferral\'s site says other platforms take 25 to 35%. You paid that, and it built your sphere. Was it worth it?',
   'The contrarian take on paid leads, turned into what the receiving agent owes the referrer. The RF2 callback.',
   'New agents, individual agents',
   short="You paid for leads at 22. What did that teach you about receiving referrals?",
-  note='The RF2 callback. Go here first in Block 4. If RF2 gave a different answer, open with "You told us..." and read the 4F quote.')
+  note='The RF2 callback. Go here first in Block 4. If RF2 gave a different answer, open with "You told us..." and read the 4F quote. The follow-up is the real tension: she built her start on the platforms Preferral is pitched against. Ask it as curiosity, not a catch.')
 
 q(14, "I\'ve interviewed hundreds of agents, and almost every one gets referrals from other agents. Do you know which markets yours come from, and what percent of your business it is?",
   'You told us you added a Florida license. Was that about a referral market?',
@@ -357,14 +360,15 @@ q(15, "Tell me about a referral partner who stopped sending you clients. What di
   'The receiving-side failure: the missed update, the slow response, the client who felt dropped. The tension for Block 4.',
   'Individual agents',
   short="Who stopped sending you referrals, and why?",
-  permission="Do you mind if I ask about one that went sideways?")
+  permission="Do you mind if I ask about one that went sideways?",
+  note='Fallback if she has none: "What do you do so that never happens?"')
 
 q(16, "When a referred client goes under contract, what do you send the referring agent? Word for word.",
   'And at closing?',
   'The update that earns the next referral. The do-it-tomorrow for Block 4.',
   'Individual agents, new agents',
   short="Client goes under contract. What do you text the referrer?",
-  note='Her intake line sets this up: "Keep the referring agent in the loop is what earns you the next referral" (4F).')
+  note='Her intake line sets this up: "How you handle that move and keep the referring agent in the loop is what earns you the next referral." (4F)')
 
 # ---------------- CLOSE
 h2('The Close (38:00-43:00)')
@@ -389,7 +393,7 @@ h3('Never cut')
 bullet('Q1 ', '(the referral that broke it). The founding scene.')
 bullet('Q2 ', '(what it cost, and what she told the client). The clip and the human beat.')
 bullet('Q8 ', '(Scottsdale, starting tonight). The thing people screenshot.')
-bullet('Q12 ', '(the check-in text). The best script clip, and it sets up the homework.')
+bullet('Q12 ', '(the month-of-silence text). The best script clip, and it sets up the homework.')
 bullet('Q13 ', '(the RF2 callback). You promised it in minute one.')
 
 doc.add_page_break()
@@ -563,7 +567,7 @@ table(['#', 'Title', 'Ingredient', 'Curiosity mechanism'], [
     ['2', 'You Sent the Referral. Then What? Brielle Brown\'s System for Tracking It to Closing', 'Insight', 'Names the step after the handoff that nobody does'],
     ['3', 'Before You Refer a Client Out of State, Check What a Bio Can\'t Fake (Brielle Brown)', 'How-to', 'Hidden-information gap: what can\'t a bio fake?'],
 ], widths=[0.3, 3.3, 0.9, 2.3])
-p('Recommended: #1. Only option with a verified stat, the client is at the center, and it survives retelling. #2 is the live stream title.', italic=True)
+p('Recommended: #1. Only option with a verified stat, the client is at the center, and it survives retelling. #2 is the live stream title. (Title #1 was rewritten again in the round 2 stress test, 7D.)', italic=True)
 
 rich([('Cold open (sharpened, now in 2B): ', True), ('"When you refer a client to another market, you hand over the most trusted relationship you have for about a 25% fee, and then most of us just wait and hope. Brielle Brown, an agent in Erie, Pennsylvania, stopped waiting, and what she does before and after the handoff is the part nobody taught you. We\'re going to talk about that today. Stay tuned."', False, True)])
 
@@ -571,7 +575,7 @@ h3('The Clip Engine')
 table(['Q#', 'Question', 'Berger emotion', 'Heath gap'], [
     ['Q2', 'What did losing that one cost you? And what did you tell the client?', 'Anxiety: that could be my client right now', 'The cost and the client conversation are unknown until she says them'],
     ['Q7', 'What do you say to the 20-year agent who says a handshake works fine?', 'Amusement and mild anger; agents tag the veteran they know', 'Does she back down or push back?'],
-    ['Q12', 'One referral\'s out right now. What do you text that agent tomorrow?', 'Excitement plus practical value', 'The actual words only come in the clip'],
+    ['Q12', 'A month with no update. What do you text that agent tomorrow?', 'Excitement plus practical value', 'The actual words only come in the clip'],
 ], widths=[0.5, 2.8, 1.8, 1.7])
 
 h3('Live-description scrub')
@@ -607,6 +611,24 @@ for line in [
     bullet('', line)
 
 
+
+
+h2('7D. Round 2 Stress Test (final document, Dec. 10)')
+p('Run on the finished pass 3 document, attacking it as D.J. would say it on air. Every fix is in the document now.', italic=True)
+table(['#', 'What broke', 'Fix applied'], [
+    ['1', 'Q2, Q9 and Q15 each assume a story she may not have: a lost referral, a fee chase, a partner who left. With about 35 career sides in public data, her referral count may be small.', 'Pre-show box on the card asks her referral volume and whether those stories exist. Each question got a fallback line.'],
+    ['2', 'Title #1 had a logic hole: "You referred a client for 25%. Do you know if they closed?" Any agent would answer "I\'d know, I\'d get a check."', 'Now "You\'re Owed 25% on That Referral. Do You Know Where It Stands?" The fee is still open, so the gap is real.'],
+    ['3', 'The cold open said "most of us just wait and hope." D.J. doesn\'t send referrals, and "for a 25% fee" made the handoff sound like a sale.', '"You hand over the most trusted relationship you have, and then you wait and hope."'],
+    ['4', 'Q4\'s follow-up (update cadence) spent Q10. Q9\'s follow-up (signed agreement) repeated Q4.', 'Q4 owns percent and signed-before-intro. Q9 owns dollars and months. Q10 owns cadence.'],
+    ['5', 'Q12 asked about a referral she has out "right now." She may have none, which would end the question.', 'Made it a scenario: a month with no update, what do you text tomorrow. Higher anxiety, so a better clip.'],
+    ['6', 'Q13 asked "were those referral-company leads?" Her intake already says they were, which wasted a clause.', 'Uses her own words. Added the real tension as the follow-up: she paid the 25 to 35% that Preferral\'s site pitches against. Was it worth it?'],
+    ['7', 'Q13 can slide into a paid-leads debate, and Real Geeks is a sponsor.', 'Drift guard (3) on the card: stay on what she learned, not which lead companies are good.'],
+    ['8', 'The guest intro hedged her own bio ("she tells us"). Read aloud, that undercuts her in the first 20 seconds. Her submitted bio is fine to read as written.', 'Says "she recently added a Florida license too." The hedging stays in titles, the cold open and live copy.'],
+    ['9', 'The Q16 producer note quoted her wrong (broken grammar, not verbatim).', 'Replaced with the exact intake sentence.'],
+    ['10', 'Bridge 3 stated her conclusion as D.J.\'s fact.', 'Attributed to her: "You told us the agent who keeps the referrer in the loop..."'],
+    ['11', 'She came to talk about Preferral and only gets it at minute 38. Founders who don\'t know when their plug is coming pitch in every answer.', 'Pre-show item 3: tell her the segment is coming.'],
+    ['12', 'The Quick Reference Card ran well past one page.', 'Merged four bio lines into one, shortened the overasked, story bank and drift lines. Pre-show box added.'],
+], widths=[0.3, 3.3, 3.2])
 
 doc.save("/Users/djparis/GitHub Projects/keeping-it-real-content-system/guest-prep/Brielle_Brown_Interview_Prep.docx")
 print('saved', len(LIVE_TITLE), len(LIVE_BACKUP))
