@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "10:12",
+      "end_timestamp": "10:45",
+      "quote": "It's a very disciplined industry... striving to be the best restaurant in the world.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of discipline and precision in achieving success.",
+      "suggested_hook": "What does it take to be the best in your field?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"What does it take to be the best in your field?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ryan Young, a former chef turned real estate leader, knows discipline. Imagine striving to be the best restaurant in the world — now apply that precision to real estate. You're reaching out to your database but nobody's responding.\",\n    \"INSIGHT\": \"Ryan says, 'It's a very disciplined industry... striving to be the best restaurant in the world.' [ON-SCREEN: Discipline is key] Most agents dabble. Top producers commit with precision. [ON-SCREEN: Commit with precision]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start today by refining your approach. Ryan built a successful team by leveraging discipline — you can too.\",\n    \"CTA\": \"Are you applying discipline in your strategy — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Discipline is the secret ingredient to real estate success. Are you committed?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#Discipline\", \"#AgentSuccess\", \"#KeepingItReal\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents dabble. Top producers commit with precision.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "25:07",
+      "end_timestamp": "25:46",
+      "quote": "These are all just normal people... come from a place of contribution.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages a shift from fear to contribution in sales calls.",
+      "suggested_hook": "Transform your sales calls with this mindset shift."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Transform your sales calls with this mindset shift.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ryan Young, a top agent, shared a game-changing mindset shift. You're making sales calls, but fear holds you back. You're not alone. Many agents feel this way.\",\n    \"INSIGHT\": \"Ryan says, 'These are all just normal people... come from a place of contribution.' [ON-SCREEN: Normal people, contribution mindset] Most agents fear rejection. Top producers focus on how they can help. [ON-SCREEN: Help, not sell]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. Shift your focus this week. You can do this today. Ryan built a successful team using this exact approach. [ON-SCREEN: Successful team, contribution]\",\n    \"CTA\": \"Are you ready to try this mindset shift — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Shift your mindset from fear to contribution and transform your sales calls!\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#MindsetShift\", \"#SalesSuccess\", \"#AgentAdvice\", \"#KeepingItReal\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents fear rejection. Top producers focus on how they can help.\"\n}\n```"
+  }
+]

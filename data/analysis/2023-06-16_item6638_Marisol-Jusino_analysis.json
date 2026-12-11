@@ -1,0 +1,78 @@
+{
+  "guest_info": {
+    "name": "Marisol Jusino",
+    "title": "REALTOR",
+    "company": "Coldwell Banker",
+    "production_level": "Top REALTOR in Florida",
+    "specialty": "Hispanic/Latino Market",
+    "location": "Central Florida"
+  },
+  "main_topics": [
+    "Attracting Hispanic clients",
+    "Personal challenges and resilience",
+    "Importance of sales training",
+    "Building trust with clients",
+    "Navigating the real estate market post-2008 crash"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Attracting Hispanic, Latino, or Latin X clients",
+      "solution_summary": "Engage with the community, learn basic Spanish phrases, and build trust through honesty and transparency.",
+      "timestamp": "19:00"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Overcoming personal and professional challenges",
+      "solution_summary": "Leverage personal resilience and community support to continue business growth despite personal hardships.",
+      "timestamp": "16:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode offers insights into tapping into the growing Hispanic market, which can significantly boost production levels.",
+      "key_takeaway": "Building genuine relationships and understanding cultural nuances can lead to sustained business growth."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "10:00",
+      "end_timestamp": "11:00",
+      "quote": "My very first listing was from my son who was just seven years old.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "This heartwarming story illustrates the power of family support in business.",
+      "suggested_hook": "How a seven-year-old helped secure a real estate deal!"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Engage with Hispanic cultural events to build relationships.",
+      "context": "Attend local Hispanic events to learn about the culture and build trust.",
+      "timestamp": "23:00"
+    },
+    {
+      "tactic": "Use personal stories to build trust with clients.",
+      "context": "Share relatable experiences during client meetings to establish rapport.",
+      "timestamp": "42:00"
+    }
+  ],
+  "quotable_insights": [
+    "Show me how much you care, and then we can talk.",
+    "The issue is never the issue."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for real estate agents to generate more business."
+    }
+  ],
+  "episode_summary": "In this episode, Marisol Jusino shares her journey of overcoming personal challenges and tapping into the Hispanic market to grow her real estate business. She emphasizes the importance of building trust and understanding cultural nuances to attract and retain Hispanic clients. The episode provides actionable insights for agents looking to expand their client base and improve their sales skills.",
+  "_metadata": {
+    "source_file": "2023-06-16_item6638_Marisol-Jusino",
+    "analyzed_at": "2026-12-11T19:51:52.627596",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

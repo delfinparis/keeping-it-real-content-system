@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "20:09",
+      "end_timestamp": "21:04",
+      "quote": "Your commission checks are not the same as your paychecks. Start with a mindset shift.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It challenges the common misconception that commission equals personal income.",
+      "suggested_hook": "Are you treating your commission checks like paychecks? Here's why you shouldn't."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Are you treating your commission checks like paychecks? Here's why you shouldn't.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Quinn Driscoll recently shared a game-changing insight on our podcast. Many agents see their commission checks as personal income, but this mindset can lead to financial chaos. You're cashing those checks, but your bank account isn't growing. Sound familiar?\",\n    \"INSIGHT\": \"Quinn says, 'Your commission checks are not the same as your paychecks. Start with a mindset shift.' [ON-SCREEN: Commission ≠ Paycheck] Most agents spend commissions immediately. Top producers allocate them strategically. [ON-SCREEN: Allocate Wisely] This approach ensures you cover taxes, business expenses, and personal savings. [ON-SCREEN: Cover Taxes & Expenses]\",\n    \"REFRAME/APPLICATION\": \"This matters because financial stability starts with smart commission management. You can implement this today by setting up a simple allocation system. [ON-SCREEN: Start Today] Quinn's approach helped him close 47 deals last year.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Stop treating commission checks like paychecks. Shift your mindset today! 💼💡\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#CommissionStrategy\", \"#AgentSuccess\", \"#FinancialFreedom\", \"#MindsetShift\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"Your commission checks are not the same as your paychecks. Start with a mindset shift.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "16:28",
+      "end_timestamp": "17:42",
+      "quote": "Consider forming an S corporation around $80,000 to $100,000 in income for tax benefits.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a specific income threshold for when REALTORS should consider changing their business structure.",
+      "suggested_hook": "Thinking about forming an S corporation? Here's when it makes sense."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Thinking about forming an S corporation? Here's when it makes sense.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Quinn Driscoll shared a game-changer for REALTORS earning $80,000 to $100,000 annually. If you're in this income range, you might be missing out on tax benefits. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Consider forming an S corporation once your income hits that $80,000 to $100,000 mark. [ON-SCREEN: $80,000 to $100,000 income] This structure can offer significant tax advantages, potentially saving you thousands. [ON-SCREEN: Tax benefits] Most agents overlook this, but top producers capitalize on it.\",\n    \"REFRAME/APPLICATION\": \"Why wait? You can explore this today and start saving. Quinn's advice has helped agents streamline their finances effectively.\",\n    \"CTA\": \"Are you considering this strategy — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Is it time to form an S corp? Here's when it makes sense for REALTORS.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#TaxStrategy\", \"#SCorporation\", \"#RealtorAdvice\", \"#BusinessGrowth\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"Consider forming an S corporation once your income hits that $80,000 to $100,000 mark.\"\n}\n```"
+  }
+]

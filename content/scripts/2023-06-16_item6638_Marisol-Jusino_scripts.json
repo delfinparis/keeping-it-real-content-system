@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "10:00",
+      "end_timestamp": "11:00",
+      "quote": "My very first listing was from my son who was just seven years old.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "This heartwarming story illustrates the power of family support in business.",
+      "suggested_hook": "How a seven-year-old helped secure a real estate deal!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"How did a seven-year-old close a real estate deal?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Imagine getting your first listing from an unexpected source. Marisol Jusino shares how her seven-year-old son helped her secure her first listing. You're hustling hard, but feel like you're missing that breakthrough moment.\",\n    \"INSIGHT\": \"Marisol said, 'My very first listing was from my son who was just seven years old.' [ON-SCREEN: Family support is powerful] He mentioned to his friend's parents that his mom was a real estate agent. [ON-SCREEN: Word of mouth works] Most agents overlook family as a resource. [ON-SCREEN: Don't underestimate your network]\",\n    \"REFRAME/APPLICATION\": \"This matters because your family can be your biggest advocates. You can start leveraging this today. Marisol built trust and resilience, closing deals even post-2008 crash.\",\n    \"CTA\": \"Have you ever gotten a lead from family — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"How a seven-year-old helped secure a real estate deal! #FamilySupport\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#FamilySupport\", \"#AgentTips\", \"#RealEstateStories\", \"#Podcast\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"My very first listing was from my son who was just seven years old.\"\n}\n```"
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "guest_info": {
+    "name": "Jordan Cohen",
+    "title": "Top RE/MAX Agent",
+    "company": "RE/MAX",
+    "production_level": "$314M+ producer",
+    "specialty": "Luxury Real Estate",
+    "location": "Southern California"
+  },
+  "main_topics": [
+    "Listing Presentation Strategies",
+    "Transitioning to Luxury Real Estate",
+    "Importance of Professionalism",
+    "Effective Marketing Techniques",
+    "Building Client Trust"
+  ],
+  "problems_addressed": [
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Winning competitive listings",
+      "solution_summary": "Develop a powerful and confident listing presentation that focuses on what you will do for the client.",
+      "timestamp": "12:30"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Standing out in a competitive market",
+      "solution_summary": "Elevate traditional marketing techniques like 'just listed' brochures by explaining their value in listing presentations.",
+      "timestamp": "30:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides insights into transitioning from entry-level to luxury real estate.",
+      "key_takeaway": "Focus on mastering your listing presentation to build confidence and win high-value listings."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Offers strategies to improve listing presentations and marketing efforts.",
+      "key_takeaway": "Enhance your marketing materials and explain their value to clients to differentiate yourself."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "I want every seller to have as much confidence in me as I have in myself that I'm the best REALTOR.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It emphasizes the importance of self-belief and confidence in sales.",
+      "suggested_hook": "How confidence can transform your real estate career."
+    },
+    {
+      "timestamp": "30:00",
+      "end_timestamp": "31:00",
+      "quote": "The job of a REALTOR is to bring your home to them, not just hope that they find your home.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights a proactive approach to real estate marketing.",
+      "suggested_hook": "Why waiting for buyers isn't enough in real estate."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Develop a compelling listing presentation.",
+      "context": "Use it to build trust and demonstrate value to potential clients.",
+      "timestamp": "12:30"
+    },
+    {
+      "tactic": "Elevate traditional marketing materials.",
+      "context": "Create high-quality 'just listed' brochures and explain their value during presentations.",
+      "timestamp": "30:00"
+    }
+  ],
+  "quotable_insights": [
+    "The job of a REALTOR is to maximize the exposure of the home.",
+    "A good real estate agent is like a good sports agent."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "The Agents Edge",
+      "context": "Jordan Cohen's book on strategies for winning listings and making a fortune in real estate."
+    }
+  ],
+  "episode_summary": "In this episode, Jordan Cohen shares his journey to becoming the top RE/MAX agent worldwide, emphasizing the importance of a strong listing presentation and professional marketing techniques. He provides actionable insights into transitioning to luxury real estate and building client trust, making it a must-listen for agents aiming to elevate their careers.",
+  "_metadata": {
+    "source_file": "2023-06-23_item6641_Jordan-Cohen",
+    "analyzed_at": "2026-12-11T19:52:04.562618",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

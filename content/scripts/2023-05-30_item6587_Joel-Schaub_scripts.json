@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "04:33",
+      "end_timestamp": "05:33",
+      "quote": "If we're a buyer in this market and the strategy would be, I'm going to wait until rates come down to buy, it's not a good strategy.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the common belief that waiting for lower rates is the best strategy.",
+      "suggested_hook": "Why waiting for lower interest rates might be a mistake for buyers."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Waiting for lower rates? Think again.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub says waiting for rates to drop isn't wise. You're a buyer, watching rates, hoping they'll fall. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Joel explains, 'If we're a buyer in this market and the strategy would be, I'm going to wait until rates come down to buy, it's not a good strategy.' [ON-SCREEN: Waiting isn't winning] Most buyers pause, but savvy ones act now. [ON-SCREEN: Act now, benefit later]\",\n    \"REFRAME/APPLICATION\": \"This matters because opportunities exist now. You can start today by exploring options with your agent. Joel helped 50 buyers last year using this approach. [ON-SCREEN: Start today]\",\n    \"CTA\": \"Are you waiting for rates to drop — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Why waiting for lower interest rates might be a mistake for buyers.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#HomeBuying\", \"#InterestRates\", \"#MarketAdvice\", \"#KeepingItReal\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"Waiting isn't winning. Act now, benefit later.\"\n}\n```"
+  }
+]

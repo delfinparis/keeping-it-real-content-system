@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "17:30",
+      "end_timestamp": "18:15",
+      "quote": "Listings with video get about a 400% increase in engagement than those without.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "It highlights the significant impact of video marketing.",
+      "suggested_hook": "Want to boost your real estate listings' engagement by 400%? Here's how!"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to boost your real estate listings' engagement by 400%? Here's how!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Devon Higgins just shared a game-changing stat on our podcast. Imagine this: you're posting listings, but they're just not getting the traction you need. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Devon revealed that listings with video get about a 400% increase in engagement than those without. [ON-SCREEN: Listings with video = 400% more engagement] Most agents skip video, but top producers know it's a must. [ON-SCREEN: Top producers use video] It's not just about showing a property; it's about creating an experience.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start using video today and see results. Devon's strategy helped agents close more deals last year. [ON-SCREEN: Start using video today]\",\n    \"CTA\": \"Are you using video in your listings — yes or no? Drop your answer below.\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Boost your listings' engagement by 400% with this simple tactic! #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#VideoMarketing\", \"#RealtorLife\", \"#EngagementBoost\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Listings with video get about a 400% increase in engagement than those without.\"\n}\n```"
+  }
+]

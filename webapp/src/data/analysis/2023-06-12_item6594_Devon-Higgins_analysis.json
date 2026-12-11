@@ -1,0 +1,72 @@
+{
+  "guest_info": {
+    "name": "Devon Higgins",
+    "title": "Owner",
+    "company": "Photo Up",
+    "production_level": null,
+    "specialty": "Real Estate Marketing",
+    "location": "Grand Rapids, Michigan"
+  },
+  "main_topics": [
+    "Real Estate Marketing Strategies",
+    "Use of Professional Photography",
+    "AI in Real Estate Marketing",
+    "Video Marketing for REALTORS",
+    "Virtual Staging and Tours"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "Lack of professional marketing leading to fewer listings and lower sales prices.",
+      "solution_summary": "Utilize professional photography and marketing tools to increase listing engagement and sales prices.",
+      "timestamp": "09:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Slow adaptation to new marketing technologies.",
+      "solution_summary": "Adopt AI and mobile tools for faster, cost-effective marketing solutions.",
+      "timestamp": "25:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode provides insights into leveraging technology for better marketing results.",
+      "key_takeaway": "Invest in professional marketing and use AI tools to enhance your real estate business."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "17:30",
+      "end_timestamp": "18:15",
+      "quote": "Listings with video get about a 400% increase in engagement than those without.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "It highlights the significant impact of video marketing.",
+      "suggested_hook": "Want to boost your real estate listings' engagement by 400%? Here's how!"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Create short-form video content for each listing.",
+      "context": "Use your phone to capture unique features of the property and post on social media.",
+      "timestamp": "15:00"
+    }
+  ],
+  "quotable_insights": [
+    "The work you do now is not only going to help you sell the home you currently have for sale, but it's going to also be a promotional tool to find that next listing."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Photo Up",
+      "context": "A platform for real estate marketing services including photo editing and virtual staging."
+    }
+  ],
+  "episode_summary": "Devon Higgins discusses the importance of professional marketing in real estate, emphasizing the use of photography, video, and AI tools to enhance listings. He provides actionable insights on leveraging technology to increase engagement and sales, making a strong case for REALTORS to adopt modern marketing strategies.",
+  "_metadata": {
+    "source_file": "2023-06-12_item6594_Devon-Higgins",
+    "analyzed_at": "2026-12-11T19:51:26.926890",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

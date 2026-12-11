@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Quinn Driscoll",
+    "title": "Money Management Coach",
+    "company": "Value Gal",
+    "production_level": null,
+    "specialty": "Money management for real estate agents and brokers",
+    "location": "Twin Cities, Minnesota"
+  },
+  "main_topics": [
+    "Money management for REALTORS",
+    "Business structure and tax strategies",
+    "Budgeting and expense tracking",
+    "Commission allocation systems",
+    "Overcoming financial shame"
+  ],
+  "problems_addressed": [
+    {
+      "category": "money_business",
+      "specific_problem": "REALTORS spending commission checks before they hit the bank",
+      "solution_summary": "Implement a percentage-based allocation system for commissions to ensure taxes, expenses, and personal pay are covered.",
+      "timestamp": "20:09"
+    },
+    {
+      "category": "money_business",
+      "specific_problem": "Confusion about when to form an S corporation",
+      "solution_summary": "Consult a tax advisor to determine the right time to switch based on income level, typically around $80,000 to $100,000.",
+      "timestamp": "16:28"
+    },
+    {
+      "category": "money_business",
+      "specific_problem": "Lack of budgeting and expense tracking",
+      "solution_summary": "Use tools like 'You Need a Budget' to track expenses and create a budget, helping to identify unnecessary spending.",
+      "timestamp": "24:23"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode helps REALTORS who are earning but not saving or managing their finances effectively.",
+      "key_takeaway": "Implement a commission allocation system and track expenses to stabilize income and reduce financial stress."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "For agents looking to scale their business, understanding financial management is crucial.",
+      "key_takeaway": "Consider forming an S corporation to take advantage of tax benefits as your income grows."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "20:09",
+      "end_timestamp": "21:04",
+      "quote": "Your commission checks are not the same as your paychecks. Start with a mindset shift.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It challenges the common misconception that commission equals personal income.",
+      "suggested_hook": "Are you treating your commission checks like paychecks? Here's why you shouldn't."
+    },
+    {
+      "timestamp": "16:28",
+      "end_timestamp": "17:42",
+      "quote": "Consider forming an S corporation around $80,000 to $100,000 in income for tax benefits.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a specific income threshold for when REALTORS should consider changing their business structure.",
+      "suggested_hook": "Thinking about forming an S corporation? Here's when it makes sense."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Set up a separate business bank account and credit card.",
+      "context": "To separate personal and business finances and simplify expense tracking.",
+      "timestamp": "14:12"
+    },
+    {
+      "tactic": "Allocate 15% of commissions for taxes, 30% for business expenses, and 50% for personal pay.",
+      "context": "To ensure all financial obligations are met and personal income is stabilized.",
+      "timestamp": "20:09"
+    }
+  ],
+  "quotable_insights": [
+    "Your commission checks are not the same as your paychecks.",
+    "Everybody thinks they are the worst with money, but the truth is, nobody has it all figured out."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "You Need a Budget",
+      "context": "Recommended for tracking expenses and creating a budget."
+    }
+  ],
+  "episode_summary": "In this episode, Quinn Driscoll, a money management coach for REALTORS, discusses the importance of financial management in real estate. She provides actionable strategies for commission allocation, expense tracking, and when to consider forming an S corporation. Quinn also addresses the common financial challenges REALTORS face and offers solutions to overcome them, emphasizing the need for a mindset shift around money.",
+  "_metadata": {
+    "source_file": "2023-05-31_item6589_Quinn-Driscoll",
+    "analyzed_at": "2026-12-11T19:51:11.792028",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

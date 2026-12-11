@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Ryan Young",
+    "title": "CEO",
+    "company": "The Young Team",
+    "production_level": "Number one large team in Ohio, 600 transactions, $200M in production",
+    "specialty": "Seller lead generation",
+    "location": "Cleveland, Akron, Canton, Ohio"
+  },
+  "main_topics": [
+    "Transition from culinary arts to real estate",
+    "Building a successful real estate team",
+    "Seller lead generation with Fellow",
+    "Importance of work ethic and discipline",
+    "Leveraging existing databases for lead generation"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating seller leads from existing databases",
+      "solution_summary": "Use Fellow to incubate and convert existing database contacts into seller leads through consistent engagement and value-driven communication.",
+      "timestamp": "29:03"
+    },
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Converting cold leads into active clients",
+      "solution_summary": "Focus on listening and understanding client needs rather than just following scripts, to build trust and rapport.",
+      "timestamp": "25:07"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Overcoming the fear of rejection in sales calls",
+      "solution_summary": "Approach each call as a conversation and focus on contribution, not on the outcome.",
+      "timestamp": "25:46"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Ryan's journey from a different career to leading a top team is inspiring for those aiming to scale their business.",
+      "key_takeaway": "Work ethic and leveraging existing relationships are key to scaling a real estate business."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Insights into building and managing a successful team and using technology for lead generation.",
+      "key_takeaway": "Utilize tools like Fellow to maximize the potential of your existing database and focus on team culture."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "10:12",
+      "end_timestamp": "10:45",
+      "quote": "It's a very disciplined industry... striving to be the best restaurant in the world.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of discipline and precision in achieving success.",
+      "suggested_hook": "What does it take to be the best in your field?"
+    },
+    {
+      "timestamp": "25:07",
+      "end_timestamp": "25:46",
+      "quote": "These are all just normal people... come from a place of contribution.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages a shift from fear to contribution in sales calls.",
+      "suggested_hook": "Transform your sales calls with this mindset shift."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Call expired listings and FSBOs to build resilience and learn sales skills.",
+      "context": "Use these challenging calls to develop communication skills and overcome rejection.",
+      "timestamp": "24:42"
+    },
+    {
+      "tactic": "Use Fellow to nurture and convert existing database contacts into seller leads.",
+      "context": "Regularly engage your database with home value updates to generate interest.",
+      "timestamp": "34:19"
+    }
+  ],
+  "quotable_insights": [
+    "The bar is set pretty low for our industry, which is a shame because it's such an important experience in people's lives.",
+    "If you can provide a delightful experience or exceed the expectations of the customer, it creates long-term business."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Fellow",
+      "context": "A seller lead generation platform that helps agents convert existing database contacts into leads."
+    }
+  ],
+  "episode_summary": "In this episode, Ryan Young shares his journey from being a professional chef to leading the most successful real estate team in Ohio. He discusses the importance of discipline and work ethic, and introduces Fellow, a tool designed to generate seller leads from existing databases. Ryan emphasizes the value of nurturing relationships and leveraging technology to grow a real estate business.",
+  "_metadata": {
+    "source_file": "2023-06-13_item6599_Ryan-Young",
+    "analyzed_at": "2026-12-11T19:51:38.744807",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

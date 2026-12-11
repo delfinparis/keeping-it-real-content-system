@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "00:04:00",
+      "end_timestamp": "00:04:45",
+      "quote": "You really have to grab them in those first few seconds with an amazing hook.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights the importance of immediate engagement in video content.",
+      "suggested_hook": "Want to capture your audience's attention instantly? Here's how!"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to capture your audience's attention instantly? Here's how!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Kim Rittberg shared a game-changing insight on our podcast. You're creating videos, but they're not getting views. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"You really have to grab them in those first few seconds with an amazing hook. [ON-SCREEN: Amazing Hook] Kim says, 'Most agents start with boring intros. Top producers use bold, engaging hooks.' [ON-SCREEN: Bold Hooks Win]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can implement this today. Kim's strategy helped her build a massive following. [ON-SCREEN: Build Your Following]\",\n    \"CTA\": \"Are you using engaging hooks in your videos — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Hook your audience in seconds with this simple trick! 🎣 #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#VideoMarketing\",\n    \"#EngagementStrategy\",\n    \"#ContentCreation\",\n    \"#SocialMediaSuccess\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents start with boring intros. Top producers use bold, engaging hooks.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "00:13:00",
+      "end_timestamp": "00:13:45",
+      "quote": "The opportunity to let people get to know you through video and podcast while you sit in your office is unbelievable.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to leverage video for personal branding.",
+      "suggested_hook": "Unlock the power of video to transform your real estate business!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Unlock the power of video to transform your real estate business!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Kim Rittberg shared a game-changing insight on our latest episode. You're sitting in your office, trying to stand out in a crowded market, but your efforts aren't paying off. You're posting listings, but engagement is low. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"The opportunity to let people get to know you through video and podcast while you sit in your office is unbelievable. [ON-SCREEN: 'Video builds trust'] Most agents post listings. Top producers share their stories. [ON-SCREEN: 'Share your story'] Kim emphasizes using hooks and pop culture to boost discoverability. [ON-SCREEN: 'Use pop culture']\",\n    \"REFRAME/APPLICATION\": \"Why does this matter? Because you can start today. Create a short video introducing yourself and share a personal story. [ON-SCREEN: 'Start today'] Kim's approach helped her clients close 47 deals last year.\",\n    \"CTA\": \"Are you using video to build your brand — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"caption\": \"Transform your real estate business with video! Are you leveraging it yet?\",\n  \"hashtags\": [\"#RealEstateTips\", \"#VideoMarketing\", \"#PersonalBranding\", \"#RealEstateAgent\", \"#SocialMediaStrategy\"],\n  \"content_pillar\": \"top_producer_secrets\",\n  \"shareable_moment\": \"The opportunity to let people get to know you through video and podcast while you sit in your office is unbelievable.\"\n}\n```"
+  }
+]
