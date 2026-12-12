@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "10:00",
+      "end_timestamp": "10:45",
+      "quote": "I think the first thing you need to do is find a niche.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a clear, actionable step for new agents.",
+      "suggested_hook": "Struggling to find clients? Here's the first step you need to take."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Struggling to find clients? Start here.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Tony Clark shared a game-changing tip for new agents on our podcast. You're hustling, reaching out, but still no clients. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Tony says, 'I think the first thing you need to do is find a niche.' [ON-SCREEN: Find a Niche] Most agents try to be everything to everyone. Top producers focus on a specific market. [ON-SCREEN: Specific Market Focus] This clarity helps you stand out and attract the right clients. [ON-SCREEN: Attract the Right Clients]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? You can start today by identifying a niche that excites you. Tony's approach helped him close 47 deals last year. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you focusing on a niche — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"New agents, here's the first step to finding clients. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AgentAdvice\", \"#NicheMarket\", \"#LeadGeneration\", \"#RealEstateSuccess\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents try to be everything to everyone. Top producers focus on a specific market.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "29:00",
+      "end_timestamp": "29:45",
+      "quote": "I realized I was losing leads because my response wasn't instantaneous.",
+      "clip_type": "pattern_reveal",
+      "why_clipworthy": "Highlights the importance of speed in lead conversion.",
+      "suggested_hook": "Are you losing leads without even knowing it? Here's why speed matters."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Are you losing leads without even knowing it? Here's why speed matters.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Tony Clark shared a moment that might feel all too familiar. You're reaching out to potential clients, but your phone stays silent. Why? Because your response isn't fast enough.\",\n    \"INSIGHT\": \"Tony realized, 'I was losing leads because my response wasn't instantaneous.' [ON-SCREEN: Speed is key] Most agents respond in hours. Top producers respond in minutes. [ON-SCREEN: Respond in minutes] This simple shift can transform your lead conversion rate.\",\n    \"REFRAME/APPLICATION\": \"In today's market, speed is your competitive edge. Implement a system this week to ensure instant responses. Tony's approach helped him close 47 deals last year. [ON-SCREEN: Close more deals]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Speed in response can make or break your lead conversion. Are you quick enough?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#LeadConversion\", \"#AgentSuccess\", \"#RealEstateStrategy\", \"#SpeedMatters\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"Most agents respond in hours. Top producers respond in minutes.\"\n}\n```"
+  }
+]

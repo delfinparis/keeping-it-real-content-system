@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Sergio Nazzaro",
+    "title": "Real Estate Agent and Performance Coach",
+    "company": "Become the Standard",
+    "production_level": "$35M+ producer",
+    "specialty": "Helping entrepreneurs have it all in their marriage, health, and business",
+    "location": "Denver, Colorado"
+  },
+  "main_topics": [
+    "Transition from military to real estate",
+    "Importance of stress management",
+    "Setting boundaries in business",
+    "Leveraging social media for lead generation",
+    "Maintaining client relationships"
+  ],
+  "problems_addressed": [
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Managing stress in real estate transactions",
+      "solution_summary": "Develop personal discipline and set boundaries to manage stress effectively.",
+      "timestamp": "14:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Fear of sharing personal life on social media",
+      "solution_summary": "Share authentic stories and personal experiences to build trust and connection.",
+      "timestamp": "39:00"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Maintaining client relationships post-transaction",
+      "solution_summary": "Use social media to stay updated on clients' lives and engage with them regularly.",
+      "timestamp": "49:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights on achieving high production levels while maintaining personal balance.",
+      "key_takeaway": "Success in real estate is not just about transactions but also about personal growth and relationship management."
+    },
+    {
+      "avatar_id": "burned_out_veteran",
+      "relevance": "Offers strategies for managing stress and setting boundaries to prevent burnout.",
+      "key_takeaway": "Implementing boundaries and focusing on stress management can rejuvenate your career."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "10:00",
+      "end_timestamp": "10:45",
+      "quote": "I will talk you out of a home if it's a bad financial investment.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights the importance of integrity in real estate.",
+      "suggested_hook": "Why honesty should be your top priority as a REALTOR."
+    },
+    {
+      "timestamp": "43:00",
+      "end_timestamp": "43:45",
+      "quote": "95% of people are consumers, 5% are creators. Be a part of the creator group.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to shift from consuming to creating content.",
+      "suggested_hook": "Are you a consumer or a creator in the real estate world?"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Set clear boundaries with clients regarding work hours.",
+      "context": "Communicate your availability during initial consultations to manage expectations.",
+      "timestamp": "22:00"
+    },
+    {
+      "tactic": "Use social media to share personal stories and client successes.",
+      "context": "Build trust and connection by being authentic and relatable.",
+      "timestamp": "38:00"
+    }
+  ],
+  "quotable_insights": [
+    "Your ability to manage stress in your state as you show up to those is what sets you apart from everybody else.",
+    "The moment I started really getting into creating content on a regular basis, nothing happened for 18 months, and then the year after that, I got 24 deals from Instagram."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for REALTORS to generate more business."
+    },
+    {
+      "type": "app",
+      "name": "Calm",
+      "context": "Used for meditation and stress management."
+    }
+  ],
+  "episode_summary": "In this episode, Sergio Nazzaro shares his journey from military service to becoming a top-producing real estate agent and coach. He emphasizes the importance of stress management, setting boundaries, and leveraging social media to build authentic connections. Sergio also discusses maintaining client relationships and offers insights into achieving personal and professional balance.",
+  "_metadata": {
+    "source_file": "2023-04-29_item6550_Sergio-Nazzaro",
+    "analyzed_at": "2026-12-12T18:45:12.786453",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

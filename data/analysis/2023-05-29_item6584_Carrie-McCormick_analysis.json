@@ -1,0 +1,78 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Top 1% Producer",
+    "company": "Carrie McCormick Real Estate Group at Properties",
+    "production_level": "Top 1% producer in Chicago",
+    "specialty": "First-time home buyers, veteran investors, luxury properties, high-end developments",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Importance of client reviews and testimonials",
+    "Strategies for obtaining reviews from clients and transaction parties",
+    "Managing and responding to negative reviews",
+    "Leveraging social media for real estate marketing",
+    "Networking and speaking opportunities in real estate"
+  ],
+  "problems_addressed": [
+    {
+      "category": "client_management",
+      "specific_problem": "Forgetting to ask for client reviews after transactions",
+      "solution_summary": "Implement a system to request reviews from clients and other transaction parties immediately after closing.",
+      "timestamp": "04:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Negative reviews affecting overall ratings",
+      "solution_summary": "Respond professionally to negative reviews, own any mistakes, and use it as an opportunity to demonstrate customer service skills.",
+      "timestamp": "12:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides strategies to enhance reputation through reviews, crucial for agents aiming to elevate their status.",
+      "key_takeaway": "Consistently ask for reviews from all transaction parties and leverage them across platforms to build a strong personal brand."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "04:00",
+      "end_timestamp": "04:45",
+      "quote": "Implementing a system that right after your transaction is completed to make sure that you reach out to that home buyer or home seller and get a review for yourself.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a clear, actionable step that agents can implement immediately to improve their review collection process.",
+      "suggested_hook": "Are you missing out on valuable client reviews? Here's a simple system to ensure you never forget again."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Ask all transaction parties for reviews, not just clients.",
+      "context": "After a transaction is completed, request reviews from attorneys, lenders, and inspectors involved.",
+      "timestamp": "05:00"
+    },
+    {
+      "tactic": "Use social media to share positive reviews.",
+      "context": "Post client testimonials on platforms like Instagram, LinkedIn, and Facebook to enhance visibility.",
+      "timestamp": "07:00"
+    }
+  ],
+  "quotable_insights": [
+    "Every client is going to Google you and read your reviews.",
+    "It's important not only from our buyers and sellers to give us a review, but everyone else in that transaction."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for agents to generate more business and manage leads."
+    }
+  ],
+  "episode_summary": "In this episode, Carrie McCormick emphasizes the importance of client reviews and testimonials in building a strong real estate brand. She shares strategies for effectively collecting reviews from all parties involved in a transaction and discusses how to manage negative feedback professionally. The episode also highlights the power of leveraging social media to amplify positive client experiences.",
+  "_metadata": {
+    "source_file": "2023-05-29_item6584_Carrie-McCormick",
+    "analyzed_at": "2026-12-12T18:46:09.840954",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

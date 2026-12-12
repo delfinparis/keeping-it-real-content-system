@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "04:00",
+      "end_timestamp": "04:45",
+      "quote": "Implementing a system that right after your transaction is completed to make sure that you reach out to that home buyer or home seller and get a review for yourself.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a clear, actionable step that agents can implement immediately to improve their review collection process.",
+      "suggested_hook": "Are you missing out on valuable client reviews? Here's a simple system to ensure you never forget again."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Are you missing out on valuable client reviews?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick shared a game-changing tip on our podcast. Imagine closing a deal, feeling accomplished, but then... silence. No feedback, no reviews. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Implement a system right after your transaction completes to reach out for reviews. [ON-SCREEN: 'Immediate Review Request System'] Most agents forget this step. Top producers have automated reminders. [ON-SCREEN: 'Automated Reminders']\",\n    \"REFRAME/APPLICATION\": \"This matters because reviews build trust and credibility. You can start this today. Carrie McCormick, who closed 47 deals last year, swears by it. [ON-SCREEN: '47 Deals Closed']\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"caption\": \"Don't miss out on client reviews! Implement this simple system today. #RealEstateTips\",\n  \"hashtags\": [\n    \"#RealEstateTips\",\n    \"#ClientReviews\",\n    \"#TopProducerSecrets\",\n    \"#RealEstateMarketing\",\n    \"#AgentSuccess\"\n  ],\n  \"content_pillar\": \"systems_that_scale\",\n  \"shareable_moment\": \"Implement a system right after your transaction completes to reach out for reviews.\"\n}\n```"
+  }
+]

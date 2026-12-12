@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "00:03:35",
+      "end_timestamp": "00:04:01",
+      "quote": "The hook is the first two seconds of the video. If you don't have them in the first two seconds, you don't have them.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It emphasizes the critical importance of the initial seconds in capturing audience attention.",
+      "suggested_hook": "Why the first two seconds of your video are make-or-break!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Why the first two seconds of your video are make-or-break!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Kim Rittberg shared this on our podcast. You're posting videos, but no one's watching past the first few seconds. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Kim says, 'The hook is the first two seconds of the video. If you don't have them in the first two seconds, you don't have them.' [ON-SCREEN: First 2 Seconds Matter] Most agents start with their name. Top producers start with a story or a question. [ON-SCREEN: Start with Story/Question]\",\n    \"REFRAME/APPLICATION\": \"This matters because attention spans are shorter than ever. You can try this today. Start your next video with a bold question or a surprising fact. Kim's clients have seen engagement skyrocket using this tactic.\",\n    \"CTA\": \"Are you using a strong hook in your videos — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Hook your audience in the first 2 seconds or lose them forever. #VideoMarketing\",\n  \"HASHTAGS\": [\"#VideoMarketing\", \"#RealEstateTips\", \"#ContentCreation\", \"#AgentAdvice\", \"#HookStrategy\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"The hook is the first two seconds of the video. If you don't have them in the first two seconds, you don't have them.\"\n}\n```"
+  }
+]

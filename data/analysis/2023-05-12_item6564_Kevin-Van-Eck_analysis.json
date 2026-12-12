@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Kevin Van Eck",
+    "title": "Executive Vice President of Innovation",
+    "company": "Christie's International Real Estate",
+    "production_level": null,
+    "specialty": "Innovation, technology, agent performance",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Agent recruitment and retention",
+    "Leveraging feeder markets",
+    "Impact of AI on real estate",
+    "Content creation and marketing",
+    "Brokerage evaluation and switching"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Fear of AI replacing REALTORS",
+      "solution_summary": "AI cannot replace the emotional guidance and relationship-building that REALTORS provide.",
+      "timestamp": "09:03"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Agents not standing out in a crowded market",
+      "solution_summary": "Create unique, engaging content that resonates with your audience beyond just real estate transactions.",
+      "timestamp": "43:22"
+    },
+    {
+      "category": "money_business",
+      "specific_problem": "Choosing the right brokerage",
+      "solution_summary": "Evaluate brokerages based on support, technology, and alignment with personal brand, not just commission splits.",
+      "timestamp": "19:24"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode discusses how to leverage technology and feeder markets to grow your business.",
+      "key_takeaway": "Focus on building relationships and leveraging unique market insights to differentiate yourself."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Provides insights on evaluating and potentially switching brokerages to better support business growth.",
+      "key_takeaway": "Assess your current brokerage's offerings and explore other options that might better support your goals."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "09:03",
+      "end_timestamp": "10:15",
+      "quote": "AI cannot replace the emotional guidance and relationship-building that REALTORS provide.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the notion that AI will replace REALTORS, emphasizing the irreplaceable human element.",
+      "suggested_hook": "Will AI take over the real estate industry? Here's why REALTORS are irreplaceable."
+    },
+    {
+      "timestamp": "43:22",
+      "end_timestamp": "44:30",
+      "quote": "If it doesn't make you stop scrolling, then don't post it.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a clear guideline for creating engaging content.",
+      "suggested_hook": "Struggling to create engaging content? Here's a simple rule to follow."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Identify and leverage feeder markets by researching direct flight routes.",
+      "context": "Use this information to build referral networks and target marketing efforts.",
+      "timestamp": "29:10"
+    },
+    {
+      "tactic": "Create content that resonates with your audience's interests beyond real estate.",
+      "context": "Engage your audience by sharing content related to their hobbies and lifestyle.",
+      "timestamp": "43:22"
+    }
+  ],
+  "quotable_insights": [
+    "Real estate is an emotional transaction; AI cannot replace the human element.",
+    "If it doesn't make you stop scrolling, then don't post it."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "Active Rain",
+      "context": "Used as a platform for real estate agents to learn and connect."
+    }
+  ],
+  "episode_summary": "In this episode, Kevin Van Eck discusses the importance of leveraging technology and feeder markets to grow a real estate business. He emphasizes the irreplaceable human element in real estate transactions and provides insights on evaluating brokerages to ensure they align with an agent's goals. The conversation also covers creating engaging content that resonates with an audience's interests beyond real estate.",
+  "_metadata": {
+    "source_file": "2023-05-12_item6564_Kevin-Van-Eck",
+    "analyzed_at": "2026-12-12T18:45:43.020951",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

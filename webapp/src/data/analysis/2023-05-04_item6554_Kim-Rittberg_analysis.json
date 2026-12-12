@@ -1,0 +1,66 @@
+{
+  "guest_info": {
+    "name": "Kim Rittberg",
+    "title": "Media Executive",
+    "company": "Not mentioned",
+    "production_level": "Not mentioned",
+    "specialty": "Content Marketing and Video Creation",
+    "location": "Not mentioned"
+  },
+  "main_topics": [
+    "The Three E's of Video Content",
+    "Importance of a Strong Hook in Videos",
+    "Creating Emotional and Entertaining Content",
+    "Using Personal Stories in Marketing",
+    "Leveraging Pop Culture in Content"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "Creating engaging social media content",
+      "solution_summary": "Use the Three E's: Educational, Emotional, and Entertaining content with a strong hook and personal stories.",
+      "timestamp": "00:02:25"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights into creating engaging content that can help build a personal brand.",
+      "key_takeaway": "Focus on creating content that is educational, emotional, or entertaining to connect with your audience."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "00:03:35",
+      "end_timestamp": "00:04:01",
+      "quote": "The hook is the first two seconds of the video. If you don't have them in the first two seconds, you don't have them.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It emphasizes the critical importance of the initial seconds in capturing audience attention.",
+      "suggested_hook": "Why the first two seconds of your video are make-or-break!"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use a strong hook in the first two seconds of your video.",
+      "context": "To capture and maintain the viewer's attention.",
+      "timestamp": "00:03:35"
+    }
+  ],
+  "quotable_insights": [
+    "Pets and babies are the best content for video."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for real estate agents to generate more business."
+    }
+  ],
+  "episode_summary": "In this episode, Kim Rittberg discusses the Three E's of creating effective video content: Educational, Emotional, and Entertaining. She emphasizes the importance of a strong hook in the first two seconds of a video to capture attention. Kim also shares insights on using personal stories and pop culture to engage audiences and build a personal brand.",
+  "_metadata": {
+    "source_file": "2023-05-04_item6554_Kim-Rittberg",
+    "analyzed_at": "2026-12-12T18:45:21.493683",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

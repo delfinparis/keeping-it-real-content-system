@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Tony Clark",
+    "title": "Real Estate Agent",
+    "company": "Beverly and Company, House Haven",
+    "production_level": "$40M+ producer in first 18 months",
+    "specialty": "Investment Real Estate",
+    "location": "California, Tennessee"
+  },
+  "main_topics": [
+    "Investment Real Estate Strategy",
+    "Importance of Systems in Real Estate",
+    "Lead Generation and Conversion",
+    "Real Estate Market Dynamics",
+    "CRM Development for Real Estate"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Finding the right niche and clients",
+      "solution_summary": "Focus on a specific niche, such as buy-and-hold investors needing loans, and attend relevant meetups and forums.",
+      "timestamp": "10:00"
+    },
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Converting leads effectively",
+      "solution_summary": "Implement automated follow-ups and personalize communication to increase lead conversion rates.",
+      "timestamp": "29:00"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Managing client relationships and tasks",
+      "solution_summary": "Use a CRM to track client interactions, set tasks, and automate follow-ups.",
+      "timestamp": "23:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Tony's rapid success in real estate is a blueprint for those looking to scale quickly.",
+      "key_takeaway": "Niche down and leverage systems to handle high volumes of business efficiently."
+    },
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents can learn how to start strong by focusing on niche markets and using technology.",
+      "key_takeaway": "Identify a niche and use CRM tools to streamline client management and lead conversion."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "10:00",
+      "end_timestamp": "10:45",
+      "quote": "I think the first thing you need to do is find a niche.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a clear, actionable step for new agents.",
+      "suggested_hook": "Struggling to find clients? Here's the first step you need to take."
+    },
+    {
+      "timestamp": "29:00",
+      "end_timestamp": "29:45",
+      "quote": "I realized I was losing leads because my response wasn't instantaneous.",
+      "clip_type": "pattern_reveal",
+      "why_clipworthy": "Highlights the importance of speed in lead conversion.",
+      "suggested_hook": "Are you losing leads without even knowing it? Here's why speed matters."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Automate lead follow-ups with personalized emails and texts.",
+      "context": "Use this tactic to ensure no lead falls through the cracks.",
+      "timestamp": "29:00"
+    },
+    {
+      "tactic": "Attend niche-specific meetups and forums to find clients.",
+      "context": "Focus on events where your target clients are likely to be.",
+      "timestamp": "12:00"
+    }
+  ],
+  "quotable_insights": [
+    "Whether you're buying one house or a thousand, it all comes down to the numbers.",
+    "Find one thing about your market that most real estate agents don't know."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "Bigger Pockets",
+      "context": "Recommended for networking and learning about real estate investment."
+    }
+  ],
+  "episode_summary": "In this episode, Tony Clark shares how he achieved over $40 million in sales in his first 18 months as a REALTOR by focusing on investment real estate and leveraging systems. He discusses the importance of niching down, using CRMs for client management, and the role of quick lead follow-up in conversion success.",
+  "_metadata": {
+    "source_file": "2023-05-19_item6568_Tony-Clark",
+    "analyzed_at": "2026-12-12T18:45:53.390042",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

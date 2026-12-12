@@ -1,0 +1,87 @@
+{
+  "guest_info": {
+    "name": "Kim Rittberg",
+    "title": "Award-winning Video Producer",
+    "company": "Self-employed",
+    "production_level": null,
+    "specialty": "Video production and coaching for real estate agents",
+    "location": "New York City"
+  },
+  "main_topics": [
+    "Overcoming video procrastination",
+    "Engagement through social media",
+    "Building personal brand through video",
+    "Practical video tips for real estate agents"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "Real estate agents struggling to get on video",
+      "solution_summary": "Start by having a friend or family member interview you to ease into being on camera.",
+      "timestamp": "05:00"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Agents not engaging with their audience on social media",
+      "solution_summary": "Use Instagram stories and polls to create interactive content that encourages engagement.",
+      "timestamp": "08:00"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Fear of appearing on camera",
+      "solution_summary": "Understand that everyone dislikes their first videos; practice makes it easier.",
+      "timestamp": "17:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents often struggle with creating video content.",
+      "key_takeaway": "Start small by being interviewed by someone you trust to build confidence."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Intermediate agents may not be leveraging video effectively for engagement.",
+      "key_takeaway": "Use disappearing content like Instagram stories to lower the barrier to entry."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "14:00",
+      "end_timestamp": "14:45",
+      "quote": "As soon as you're selling, you're losing. You have to think of it as a way to build that relationship.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Challenges the conventional sales-focused approach in real estate.",
+      "suggested_hook": "Why selling might be hurting your real estate business more than helping."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use Instagram polls to engage your audience.",
+      "context": "When posting stories, ask simple questions to encourage interaction.",
+      "timestamp": "09:00"
+    },
+    {
+      "tactic": "Be a guest on someone else's video.",
+      "context": "Leverage others' platforms to ease into video content creation.",
+      "timestamp": "07:00"
+    }
+  ],
+  "quotable_insights": [
+    "As soon as you're selling, you're losing. You have to think of it as a way to build that relationship."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "course",
+      "name": "From Camera Shy to Camera Shine",
+      "context": "A course to help agents become confident on camera with a 10-day challenge."
+    }
+  ],
+  "episode_summary": "In this episode, Kim Rittberg shares actionable strategies for real estate agents to overcome the fear of being on camera and effectively use video to build their personal brand. She emphasizes the importance of engagement over selling and provides practical tips like using Instagram stories and being a guest on others' videos to ease into content creation.",
+  "_metadata": {
+    "source_file": "2023-05-22_item6572_Kim-Rittberg",
+    "analyzed_at": "2026-12-12T18:46:02.751998",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

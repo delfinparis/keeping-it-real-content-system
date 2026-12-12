@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "10:00",
+      "end_timestamp": "10:45",
+      "quote": "I will talk you out of a home if it's a bad financial investment.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights the importance of integrity in real estate.",
+      "suggested_hook": "Why honesty should be your top priority as a REALTOR."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Would you walk away from a bad deal to protect your client?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Sergio Nazzaro, a top real estate agent, shared a powerful insight on our podcast. You're showing homes, and you know this one isn't right financially for your client. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Sergio said, 'I will talk you out of a home if it's a bad financial investment.' [ON-SCREEN: Talk clients out of bad deals] Most agents focus on closing the deal. Top producers prioritize integrity and long-term relationships. [ON-SCREEN: Integrity builds trust]\",\n    \"REFRAME/APPLICATION\": \"This matters because your reputation is your currency. You can start applying this today by evaluating each property as if it were your own investment. [ON-SCREEN: Protect your client's interests]\",\n    \"CTA\": \"Have you ever advised a client against a purchase — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Honesty first: Why integrity is your best asset in real estate. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#Integrity\", \"#RealtorLife\", \"#ClientFirst\", \"#RealEstateAdvice\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"Most agents focus on closing the deal. Top producers prioritize integrity and long-term relationships.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "43:00",
+      "end_timestamp": "43:45",
+      "quote": "95% of people are consumers, 5% are creators. Be a part of the creator group.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to shift from consuming to creating content.",
+      "suggested_hook": "Are you a consumer or a creator in the real estate world?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Are you a consumer or a creator in the real estate world?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Sergio Nazzaro, a successful agent, says 95% of people are consumers, only 5% are creators. If you're just consuming content, you're missing out on potential leads and growth.\",\n    \"INSIGHT\": \"Sergio emphasizes, 'Be a part of the creator group.' [ON-SCREEN: 95% consumers, 5% creators] Most agents scroll through social media. Top producers create content that attracts clients. [ON-SCREEN: Create, Don't Consume] Shift your mindset from consuming to creating. [ON-SCREEN: Mindset Shift]\",\n    \"REFRAME/APPLICATION\": \"This matters because creating content can generate leads today. Start by sharing a client success story this week. [ON-SCREEN: Start Today] Sergio transitioned from military to real estate and leverages this approach to maintain client relationships.\",\n    \"CTA\": \"Are you creating content — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Are you a consumer or a creator? Shift your mindset and start creating today!\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ContentCreation\", \"#MindsetShift\", \"#LeadGeneration\", \"#AgentSuccess\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents scroll through social media. Top producers create content that attracts clients.\"\n}\n```"
+  }
+]

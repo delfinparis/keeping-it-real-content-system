@@ -1,0 +1,96 @@
+{
+  "guest_info": {
+    "name": "Sam Sawyer",
+    "title": "VP of Real Estate Operations",
+    "company": "Pinnacle Realty Advisors",
+    "production_level": "NAR 30 under 30",
+    "specialty": "Brokerage as a Service",
+    "location": "Austin, Texas"
+  },
+  "main_topics": [
+    "Brokerage as a Service Model",
+    "Agent Recruitment and Retention",
+    "Real Estate Market Trends",
+    "Agent Branding and Independence",
+    "Challenges in Traditional Brokerage Models"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Traditional brokerage models are not adapting to modern needs.",
+      "solution_summary": "Pinnacle Realty Advisors offers a subscription-based model allowing agents to choose their own tools and services, providing flexibility and cost savings.",
+      "timestamp": "08:00"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Agents struggling to find leads in a challenging market.",
+      "solution_summary": "Encourages agents to reach out to past clients and offer free CMAs to stay top-of-mind and generate referrals.",
+      "timestamp": "24:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode discusses innovative brokerage models that can maximize earnings and provide more autonomy.",
+      "key_takeaway": "Consider alternative brokerage models that offer more control and higher commission retention."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Provides strategies for lead generation and maintaining client relationships.",
+      "key_takeaway": "Use personalized outreach like handwritten notes and CMAs to generate business."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "08:00",
+      "end_timestamp": "09:00",
+      "quote": "We're really trying to build a platform where the agents can pick the brokerage plan they want.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights a unique selling proposition of the brokerage model.",
+      "suggested_hook": "Discover a brokerage model that puts agents in control."
+    },
+    {
+      "timestamp": "24:00",
+      "end_timestamp": "25:00",
+      "quote": "There's always people moving and there's always transactions happening.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to adopt a proactive mindset in any market condition.",
+      "suggested_hook": "Why the market is never truly slow for proactive agents."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Offer free CMAs to past clients and friends.",
+      "context": "Use this tactic to maintain relationships and generate referrals.",
+      "timestamp": "24:00"
+    },
+    {
+      "tactic": "Write handwritten notes to clients weekly.",
+      "context": "Strengthen client relationships and stay top-of-mind.",
+      "timestamp": "25:00"
+    }
+  ],
+  "quotable_insights": [
+    "There's always people moving and there's always transactions happening.",
+    "The agent's name is way more important than the brokerage name."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "Pinnacle Realty Advisors",
+      "context": "Learn more about the brokerage as a service model."
+    },
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Technology partner for lead generation and CRM."
+    }
+  ],
+  "episode_summary": "In this episode, Sam Sawyer discusses the innovative 'brokerage as a service' model offered by Pinnacle Realty Advisors, which allows agents to choose their own tools and services, maximizing their earnings and independence. He also provides actionable strategies for lead generation and maintaining client relationships, emphasizing the importance of personalized outreach and proactive engagement in any market condition.",
+  "_metadata": {
+    "source_file": "2023-05-11_item6560_Sam-Sawyer",
+    "analyzed_at": "2026-12-12T18:45:33.127956",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}
