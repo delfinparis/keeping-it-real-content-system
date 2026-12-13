@@ -1,0 +1,92 @@
+{
+  "guest_info": {
+    "name": "George Doulamis",
+    "title": "Top Producer",
+    "company": "Blankenship Group, Engel and Völkers",
+    "production_level": "Top team in area, outsold competition by $100M",
+    "specialty": "Luxury real estate",
+    "location": "Destin and 30A corridor, Florida"
+  },
+  "main_topics": [
+    "Luxury real estate sales",
+    "Phone prospecting techniques",
+    "Service excellence from hospitality",
+    "Building client relationships",
+    "Market-specific strategies"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Fear of phone prospecting",
+      "solution_summary": "Develop scripts with authentic curiosity and practice tonality to engage potential clients effectively.",
+      "timestamp": "20:00"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Lack of communication with clients",
+      "solution_summary": "Implement a standard operating procedure for weekly updates to clients, even when there's no activity.",
+      "timestamp": "14:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Standing out in a competitive market",
+      "solution_summary": "Leverage service excellence learned from hospitality to create a unique client experience.",
+      "timestamp": "08:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides insights on how to excel in luxury real estate by leveraging service skills and strategic prospecting.",
+      "key_takeaway": "Develop a strong service-oriented approach and refine your communication skills to dominate in high-end markets."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "23:00",
+      "end_timestamp": "23:45",
+      "quote": "How in the world did this thing not sell?",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This question demonstrates a unique approach to engaging potential clients by showing genuine curiosity.",
+      "suggested_hook": "Want to know the secret question that lands luxury listings?"
+    },
+    {
+      "timestamp": "08:30",
+      "end_timestamp": "09:15",
+      "quote": "Create a business where clients cannot imagine transacting without you.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "This mindset shift emphasizes the importance of becoming indispensable to clients.",
+      "suggested_hook": "How to become the go-to agent in your market."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Weekly client communication",
+      "context": "Keep clients informed even when there's no activity to build trust and demonstrate ongoing effort.",
+      "timestamp": "14:00"
+    },
+    {
+      "tactic": "Use of tonality in calls",
+      "context": "Adjust your voice to convey confidence and curiosity, making calls more engaging.",
+      "timestamp": "22:00"
+    }
+  ],
+  "quotable_insights": [
+    "Create a world where your clients cannot imagine transacting without you.",
+    "How in the world did this thing not sell?"
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for real estate agents to generate more business."
+    }
+  ],
+  "episode_summary": "In this episode, George Doulamis shares his journey from hospitality to becoming a top luxury real estate producer. He discusses the importance of service excellence, effective communication, and strategic phone prospecting. Listeners will learn how to stand out in competitive markets by creating unique client experiences and leveraging high-level networking.",
+  "_metadata": {
+    "source_file": "2023-04-28_item6546_George-Doulamis",
+    "analyzed_at": "2026-12-13T17:53:34.517968",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

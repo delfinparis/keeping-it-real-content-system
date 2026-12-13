@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Amy Corr",
+    "title": "Managing Broker",
+    "company": "At Properties, Christie's International Real Estate",
+    "production_level": "Not specified",
+    "specialty": "Coaching, training, and business planning",
+    "location": "Chicago, IL"
+  },
+  "main_topics": [
+    "Agent recruitment and retention",
+    "Building and managing successful teams",
+    "Creating raving fans and client relationships",
+    "Emotional intelligence in real estate transactions",
+    "Branding and marketing strategies"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "Agents struggle with authenticity in their branding.",
+      "solution_summary": "Incorporate personal interests into your real estate practice to attract like-minded clients.",
+      "timestamp": "39:00"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Handling emotional client reactions during transactions.",
+      "solution_summary": "Use techniques like the 'accusation audit' to prepare clients for bad news and manage expectations.",
+      "timestamp": "47:01"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Agents are unsure how to generate leads without being pushy.",
+      "solution_summary": "Focus on providing value and being a connector in your community to naturally attract leads.",
+      "timestamp": "24:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights on building a personal brand and managing client relationships effectively.",
+      "key_takeaway": "Authenticity and providing consistent value are key to becoming a top producer."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "The episode discusses strategies for building and managing successful real estate teams.",
+      "key_takeaway": "Identify roles within your team and focus on your strengths while delegating other tasks."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "24:00",
+      "end_timestamp": "25:30",
+      "quote": "Focus on the give. What can I give to them today that's gonna change their life?",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It challenges the conventional approach of asking for business by emphasizing value creation.",
+      "suggested_hook": "Want to attract more clients? Focus on giving, not asking."
+    },
+    {
+      "timestamp": "47:01",
+      "end_timestamp": "48:00",
+      "quote": "Use the 'accusation audit' to prepare clients for bad news.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a specific technique for managing client expectations.",
+      "suggested_hook": "Delivering bad news to clients? Here's a technique to soften the blow."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use social media to identify opportunities to provide value to your network.",
+      "context": "Monitor platforms like Facebook for ways to connect people and solve problems.",
+      "timestamp": "24:55"
+    },
+    {
+      "tactic": "Conduct an 'accusation audit' before delivering bad news.",
+      "context": "Prepare clients emotionally by setting expectations for disappointment.",
+      "timestamp": "47:01"
+    }
+  ],
+  "quotable_insights": [
+    "The best agents are the best connectors.",
+    "Focus on the give, not the ask."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "Never Split the Difference",
+      "context": "Recommended for learning negotiation techniques applicable to real estate."
+    }
+  ],
+  "episode_summary": "In this episode, Amy Corr discusses the importance of authenticity and value creation in building a successful real estate career. She offers insights into managing client relationships with emotional intelligence and shares strategies for building effective teams. The episode emphasizes the power of being a connector and providing consistent value to create raving fans and attract more business.",
+  "_metadata": {
+    "source_file": "2023-04-20_item6534_Amy-Corr",
+    "analyzed_at": "2026-12-13T17:53:11.806736",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

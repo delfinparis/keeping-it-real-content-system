@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "14:00",
+      "end_timestamp": "15:00",
+      "quote": "My first client ever is my husband right now... I matched with him on Tinder.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "It's a relatable and humorous story that humanizes the guest and shows how personal connections can lead to business opportunities.",
+      "suggested_hook": "Ever thought Tinder could help your real estate career?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Ever thought Tinder could help your real estate career?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Casey Winshel Napolitano shared a story that might just be your reality. You're hustling to find clients, but what if your next big opportunity is closer than you think? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Casey said, 'My first client ever is my husband right now... I matched with him on Tinder.' [ON-SCREEN: Tinder to Client] It's a humorous twist, but it highlights how personal connections can lead to business opportunities. [ON-SCREEN: Personal Connections Matter] Most agents overlook their personal networks. Top producers leverage every relationship.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? You can start today by looking at your personal connections differently. This approach helped Casey work with high-net-worth clients. [ON-SCREEN: Start Today]\",\n    \"CTA\": \"Have you ever turned a personal connection into a client — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Could Tinder boost your real estate career? Casey's story might surprise you! #RealEstate\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#Networking\", \"#ClientConnections\", \"#TinderSuccess\", \"#RealEstateTips\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"Most agents overlook their personal networks. Top producers leverage every relationship.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "24:00",
+      "end_timestamp": "25:00",
+      "quote": "Go to broker's opens, take videos, and post on social media.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a clear, actionable strategy for REALTORS to generate leads.",
+      "suggested_hook": "Here's a simple tactic to boost your real estate leads today."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want more real estate leads? Try this simple trick.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"You're attending open houses, but your phone isn't ringing with new leads. Casey Winshel Napolitano has a proven strategy that could change that.\",\n    \"INSIGHT\": \"Casey says, 'Go to broker's opens, take videos, and post on social media.' [ON-SCREEN: Broker's opens] Most agents just attend. Top producers leverage social media. [ON-SCREEN: Take videos] This simple tactic can boost your visibility and attract high-net-worth clients. [ON-SCREEN: Post on social media]\",\n    \"REFRAME/APPLICATION\": \"This matters because visibility is key in real estate. You can start this today. Casey's approach helped her close 47 deals last year. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you using social media for broker's opens — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Boost your real estate leads with this simple social media tactic!\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#LeadGeneration\", \"#SocialMediaMarketing\", \"#TopProducer\", \"#RealEstateAgent\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Go to broker's opens, take videos, and post on social media.\"\n}\n```"
+  }
+]

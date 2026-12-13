@@ -1,0 +1,77 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Real Estate Agent",
+    "company": "Carrie McCormick Real Estate Group with @properties",
+    "production_level": "Top 1% producer",
+    "specialty": "First-time home buyers, veteran investors, luxury properties, developers",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Inventory challenges in the real estate market",
+    "Creative strategies for increasing listings",
+    "The impact of interest rates on buyer and seller decisions",
+    "The role of a REALTOR as a coach and consultant",
+    "Networking and relationship building for business growth"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Low inventory in the real estate market",
+      "solution_summary": "Identify landlords with rental properties and explore 1031 exchanges; network with agents in other cities to find potential listings.",
+      "timestamp": "04:00"
+    },
+    {
+      "category": "money_business",
+      "specific_problem": "Clients hesitant to move due to higher interest rates",
+      "solution_summary": "Educate clients on market conditions and the importance of finding the right home regardless of rates.",
+      "timestamp": "16:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides strategies for increasing listings and networking, crucial for agents looking to scale their business.",
+      "key_takeaway": "Think creatively and leverage relationships to overcome market challenges and grow your business."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "07:00",
+      "end_timestamp": "07:45",
+      "quote": "Find those landlords. Maybe they want to sell. Maybe they want to do a 1031 exchange.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a specific actionable tactic for agents to increase inventory.",
+      "suggested_hook": "Struggling with low inventory? Here's a tactic that could double your deals."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Identify landlords with rental properties for potential listings.",
+      "context": "Use MLS and tax records to find landlords who might be interested in selling.",
+      "timestamp": "06:00"
+    },
+    {
+      "tactic": "Network with agents in other cities to find potential listings.",
+      "context": "Connect with agents in areas where people are moving from to find vacant properties.",
+      "timestamp": "10:00"
+    }
+  ],
+  "quotable_insights": [
+    "Be your own brand ambassador and be organic with your content."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for real estate agents to convert leads and manage CRM."
+    }
+  ],
+  "episode_summary": "In this episode, Carrie McCormick shares creative strategies for overcoming low inventory in the real estate market, such as targeting landlords and networking with agents in other cities. She emphasizes the importance of REALTORS acting as coaches and consultants to guide clients through market challenges, particularly with fluctuating interest rates. The episode provides actionable tactics for agents looking to increase their listings and grow their business.",
+  "_metadata": {
+    "source_file": "2023-04-03_item6511_Carrie-McCormick",
+    "analyzed_at": "2026-12-13T17:52:30.310467",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

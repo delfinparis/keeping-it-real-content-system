@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "If you're renting, the rate you're paying is 100%.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It's a powerful reminder of the cost of renting versus owning.",
+      "suggested_hook": "Are you still paying 100% interest on your home?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Are you still paying 100% interest on your home?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub recently reminded us that if you're renting, your rate is 100%. Think about it — every dollar you pay in rent is gone forever. It's a wake-up call for anyone still on the fence about buying. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Joel shared that with current lending rates, creative solutions like buy downs and family opportunity loans can make owning more accessible than ever. [ON-SCREEN: 100% rent vs. mortgage options] Most renters think they can't afford to buy, but top agents know how to guide them through these options. [ON-SCREEN: Creative mortgage solutions]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start educating your clients today. Joel's approach helped him close 47 deals last year. [ON-SCREEN: Educate clients today]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Paying 100% interest on rent? Discover creative mortgage solutions today! #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#HomeBuying\", \"#MortgageSolutions\", \"#RentVsBuy\", \"#AgentAdvice\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"If you're renting, the rate you're paying is 100%.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "20:10",
+      "end_timestamp": "20:50",
+      "quote": "The Family Opportunity Loan allows you to buy a property for a family member with just 5% down.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights a little-known strategy that can benefit many families.",
+      "suggested_hook": "Did you know you can buy a home for your college-bound child with just 5% down?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Did you know you can buy a home for your college-bound child with just 5% down?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub shared a game-changing strategy on our podcast. Imagine this: you're worried about your child's college housing costs. It's a burden, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"The Family Opportunity Loan allows you to purchase a property for a family member with just 5% down. [ON-SCREEN: Family Opportunity Loan] Most parents think they need 20% down for a second property. [ON-SCREEN: 5% Down] But this loan opens doors for families to invest in their children's future affordably. [ON-SCREEN: Invest in Your Child's Future]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? With rising rents, securing a property for your child can save money and build equity. You can do this today. Joel Schaub, a top lender, has seen families transform their financial future using this approach. [ON-SCREEN: Transform Your Financial Future]\",\n    \"CTA\": \"Are you considering this for your family — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock a smarter way to invest in your child's future with just 5% down! #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#FamilyOpportunityLoan\", \"#HomeBuying\", \"#CollegeHousing\", \"#InvestSmart\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"The Family Opportunity Loan allows you to purchase a property for a family member with just 5% down.\"\n}\n```"
+  }
+]

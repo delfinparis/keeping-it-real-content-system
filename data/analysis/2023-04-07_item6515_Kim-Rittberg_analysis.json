@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Kim Rittberg",
+    "title": "Video and Podcast Coach",
+    "company": null,
+    "production_level": null,
+    "specialty": "Helping real estate agents grow their leads, income, and credibility with video and podcasts",
+    "location": null
+  },
+  "main_topics": [
+    "Overcoming camera shyness",
+    "The importance of video in real estate",
+    "Engaging with social media followers",
+    "Mindset shifts for video content creation",
+    "Practical tips for creating video content"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "Camera shyness preventing agents from creating video content",
+      "solution_summary": "Shift from 'supermodel mode' to 'teacher mode' and practice being authentic on camera.",
+      "timestamp": "03:39"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Lack of engagement and leads from social media",
+      "solution_summary": "Consistently create and share video content to engage dormant leads and attract new clients.",
+      "timestamp": "04:37"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Negative self-talk and fear of judgment",
+      "solution_summary": "Focus on speaking to your ideal client and ignore negative voices.",
+      "timestamp": "07:35"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents often struggle with putting themselves out there on social media.",
+      "key_takeaway": "Start small with Instagram Stories to build confidence and gradually increase video content."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Intermediate agents may have plateaued in lead generation.",
+      "key_takeaway": "Consistent video content can reactivate dormant leads and expand your reach."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "06:42",
+      "end_timestamp": "07:10",
+      "quote": "Hiding from the camera means hiding from clients.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It's a powerful statement that challenges agents to rethink their approach to video.",
+      "suggested_hook": "Are you hiding from potential clients without even realizing it?"
+    },
+    {
+      "timestamp": "09:49",
+      "end_timestamp": "10:06",
+      "quote": "I've tripled my speaking engagements and quadrupled my inbound leads.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Demonstrates the tangible benefits of overcoming camera shyness.",
+      "suggested_hook": "Want to quadruple your leads? Here's how video can transform your business."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use Instagram Stories to practice being on camera",
+      "context": "Start with casual, day-in-the-life videos to build comfort and engagement.",
+      "timestamp": "12:04"
+    },
+    {
+      "tactic": "Engage with followers using Instagram poll stickers",
+      "context": "Use polls to interact with your audience and gauge engagement.",
+      "timestamp": "13:20"
+    },
+    {
+      "tactic": "Practice your pitch to reduce filler words",
+      "context": "Regularly rehearse your introduction and key messages to improve delivery.",
+      "timestamp": "15:01"
+    }
+  ],
+  "quotable_insights": [
+    "Hiding from the camera means hiding from clients.",
+    "You are your unique special sauce."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "kimritberg.com",
+      "context": "Offers free downloads and resources for creating high-quality video content."
+    }
+  ],
+  "episode_summary": "In this episode, Kim Rittberg shares actionable insights on overcoming camera shyness and leveraging video to boost real estate business. She emphasizes the importance of consistent video content for lead generation and provides practical tips for engaging with social media followers. Listeners will learn mindset shifts and tactical strategies to enhance their personal brand and attract more clients.",
+  "_metadata": {
+    "source_file": "2023-04-07_item6515_Kim-Rittberg",
+    "analyzed_at": "2026-12-13T17:52:39.781048",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

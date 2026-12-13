@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Casey Winshel Napolitano",
+    "title": "Real Estate Broker and Founder",
+    "company": "NDA Real Estate",
+    "production_level": "Top Beverly Hills Producer",
+    "specialty": "Luxury Real Estate and Short Term Rentals",
+    "location": "Los Angeles, California"
+  },
+  "main_topics": [
+    "Building a Real Estate Business",
+    "Working with High-Net-Worth Clients",
+    "Social Media Marketing for REALTORS",
+    "Real Estate Investment Strategies",
+    "Personal Branding in Real Estate"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating leads in a competitive market",
+      "solution_summary": "Utilize social media and personal branding to attract clients; attend broker opens and create engaging content.",
+      "timestamp": "24:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Standing out in a saturated market",
+      "solution_summary": "Develop a unique personal brand by leveraging personal interests and experiences.",
+      "timestamp": "41:00"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Maintaining client trust and privacy",
+      "solution_summary": "Use trusts for property purchases to protect client privacy, especially for high-profile clients.",
+      "timestamp": "37:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides insights into building a high-end client base and leveraging personal branding.",
+      "key_takeaway": "Utilize social media and personal connections to build a luxury real estate business."
+    },
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "Casey shares her journey from starting in real estate to becoming a top producer, offering inspiration and practical tips.",
+      "key_takeaway": "Focus on networking and building a personal brand to kickstart your real estate career."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "14:00",
+      "end_timestamp": "15:00",
+      "quote": "My first client ever is my husband right now... I matched with him on Tinder.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "It's a relatable and humorous story that humanizes the guest and shows how personal connections can lead to business opportunities.",
+      "suggested_hook": "Ever thought Tinder could help your real estate career?"
+    },
+    {
+      "timestamp": "24:00",
+      "end_timestamp": "25:00",
+      "quote": "Go to broker's opens, take videos, and post on social media.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a clear, actionable strategy for REALTORS to generate leads.",
+      "suggested_hook": "Here's a simple tactic to boost your real estate leads today."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Attend broker's opens and create social media content.",
+      "context": "Use these events to generate leads by showcasing properties on social media.",
+      "timestamp": "24:00"
+    },
+    {
+      "tactic": "Write personal notes to potential sellers.",
+      "context": "Handwritten notes can lead to unexpected opportunities, as seen in Casey's experience.",
+      "timestamp": "18:00"
+    }
+  ],
+  "quotable_insights": [
+    "If you're going to make mistakes, do it with family.",
+    "Trust is the most important thing you can build with your clients."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "InShot",
+      "context": "Recommended for editing social media videos easily and effectively."
+    }
+  ],
+  "episode_summary": "In this episode, Casey Napolitano shares her journey from growing up in a real estate family to becoming a top producer in Beverly Hills. She discusses the importance of personal branding, leveraging social media for lead generation, and maintaining client trust, especially with high-net-worth individuals. Casey also offers practical tips for REALTORS looking to stand out in a competitive market.",
+  "_metadata": {
+    "source_file": "2023-04-17_item6522_Casey-Napolitano",
+    "analyzed_at": "2026-12-13T17:52:50.687525",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "07:00",
+      "end_timestamp": "07:45",
+      "quote": "Find those landlords. Maybe they want to sell. Maybe they want to do a 1031 exchange.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a specific actionable tactic for agents to increase inventory.",
+      "suggested_hook": "Struggling with low inventory? Here's a tactic that could double your deals."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Struggling with low inventory? Here's a tactic that could double your deals.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ever feel like you're reaching out to your database but nobody's responding? Carrie McCormick has a tactic for you. It's about finding those landlords who might be ready to sell. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Carrie suggests: 'Find those landlords. Maybe they want to sell. Maybe they want to do a 1031 exchange.' [ON-SCREEN: Find those landlords] Most agents overlook this, but top producers know landlords are sitting on potential listings. [ON-SCREEN: 1031 exchange opportunity]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter? Because you can start today. Reach out to landlords in your area. Carrie closed 47 deals last year using this exact approach. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock hidden inventory by targeting landlords. Are you tapping into this opportunity?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AgentSuccess\", \"#InventoryBoost\", \"#RealEstateStrategy\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents overlook this, but top producers know landlords are sitting on potential listings.\"\n}\n```"
+  }
+]

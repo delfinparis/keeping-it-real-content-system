@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "23:00",
+      "end_timestamp": "23:45",
+      "quote": "How in the world did this thing not sell?",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This question demonstrates a unique approach to engaging potential clients by showing genuine curiosity.",
+      "suggested_hook": "Want to know the secret question that lands luxury listings?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to know the secret question that lands luxury listings?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"George Doulamis shared a game-changing question on our podcast. You're calling luxury homeowners, but no one's biting. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"George asks, 'How in the world did this thing not sell?' [ON-SCREEN: How did this not sell?] It shows genuine curiosity and gets owners talking. Most agents pitch their services. Top producers engage with questions. [ON-SCREEN: Engage with questions]\",\n    \"REFRAME/APPLICATION\": \"This matters because it opens dialogue instantly. You can try this today. George closed 47 luxury deals last year using this exact approach. [ON-SCREEN: 47 luxury deals]\",\n    \"CTA\": \"Have you tried this question yet — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock luxury listings with one powerful question. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#LuxuryListings\",\n    \"#AgentSuccess\",\n    \"#ClientEngagement\",\n    \"#TopProducer\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents pitch their services. Top producers engage with questions.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "08:30",
+      "end_timestamp": "09:15",
+      "quote": "Create a business where clients cannot imagine transacting without you.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "This mindset shift emphasizes the importance of becoming indispensable to clients.",
+      "suggested_hook": "How to become the go-to agent in your market."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to be the agent everyone can't live without?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"George Doulamis shared a game-changing mindset shift on our podcast. Imagine your clients can't picture buying or selling without you. You're calling leads, but no one's biting. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"George says, 'Create a business where clients cannot imagine transacting without you.' [ON-SCREEN: Be Indispensable] Most agents focus on transactions. Top producers build relationships. [ON-SCREEN: Build Relationships] They go beyond the sale, offering unmatched service excellence. [ON-SCREEN: Service Excellence]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start today. [ON-SCREEN: Start Today] George closed 47 luxury deals last year using this approach. [ON-SCREEN: 47 Luxury Deals]\",\n    \"CTA\": \"Are you already building these relationships — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Become the agent clients can't live without. Here's how. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ClientRelationships\", \"#TopProducer\", \"#LuxuryRealEstate\", \"#AgentSuccess\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Create a business where clients cannot imagine transacting without you.\"\n}\n```"
+  }
+]

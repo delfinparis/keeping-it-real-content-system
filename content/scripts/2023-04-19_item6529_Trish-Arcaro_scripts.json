@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "25:00",
+      "end_timestamp": "26:00",
+      "quote": "This or something better. If it's meant to be, it will be.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "This phrase encapsulates a positive mindset that can help agents and clients deal with setbacks.",
+      "suggested_hook": "Struggling with a lost deal? Here's a mindset shift that can change everything."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Struggling with a lost deal? This mindset shift can change everything.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ever felt crushed by a deal that slipped through your fingers? Trish Arcaro knows the pain. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Trish shares, 'This or something better. If it's meant to be, it will be.' [ON-SCREEN: This or something better] This mindset helps agents and clients navigate setbacks with positivity. [ON-SCREEN: Navigate setbacks with positivity]\",\n    \"REFRAME/APPLICATION\": \"Why now? Because embracing this can transform your week. Apply it today and see how it shifts your perspective. [ON-SCREEN: Transform your week]\",\n    \"CTA\": \"Have you tried this mindset shift — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Lost a deal? Shift your mindset and watch everything change. #RealEstateMindset\",\n  \"HASHTAGS\": [\"#RealEstateMindset\", \"#AgentTips\", \"#MindsetShift\", \"#RealEstateSuccess\", \"#Positivity\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"This or something better. If it's meant to be, it will be.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "35:00",
+      "end_timestamp": "35:45",
+      "quote": "Write a gratitude letter to your current home to open up new opportunities.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This actionable tip can help clients shift their mindset and attract new opportunities.",
+      "suggested_hook": "Want to attract your dream home? Start with this simple exercise."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to attract your dream home? Start with this simple exercise.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ever feel stuck in your current home, dreaming of something better? Trish Arcaro shared a unique tactic on our podcast that might just unlock new possibilities for you. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Write a gratitude letter to your current home. Trish says this simple act can shift your mindset and open up new opportunities. [ON-SCREEN: Write a gratitude letter] Most people overlook the power of gratitude, but top agents use it to manifest their next big move. [ON-SCREEN: Manifest your next move]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Gratitude can change your perspective and attract what you truly desire. You can do this today and start seeing results. Trish has helped clients transform their real estate journeys with this approach.\",\n    \"CTA\": \"Have you tried this exercise yet — yes or no? Drop your answer below.\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock your dream home with gratitude. 🏡✨ #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#Manifestation\", \"#Gratitude\", \"#DreamHome\", \"#MindsetShift\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Write a gratitude letter to your current home to open up new opportunities.\"\n}\n```"
+  }
+]
