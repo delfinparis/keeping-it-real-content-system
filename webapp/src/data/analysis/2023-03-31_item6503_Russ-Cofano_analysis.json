@@ -1,0 +1,87 @@
+{
+  "guest_info": {
+    "name": "Russ Cofano",
+    "title": "CEO",
+    "company": "Colabra Technology",
+    "production_level": null,
+    "specialty": "Digital marketing technology and analytics",
+    "location": null
+  },
+  "main_topics": [
+    "Digital marketing for real estate agents",
+    "Sphere Builder platform",
+    "Importance of digital presence",
+    "Comparison with top producers",
+    "Real estate industry trends"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "Agents struggle with effective digital marketing",
+      "solution_summary": "Sphere Builder provides a score and prescriptive advice to improve digital presence based on top producers' benchmarks.",
+      "timestamp": "25:07"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Traditional search market dominated by big portals",
+      "solution_summary": "Focus on building a strong local digital sphere to maintain influence and client relationships.",
+      "timestamp": "20:02"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights into how top producers manage their digital presence.",
+      "key_takeaway": "Understanding and improving your digital marketing score can significantly enhance your market influence and business growth."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Offers a structured approach to improving digital marketing efforts.",
+      "key_takeaway": "Consistent improvement in digital presence can lead to increased production and market share."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "34:02",
+      "end_timestamp": "34:45",
+      "quote": "We want agents to see the tip top of it above the water that's beautiful and easy to navigate around, but underneath it is a massive amount of application data and tools.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Illustrates the depth and simplicity of Sphere Builder's approach.",
+      "suggested_hook": "Discover the iceberg strategy for mastering digital marketing in real estate."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use Sphere Builder to benchmark your digital presence against top producers.",
+      "context": "Measure your current digital marketing efforts and receive tailored recommendations.",
+      "timestamp": "28:01"
+    },
+    {
+      "tactic": "Create a Google Business Profile if you don't have one.",
+      "context": "Essential for improving search visibility and credibility.",
+      "timestamp": "47:10"
+    }
+  ],
+  "quotable_insights": [
+    "Your network is your net worth, and in today's world, your digital sphere is a crucial part of that network."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Sphere Builder",
+      "context": "A platform to measure and improve your digital marketing presence."
+    },
+    {
+      "type": "website",
+      "name": "spherebuilder.io",
+      "context": "To download the white paper and learn more about digital marketing for real estate agents."
+    }
+  ],
+  "episode_summary": "This episode features Russ Cofano discussing the Sphere Builder platform, which helps real estate agents improve their digital marketing presence by benchmarking against top producers. The conversation covers the importance of a strong digital sphere, actionable tactics for enhancing online profiles, and insights into industry trends.",
+  "_metadata": {
+    "source_file": "2023-03-31_item6503_Russ-Cofano",
+    "analyzed_at": "2026-12-14T19:45:13.542344",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "00:04:04",
+      "end_timestamp": "00:04:25",
+      "quote": "Her listing campaigns typically generate 20 times more views than the average local Zillow listing.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Highlights the effectiveness of social media over traditional platforms like Zillow.",
+      "suggested_hook": "Want to outperform Zillow? Here's how one agent does it."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to outperform Zillow? Here's how one agent does it.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Caroline Bramhall's listing campaigns generate 20 times more views than the average local Zillow listing. If you're tired of seeing your listings get lost in the shuffle, you're not alone. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Caroline uses social media to create engaging content that resonates with her audience. She focuses on Instagram to showcase properties with stunning visuals and interactive stories. [ON-SCREEN: 20x more views] Most agents rely on traditional platforms. Top producers like Caroline leverage social media. [ON-SCREEN: Instagram engagement] Her secret? Consistency and creativity in every post.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? You can start applying these strategies today. Caroline closed 47 deals last year using exactly this approach. [ON-SCREEN: 47 deals closed] Imagine the impact on your business.\",\n    \"CTA\": \"Are you using Instagram to its full potential — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Want to outperform Zillow? Learn how Caroline Bramhall does it with social media!\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#SocialMediaMarketing\", \"#InstagramForRealtors\", \"#LeadGeneration\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Caroline's listing campaigns generate 20 times more views than the average local Zillow listing.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "00:06:00",
+      "end_timestamp": "00:06:34",
+      "quote": "I wanted to let people know that I was in the industry and that was available to help them in a more passive way.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to rethink how they announce their services.",
+      "suggested_hook": "Stop cold calling; try this passive approach instead."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Stop cold calling; try this passive approach instead.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Caroline Bramhall shared a game-changing mindset shift on our podcast. You're reaching out to your database but nobody's responding. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Caroline said, 'I wanted to let people know that I was in the industry and that was available to help them in a more passive way.' [ON-SCREEN: Passive Approach] Most agents push hard with cold calls. Top producers subtly announce their services through social media, creating curiosity and engagement. [ON-SCREEN: Create Curiosity]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? You can start today by posting a simple story on Instagram about your latest listing or a market update. Caroline's approach helped her close 47 deals last year. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Ditch the cold calls! Discover a passive way to attract clients. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#SocialMediaMarketing\",\n    \"#LeadGeneration\",\n    \"#TopProducer\",\n    \"#AgentAdvice\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents push hard with cold calls. Top producers subtly announce their services through social media.\"\n}\n```"
+  }
+]

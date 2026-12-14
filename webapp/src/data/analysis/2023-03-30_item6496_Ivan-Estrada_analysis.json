@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Ivan Estrada",
+    "title": "Top REALTOR, Author",
+    "company": "Not specifically mentioned",
+    "production_level": "Top 1%, $600M+ in sales",
+    "specialty": "Luxury real estate, branding expert",
+    "location": "Los Angeles, Beverly Hills"
+  },
+  "main_topics": [
+    "Branding and marketing for real estate agents",
+    "Creating video content for real estate",
+    "Differences in marketing luxury vs. average-priced properties",
+    "Using technology like ChatGPT for content creation",
+    "Importance of consistency in video marketing"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "Agents not effectively using video to build their brand",
+      "solution_summary": "Create consistent, value-driven video content that aligns with your brand pillars.",
+      "timestamp": "12:30"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating content ideas for video marketing",
+      "solution_summary": "Use ChatGPT and ask clients for real-time questions to create relevant content.",
+      "timestamp": "30:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Marketing high-net-worth properties",
+      "solution_summary": "Develop detailed marketing proposals with budgets and timelines for luxury listings.",
+      "timestamp": "19:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights into branding and marketing strategies that can elevate an agent's profile.",
+      "key_takeaway": "Develop a strong personal brand and use video consistently to differentiate yourself in the market."
+    },
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents can learn how to start with video marketing and branding even without a track record.",
+      "key_takeaway": "Leverage your unique skills and start creating video content to build credibility."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "16:00",
+      "end_timestamp": "16:45",
+      "quote": "If you can't fix it, feature it. Use your newness as a strength by highlighting the attention you can give to clients.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It provides a fresh perspective on how new agents can position themselves positively.",
+      "suggested_hook": "New to real estate? Here's why that's your biggest asset!"
+    },
+    {
+      "timestamp": "27:00",
+      "end_timestamp": "27:45",
+      "quote": "Consistency in the video game is key. Having a marketing plan for your videos is essential.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Emphasizes the importance of a structured approach to video marketing.",
+      "suggested_hook": "Struggling with video marketing? Here's the secret to success!"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Create separate introductory videos for buyers and sellers.",
+      "context": "Tailor your message to address the specific needs and concerns of each group.",
+      "timestamp": "13:00"
+    },
+    {
+      "tactic": "Use ChatGPT to generate content ideas.",
+      "context": "When you're stuck on what to create, use AI to brainstorm topics.",
+      "timestamp": "30:00"
+    }
+  ],
+  "quotable_insights": [
+    "Your brand is what people say about you when you're not in the room.",
+    "Consistency in the video game is key."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "course",
+      "name": "Brand With",
+      "context": "Ivan's video course to help agents develop video marketing skills."
+    },
+    {
+      "type": "book",
+      "name": "Brand With Purpose",
+      "context": "Ivan's book on building a personal brand."
+    }
+  ],
+  "episode_summary": "In this episode, Ivan Estrada shares his expertise on branding and video marketing for real estate agents. He emphasizes the importance of creating consistent, value-driven content and provides actionable tips for both new and experienced agents. Ivan also discusses how technology like ChatGPT can aid in content creation and highlights the differences in marketing strategies for luxury properties.",
+  "_metadata": {
+    "source_file": "2023-03-30_item6496_Ivan-Estrada",
+    "analyzed_at": "2026-12-14T19:44:54.533296",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

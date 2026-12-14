@@ -1,0 +1,82 @@
+{
+  "guest_info": {
+    "name": "Kim Rittberg",
+    "title": "Digital Content Strategist and On-Camera Coach",
+    "company": "Not specified",
+    "production_level": "Award-winning",
+    "specialty": "Video and social media content for real estate professionals",
+    "location": "Brooklyn, New York"
+  },
+  "main_topics": [
+    "Video content creation for real estate agents",
+    "Social media strategies",
+    "SEO-driven video content",
+    "Timely and trending video content",
+    "Brand messaging and personal branding"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "Struggling to create effective video content",
+      "solution_summary": "Create videos that are entertaining, educational, or emotional to engage viewers and build relationships.",
+      "timestamp": "07:00"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating new leads through video",
+      "solution_summary": "Use SEO-driven videos to increase discoverability and attract new clients.",
+      "timestamp": "10:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides advanced strategies for leveraging video content to expand reach and generate leads.",
+      "key_takeaway": "Position yourself as a neighborhood expert and use SEO-driven content to enhance discoverability."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "09:00",
+      "end_timestamp": "09:45",
+      "quote": "Video has this amazing ability to reach your existing clients or existing network, find new leads, new potential clients and reignite old contacts.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This moment highlights the multifaceted benefits of video content in real estate.",
+      "suggested_hook": "Discover how video can transform your real estate business!"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Position yourself as a neighborhood expert through video tours.",
+      "context": "Create videos showcasing your knowledge of local neighborhoods to build credibility.",
+      "timestamp": "08:00"
+    },
+    {
+      "tactic": "Use trending sounds to increase discoverability.",
+      "context": "Incorporate popular music or sounds in your videos to reach a wider audience on social media platforms.",
+      "timestamp": "14:00"
+    }
+  ],
+  "quotable_insights": [
+    "Always start your video with a headline to grab attention immediately."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "Quora",
+      "context": "Recommended for researching commonly asked questions to create relevant content."
+    },
+    {
+      "type": "website",
+      "name": "Reddit",
+      "context": "Suggested for finding trending topics and questions to address in videos."
+    }
+  ],
+  "episode_summary": "In this episode, Kim Rittberg shares five actionable video strategies for real estate agents to enhance their social media presence and generate leads. She emphasizes the importance of positioning oneself as a neighborhood expert, leveraging SEO-driven content, and utilizing trending sounds to increase discoverability. The episode provides practical tips for creating engaging and effective video content tailored to the real estate industry.",
+  "_metadata": {
+    "source_file": "2023-03-27_item6457_Kim-Rittberg",
+    "analyzed_at": "2026-12-14T19:44:03.201129",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

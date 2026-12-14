@@ -1,0 +1,112 @@
+{
+  "guest_info": {
+    "name": "Caroline Bramhall",
+    "title": "Co-Founder",
+    "company": "The Bramhall Team",
+    "production_level": "$60M+ producer",
+    "specialty": "Social Media Marketing",
+    "location": "Linfield, Massachusetts"
+  },
+  "main_topics": [
+    "Social Media Marketing Strategies",
+    "Lead Generation through Instagram",
+    "AI Tools for Real Estate",
+    "Content Creation and Planning",
+    "Local Business Promotion"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating leads through social media",
+      "solution_summary": "Use Instagram to create engaging content that provides value and generates leads by focusing on local market insights and property tours.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Converting social media views into actual showings",
+      "solution_summary": "Create exclusive pre-market listing videos to generate interest and schedule showings before the property hits the market.",
+      "timestamp": "00:00:11"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Managing client interactions and follow-ups",
+      "solution_summary": "Use AI tools to automate prospecting and follow-up tasks, ensuring timely responses and efficient client management.",
+      "timestamp": "00:53:02"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights into leveraging social media for high-volume lead generation and conversion.",
+      "key_takeaway": "Creating value-driven content on Instagram can significantly boost your real estate business."
+    },
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "Offers a structured approach to using social media effectively for business growth.",
+      "key_takeaway": "Start with a content calendar and focus on providing value to your audience."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "00:04:04",
+      "end_timestamp": "00:04:25",
+      "quote": "Her listing campaigns typically generate 20 times more views than the average local Zillow listing.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Highlights the effectiveness of social media over traditional platforms like Zillow.",
+      "suggested_hook": "Want to outperform Zillow? Here's how one agent does it."
+    },
+    {
+      "timestamp": "00:06:00",
+      "end_timestamp": "00:06:34",
+      "quote": "I wanted to let people know that I was in the industry and that was available to help them in a more passive way.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to rethink how they announce their services.",
+      "suggested_hook": "Stop cold calling; try this passive approach instead."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Create a content calendar for consistent posting.",
+      "context": "Plan your social media content in advance to ensure regular and strategic posting.",
+      "timestamp": "00:18:39"
+    },
+    {
+      "tactic": "Use Instagram Stories for lead generation.",
+      "context": "Offer guides and resources through interactive polls to engage potential clients.",
+      "timestamp": "01:00:34"
+    },
+    {
+      "tactic": "Utilize AI for prospecting and follow-ups.",
+      "context": "Automate tasks to save time and maintain consistent communication with potential clients.",
+      "timestamp": "00:53:02"
+    }
+  ],
+  "quotable_insights": [
+    "You can if you want to. You'll do the best at whatever you actually want to do.",
+    "The more you talk directly to the situation, the better the post is going to perform."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks AI Connect",
+      "context": "For creating better local market content and increasing website traffic."
+    },
+    {
+      "type": "tool",
+      "name": "corded.io",
+      "context": "For identifying agents looking to move and tailoring recruitment messages."
+    },
+    {
+      "type": "tool",
+      "name": "ManyChat",
+      "context": "For automating initial responses on Instagram."
+    }
+  ],
+  "episode_summary": "In this episode, Caroline Bramhall shares her strategies for using Instagram to generate over $60 million in real estate sales. She discusses the importance of creating value-driven content, leveraging AI for operational efficiency, and engaging with local businesses to build a strong community presence. Listeners will gain actionable insights into improving their social media marketing and lead conversion processes.",
+  "_metadata": {
+    "source_file": "2026-12-14_item9670_Caroline-Bramhall",
+    "analyzed_at": "2026-12-14T19:45:32.428161",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

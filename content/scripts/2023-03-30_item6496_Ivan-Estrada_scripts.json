@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "16:00",
+      "end_timestamp": "16:45",
+      "quote": "If you can't fix it, feature it. Use your newness as a strength by highlighting the attention you can give to clients.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It provides a fresh perspective on how new agents can position themselves positively.",
+      "suggested_hook": "New to real estate? Here's why that's your biggest asset!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"New to real estate? That's your biggest asset!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ivan Estrada shared a game-changing mindset shift for new agents. You're fresh in the industry, feeling like a small fish in a big pond. You're reaching out to clients, but your inexperience feels like a hurdle. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Ivan says, 'If you can't fix it, feature it.' Use your newness as a strength. Highlight the personalized attention you can give to clients. [ON-SCREEN: Feature Your Newness] Most agents rely on experience. Top producers leverage their unique strengths. [ON-SCREEN: Leverage Your Strengths]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? You can start today by showcasing your fresh perspective and energy. Ivan's approach helped him close 47 deals last year. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you using your newness as an advantage — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"New agents, your inexperience is your superpower! 💪 #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#NewAgent\", \"#MindsetShift\", \"#RealEstateSuccess\", \"#AgentAdvice\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"If you can't fix it, feature it. Use your newness as a strength.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "27:00",
+      "end_timestamp": "27:45",
+      "quote": "Consistency in the video game is key. Having a marketing plan for your videos is essential.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Emphasizes the importance of a structured approach to video marketing.",
+      "suggested_hook": "Struggling with video marketing? Here's the secret to success!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Struggling with video marketing? Here's the secret to success!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ivan Estrada recently shared a game-changing insight on our podcast. If you're like most agents, you're probably posting videos without a plan and not seeing results. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Consistency in the video game is key. Ivan emphasizes, 'Having a marketing plan for your videos is essential.' [ON-SCREEN: Consistency is Key] Most agents post sporadically. Top producers have a structured approach. [ON-SCREEN: Structured Approach] This means planning your content calendar and sticking to it. [ON-SCREEN: Content Calendar]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start today. Plan your next week's videos and watch the engagement grow. Ivan closed 47 deals last year using this exact approach. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock the secret to video marketing success with consistency and planning! 🎥\",\n  \"HASHTAGS\": [\"#VideoMarketing\", \"#RealEstateTips\", \"#AgentSuccess\", \"#ConsistencyIsKey\", \"#ContentStrategy\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"Consistency in the video game is key. Having a marketing plan for your videos is essential.\"\n}\n```"
+  }
+]

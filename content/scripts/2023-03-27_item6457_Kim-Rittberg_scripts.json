@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "09:00",
+      "end_timestamp": "09:45",
+      "quote": "Video has this amazing ability to reach your existing clients or existing network, find new leads, new potential clients and reignite old contacts.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This moment highlights the multifaceted benefits of video content in real estate.",
+      "suggested_hook": "Discover how video can transform your real estate business!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to unlock hidden clients with just one tool?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Kim Rittberg, a video marketing expert, says video can transform your real estate business. You're posting listings, but engagement is low, and leads are drying up. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Video has this amazing ability to reach your existing clients or existing network, find new leads, new potential clients and reignite old contacts. [ON-SCREEN: Video = New Leads] Most agents post static images. Top producers use dynamic video content to stand out. [ON-SCREEN: Top Producers = Video]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Video content is more engaging and memorable. You can start today by creating a simple walkthrough video of your latest listing. [ON-SCREEN: Start Today]\",\n    \"CTA\": \"Are you using video in your strategy — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Transform your real estate business with video! Are you ready to start?\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#VideoMarketing\",\n    \"#AgentSuccess\",\n    \"#LeadGeneration\",\n    \"#KeepingItReal\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Video has this amazing ability to reach your existing clients or existing network, find new leads, new potential clients and reignite old contacts.\"\n}\n```"
+  }
+]

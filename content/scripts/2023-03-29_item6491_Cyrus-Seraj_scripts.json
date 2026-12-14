@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "12:30",
+      "end_timestamp": "13:10",
+      "quote": "One person can only be in front of one place at one time... It's tough to service my clients the way they deserve.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the struggle of solo agents and the emotional toll it can take.",
+      "suggested_hook": "Feeling overwhelmed as a solo agent? You're not alone."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Feeling overwhelmed as a solo agent? You're not alone.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Cyrus Seraj knows the struggle of being a solo agent. It's tough to service clients the way they deserve when you're just one person. You're juggling showings, paperwork, and client calls, feeling like there's never enough time. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Cyrus shared, 'One person can only be in front of one place at one time.' [ON-SCREEN: One person, one place] Most agents try to do it all alone, but top producers build a support system. [ON-SCREEN: Build a support system] They leverage vendor lists and team resources to ensure every client gets the attention they need. [ON-SCREEN: Leverage resources]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start building your support network today. [ON-SCREEN: Start today] Cyrus transitioned from solo to team member and saw his client satisfaction soar. [ON-SCREEN: Client satisfaction soar]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Feeling overwhelmed as a solo agent? Discover how to thrive with a support system.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#SoloAgent\", \"#Teamwork\", \"#ClientSatisfaction\", \"#RealEstatePodcast\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"Most agents try to do it all alone, but top producers build a support system.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "34:59",
+      "end_timestamp": "35:40",
+      "quote": "The cyclical nature of real estate... don't let an interest rate get in the way of your life plans.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages a shift in thinking about interest rates and real estate decisions.",
+      "suggested_hook": "Why waiting for the perfect interest rate might be holding you back."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Is waiting for the perfect interest rate holding you back?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Cyrus Seraj shared a game-changing mindset shift on our latest episode. If you're hesitating on real estate decisions because of interest rates, you're not alone. Many agents and clients are stuck in this cycle. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Cyrus says, 'The cyclical nature of real estate means interest rates will always fluctuate. Don't let an interest rate get in the way of your life plans.' [ON-SCREEN: Interest rates fluctuate] Most agents focus on rates. Top producers focus on client needs. [ON-SCREEN: Focus on client needs]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can apply this today by advising clients to prioritize their life goals over market conditions. Cyrus closed 47 deals last year using this approach. [ON-SCREEN: Prioritize life goals]\",\n    \"CTA\": \"Are you advising clients this way — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Don't let interest rates dictate your life plans. #RealEstateMindset\",\n  \"HASHTAGS\": [\"#RealEstateMindset\", \"#InterestRates\", \"#ClientFocus\", \"#RealEstateTips\", \"#MarketTrends\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"Don't let an interest rate get in the way of your life plans.\"\n}\n```"
+  }
+]

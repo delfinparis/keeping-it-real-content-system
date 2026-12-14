@@ -1,0 +1,77 @@
+{
+  "guest_info": {
+    "name": "Joel Schaub",
+    "title": "Vice President of Lending",
+    "company": "Guaranteed Rate",
+    "production_level": "Top 0.1% of loan officers nationwide, ranked 137 out of 400,000",
+    "specialty": "Gives back part of his commission to clients",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Impact of bank failures on mortgage rates",
+    "Strategies for lowering mortgage rates",
+    "Importance of client events and partnerships",
+    "Adjustable rate mortgages and buy-down options",
+    "Market conditions and agent strategies"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Uncertainty in mortgage rates due to bank failures",
+      "solution_summary": "Use seller buy-downs and adjustable rate mortgages to offer clients better rates.",
+      "timestamp": "04:45"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Agents not engaging with their sphere",
+      "solution_summary": "Host client appreciation events and partner with mortgage lenders to share costs.",
+      "timestamp": "16:07"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides strategies to leverage current market conditions for better client offerings.",
+      "key_takeaway": "Utilize creative financial strategies and strengthen client relationships through events."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "09:03",
+      "end_timestamp": "10:16",
+      "quote": "If you take that same $15,000 and have the seller buy the rate down for the client on a $500,000 purchase, their payment would drop four to $500 a month.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Demonstrates a specific financial strategy that can save clients money.",
+      "suggested_hook": "Want to save your clients hundreds on their mortgage payments?"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use seller buy-downs to lower client mortgage rates.",
+      "context": "Apply this when negotiating offers to make homes more affordable for buyers.",
+      "timestamp": "08:14"
+    },
+    {
+      "tactic": "Host client appreciation events with mortgage partners.",
+      "context": "Strengthen relationships and generate leads by engaging your sphere.",
+      "timestamp": "16:48"
+    }
+  ],
+  "quotable_insights": [
+    "Date the rate, marry the home."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for lead generation and conversion."
+    }
+  ],
+  "episode_summary": "In this episode, Joel Schaub discusses the impact of recent bank failures on mortgage rates and offers strategies for agents to help clients secure better rates through seller buy-downs and adjustable rate mortgages. He emphasizes the importance of hosting client events and partnering with mortgage lenders to strengthen relationships and generate leads. The episode provides actionable insights for agents looking to navigate the current market conditions effectively.",
+  "_metadata": {
+    "source_file": "2023-03-23_item6455_Joel-Schaub",
+    "analyzed_at": "2026-12-14T19:43:47.904188",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

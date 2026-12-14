@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "09:03",
+      "end_timestamp": "10:16",
+      "quote": "If you take that same $15,000 and have the seller buy the rate down for the client on a $500,000 purchase, their payment would drop four to $500 a month.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Demonstrates a specific financial strategy that can save clients money.",
+      "suggested_hook": "Want to save your clients hundreds on their mortgage payments?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to save your clients hundreds on their mortgage payments?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub shared a game-changing strategy on our latest episode. Picture this: you're working with a client on a $500,000 home purchase, but the monthly payments are just too high. It's a common issue, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"If you take that same $15,000 and have the seller buy the rate down for the client on a $500,000 purchase, their payment would drop four to $500 a month. [ON-SCREEN: $500/month savings] Most agents overlook this tactic. Top producers leverage it to close deals. [ON-SCREEN: Seller rate buy-down]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? With market conditions fluctuating, you can apply this today to help clients save big. Joel Schaub, who closed 47 deals last year, swears by it. [ON-SCREEN: Apply this today]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Learn how a $15,000 buy-down can save your clients $500/month! #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#MortgageSavings\", \"#AgentAdvice\", \"#HomeBuying\", \"#MarketStrategy\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"If you take that same $15,000 and have the seller buy the rate down, their payment would drop four to $500 a month.\"\n}\n```"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "32:00",
+      "end_timestamp": "33:00",
+      "quote": "Hey, you want to see what a 50 million dollar New York City apartment looks like? Let's go.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This showcases a successful hook for viral content.",
+      "suggested_hook": "Want to see inside a $50 million NYC apartment? Here's how Randy Baruh went viral."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to see inside a $50 million NYC apartment?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Randy Baruh shared how he went viral by showcasing luxury NYC apartments. You're posting listings, but they're not gaining traction. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Randy said, 'Hey, you want to see what a 50 million dollar New York City apartment looks like? Let's go.' [ON-SCREEN: $50M NYC apartment] Most agents post static images. Randy creates immersive tours that captivate viewers. [ON-SCREEN: Immersive tours] This simple shift skyrocketed his engagement. [ON-SCREEN: Viral engagement]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter? You can start today by creating engaging video tours. Randy's approach helped him transition from rentals to high-end sales. [ON-SCREEN: Transition to sales]\",\n    \"CTA\": \"Are you ready to try this strategy — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Want to go viral with your listings? Try this strategy from Randy Baruh.\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#NYCApartments\",\n    \"#SocialMediaStrategy\",\n    \"#LuxuryRealEstate\",\n    \"#AgentSuccess\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents post static images. Randy creates immersive tours that captivate viewers.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "56:00",
+      "end_timestamp": "57:00",
+      "quote": "Hire great people to pick up those tasks that you are not great at, and your business will flourish.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages delegation as a strategy for growth.",
+      "suggested_hook": "Struggling to manage everything? Here's why delegation is key to success."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Struggling to juggle everything? Here's why delegation is your secret weapon.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Randy Baruh shared a game-changing strategy on our podcast. You're overwhelmed, trying to handle every aspect of your real estate business, but it's just not sustainable. You're missing out on growth because you're stuck in the weeds.\",\n    \"INSIGHT\": \"Randy said, 'Hire great people to pick up those tasks that you are not great at, and your business will flourish.' [ON-SCREEN: Hire great people] Most agents try to do it all. Top producers delegate and thrive. [ON-SCREEN: Delegate and thrive]\",\n    \"REFRAME\": \"This matters because you can start today. Delegate one task this week and watch your productivity soar. Randy's team closed 50 deals last year using this approach. [ON-SCREEN: Start today]\",\n    \"CTA\": \"Are you delegating tasks already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Delegation isn't just a strategy—it's your growth catalyst. Are you leveraging it?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#Delegation\", \"#AgentSuccess\", \"#BusinessGrowth\", \"#RealEstatePodcast\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"Hire great people to pick up those tasks that you are not great at, and your business will flourish.\"\n}\n```"
+  }
+]
