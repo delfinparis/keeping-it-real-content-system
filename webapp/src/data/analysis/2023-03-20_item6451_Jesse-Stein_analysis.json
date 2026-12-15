@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Jesse Stein",
+    "title": "Marketing Expert",
+    "company": "Audience.co",
+    "production_level": null,
+    "specialty": "Digital Marketing and Handwritten Notes",
+    "location": null
+  },
+  "main_topics": [
+    "Integration of handwritten notes with digital marketing",
+    "Use of AI and digital tools in real estate marketing",
+    "Importance of adding value in marketing strategies",
+    "Optimizing direct mail for real estate",
+    "Leveraging social media for real estate success"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Low response rates from traditional direct mail",
+      "solution_summary": "Use aesthetically pleasing handwritten notes combined with digital follow-ups to increase engagement and response rates.",
+      "timestamp": "08:00"
+    },
+    {
+      "category": "time_productivity",
+      "specific_problem": "Time-consuming marketing tasks for agents",
+      "solution_summary": "Automate marketing sequences using Audience.co's platform to save time and increase efficiency.",
+      "timestamp": "24:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Building a recognizable and trusted personal brand",
+      "solution_summary": "Focus on adding value and creating content that educates and informs your audience.",
+      "timestamp": "33:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides advanced marketing strategies that can help agents scale their business.",
+      "key_takeaway": "Integrating handwritten notes with digital marketing can significantly boost your lead generation efforts."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Offers new strategies to break through plateaus in lead generation and client engagement.",
+      "key_takeaway": "Using a combination of physical and digital marketing tools can enhance your outreach effectiveness."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "07:15",
+      "end_timestamp": "08:00",
+      "quote": "Handwritten notes spent way more money, were more loyal, left better reviews, and were happier clients.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Highlights the unexpected impact of handwritten notes on customer loyalty and spending.",
+      "suggested_hook": "Want to boost client loyalty and spending? Here's a surprising tactic that works!"
+    },
+    {
+      "timestamp": "23:00",
+      "end_timestamp": "24:00",
+      "quote": "This is the one medium that defies the time-space continuum.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "A bold statement that piques curiosity about the power of handwritten notes.",
+      "suggested_hook": "Discover the marketing medium that defies time and space!"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use handwritten notes with a QR code linking to a personalized video.",
+      "context": "After selling a home, send notes to the neighborhood to introduce yourself and provide value.",
+      "timestamp": "10:00"
+    },
+    {
+      "tactic": "Automate follow-up emails after sending handwritten notes.",
+      "context": "Use Audience.co's platform to send emails asking if the recipient received your note.",
+      "timestamp": "19:00"
+    }
+  ],
+  "quotable_insights": [
+    "You can get your money back, but you can't get your time back.",
+    "The fortune is in the follow-up."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Audience.co",
+      "context": "Platform for integrating handwritten notes with digital marketing."
+    },
+    {
+      "type": "tool",
+      "name": "Chat GPT",
+      "context": "Used to create personalized follow-up content for real estate marketing."
+    }
+  ],
+  "episode_summary": "In this episode, Jesse Stein discusses the innovative integration of handwritten notes with digital marketing to enhance real estate lead generation. He emphasizes the importance of adding value and using AI tools to automate and optimize marketing efforts, offering actionable strategies for REALTORS to improve client engagement and brand recognition.",
+  "_metadata": {
+    "source_file": "2023-03-20_item6451_Jesse-Stein",
+    "analyzed_at": "2026-12-15T23:51:31.973631",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

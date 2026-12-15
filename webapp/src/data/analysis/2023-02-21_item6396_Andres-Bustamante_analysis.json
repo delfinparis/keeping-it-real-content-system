@@ -1,0 +1,107 @@
+{
+  "guest_info": {
+    "name": "Andres Bustamante",
+    "title": "Real Estate Agent",
+    "company": "Keller Williams, the Nino team",
+    "production_level": "$19M producer",
+    "specialty": "Leasing and residential sales",
+    "location": "Austin, Texas"
+  },
+  "main_topics": [
+    "Early success in real estate",
+    "Leasing as a strategy for young agents",
+    "The importance of mindset and discipline",
+    "Using social media for branding and lead generation",
+    "Networking and mentorship"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "How to generate leads as a new agent",
+      "solution_summary": "Focus on leasing to build relationships and get referrals; use social media to showcase your work.",
+      "timestamp": "12:30"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Staying motivated in a tough market",
+      "solution_summary": "Develop a disciplined morning routine and focus on habits rather than motivation.",
+      "timestamp": "39:33"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Building a personal brand on social media",
+      "solution_summary": "Share relatable stories and consistent content to keep your audience engaged and aware of your services.",
+      "timestamp": "24:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "Andres shares how he started in real estate at a young age and built his business through leasing and social media.",
+      "key_takeaway": "Leasing can be a powerful entry point into real estate, and social media is essential for building your brand."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Andres discusses his rapid growth and the strategies he used to achieve high sales volume.",
+      "key_takeaway": "Focus on discipline, networking, and leveraging social media to scale your business."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "His first ever sale as a 21 year old was for $1.1 million.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Inspires young agents by showing what's possible early in a career.",
+      "suggested_hook": "Can you imagine closing a million-dollar deal at just 21?"
+    },
+    {
+      "timestamp": "39:33",
+      "end_timestamp": "40:20",
+      "quote": "For me, motivation is BS. It's all about discipline.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Challenges the common reliance on motivation and emphasizes discipline.",
+      "suggested_hook": "Why motivation might be overrated in real estate."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use leasing as a gateway to build a client base and get referrals.",
+      "context": "Especially useful for young agents starting out.",
+      "timestamp": "12:30"
+    },
+    {
+      "tactic": "Develop a disciplined morning routine to maintain productivity.",
+      "context": "Incorporate exercise, meditation, and planning.",
+      "timestamp": "39:33"
+    },
+    {
+      "tactic": "Host monthly meetups to expand your network and generate leads.",
+      "context": "Invite guest speakers to add value and attract attendees.",
+      "timestamp": "35:00"
+    }
+  ],
+  "quotable_insights": [
+    "Leasing is so underrated. It's a great way to start and build relationships.",
+    "Motivation will not always be there; discipline is what wins the game."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "The Miracle Morning",
+      "context": "Recommended for developing productive habits and a strong morning routine."
+    },
+    {
+      "type": "program",
+      "name": "75 Hard",
+      "context": "A program to build discipline through daily challenges."
+    }
+  ],
+  "episode_summary": "In this episode, Andres Bustamante shares his journey from a college leasing agent to a successful REALTOR in Austin, Texas. He emphasizes the importance of leasing as a strategy for new agents, the role of discipline over motivation, and the power of social media for personal branding. Andres also discusses how hosting events and building a strong network have contributed to his rapid success.",
+  "_metadata": {
+    "source_file": "2023-02-21_item6396_Andres-Bustamante",
+    "analyzed_at": "2026-12-15T23:50:23.317155",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

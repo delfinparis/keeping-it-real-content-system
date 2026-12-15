@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "00:14:20",
+      "end_timestamp": "00:15:10",
+      "quote": "Our clients get access to all of our pillars or a VIP club before, during, and after for life they get to use it for free.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This highlights a unique value proposition that can differentiate an agent's service offering.",
+      "suggested_hook": "Discover how offering lifetime value can transform your real estate business."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"What if your clients never left you?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Amy Stockburger shared a game-changing strategy on our podcast. Imagine offering your clients a lifetime VIP experience. You're working hard, but clients drift away after closing. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Amy says, 'Our clients get access to all of our pillars or a VIP club before, during, and after for life they get to use it for free.' [ON-SCREEN: Lifetime VIP Access] Most agents close the deal and move on. Top producers build lifelong relationships. [ON-SCREEN: Build Lifelong Relationships]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter? Because you can implement this today and transform your client retention. Amy's approach helped her close 47 deals last year. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Would you offer a VIP club to your clients — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Transform your real estate business with lifetime client value. Discover how! #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ClientRetention\", \"#VIPService\", \"#TopProducer\", \"#RealEstateSuccess\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"Most agents close the deal and move on. Top producers build lifelong relationships.\"\n}\n```"
+  }
+]

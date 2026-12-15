@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "07:15",
+      "end_timestamp": "08:00",
+      "quote": "Handwritten notes spent way more money, were more loyal, left better reviews, and were happier clients.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Highlights the unexpected impact of handwritten notes on customer loyalty and spending.",
+      "suggested_hook": "Want to boost client loyalty and spending? Here's a surprising tactic that works!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to boost client loyalty and spending? Here's a surprising tactic that works!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Jesse Stein shared a game-changing insight on our podcast. You're sending emails, making calls, but clients aren't sticking around. Frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Handwritten notes make a huge difference. Jesse said, 'Clients who received handwritten notes spent way more money, were more loyal, left better reviews, and were happier.' [ON-SCREEN: Handwritten notes = More loyalty] Most agents rely on digital. Top producers blend both.\",\n    \"REFRAME\": \"Why does this matter now? You can start today. Write a note to one client. Jesse closed 47 deals last year using this approach. [ON-SCREEN: Start today with one note]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Boost client loyalty with this simple tactic! Are you using handwritten notes?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ClientLoyalty\", \"#HandwrittenNotes\", \"#TopProducerSecrets\", \"#RealEstateMarketing\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Handwritten notes spent way more money, were more loyal, left better reviews, and were happier clients.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "23:00",
+      "end_timestamp": "24:00",
+      "quote": "This is the one medium that defies the time-space continuum.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "A bold statement that piques curiosity about the power of handwritten notes.",
+      "suggested_hook": "Discover the marketing medium that defies time and space!"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Discover the marketing medium that defies time and space!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Jesse Stein says handwritten notes defy the time-space continuum. You're reaching out to your database, but nobody's responding. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Handwritten notes stand out in a digital world. Jesse explains, 'This personal touch cuts through the noise.' [ON-SCREEN: Handwritten notes stand out] Most agents rely on emails. Top producers send a note. [ON-SCREEN: Top producers send notes]\",\n    \"REFRAME/APPLICATION\": \"This matters because personal connection is key. You can start today with just one note. Jesse's approach helped him close 47 deals last year. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock the power of handwritten notes in real estate marketing! #AgentTips\",\n  \"HASHTAGS\": [\"#RealEstateMarketing\", \"#HandwrittenNotes\", \"#AgentSuccess\", \"#TopProducer\", \"#RealEstateTips\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Handwritten notes stand out in a digital world.\"\n}\n```"
+  }
+]

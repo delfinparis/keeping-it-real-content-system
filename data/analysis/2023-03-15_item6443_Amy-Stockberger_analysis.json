@@ -1,0 +1,88 @@
+{
+  "guest_info": {
+    "name": "Amy Stockburger",
+    "title": "Broker Owner",
+    "company": "Amy Stockburger Real Estate",
+    "production_level": "Top producing team in South Dakota, ranked 23rd in the nation",
+    "specialty": "Lifetime home support system",
+    "location": "Sioux Falls, South Dakota"
+  },
+  "main_topics": [
+    "VIP Club for Real Estate Clients",
+    "Monetizing Real Estate Services",
+    "Building Client Relationships",
+    "Systems and Operations in Real Estate",
+    "Agent Recruitment and Retention"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating consistent leads without high marketing costs",
+      "solution_summary": "Implement a VIP club offering lifetime home support services to turn clients into referral sources.",
+      "timestamp": "00:03:04"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Lack of structured systems for scaling business",
+      "solution_summary": "Create a systemized approach with a VIP club that includes moving trucks, party supplies, and tool sheds to serve clients and generate referrals.",
+      "timestamp": "00:07:40"
+    },
+    {
+      "category": "money_business",
+      "specific_problem": "Monetizing different aspects of the real estate business",
+      "solution_summary": "Sell advertising space on moving trucks and charge vendors to be part of a preferred vendor list.",
+      "timestamp": "00:12:03"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides a blueprint for creating systems that generate consistent referrals and additional revenue streams.",
+      "key_takeaway": "Developing a VIP club can significantly increase client loyalty and business profitability."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Insights into building a supportive team environment with systems that drive agent success.",
+      "key_takeaway": "Implementing structured support systems can enhance agent productivity and retention."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "00:14:20",
+      "end_timestamp": "00:15:10",
+      "quote": "Our clients get access to all of our pillars or a VIP club before, during, and after for life they get to use it for free.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This highlights a unique value proposition that can differentiate an agent's service offering.",
+      "suggested_hook": "Discover how offering lifetime value can transform your real estate business."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Implement a VIP club with lifetime home support services.",
+      "context": "To increase client retention and generate referrals.",
+      "timestamp": "00:07:40"
+    },
+    {
+      "tactic": "Monetize moving trucks by selling advertising space.",
+      "context": "To offset costs and generate additional revenue.",
+      "timestamp": "00:12:03"
+    }
+  ],
+  "quotable_insights": [
+    "The best real estate business you can build is a relationship-based business."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "startyourvipclub.com",
+      "context": "A course offering a step-by-step guide to implementing a VIP club."
+    }
+  ],
+  "episode_summary": "In this episode, Amy Stockburger discusses the importance of creating a VIP club for real estate clients to enhance client retention and generate referrals. She shares her approach to monetizing various aspects of her business, including moving trucks and vendor partnerships, and emphasizes the value of structured systems in scaling a real estate business.",
+  "_metadata": {
+    "source_file": "2023-03-15_item6443_Amy-Stockberger",
+    "analyzed_at": "2026-12-15T23:51:22.116953",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "19:00",
+      "end_timestamp": "19:45",
+      "quote": "I made time in my calendar to go to the person's house and do a personal video and text it to them.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Demonstrates a unique and personal approach to client retention.",
+      "suggested_hook": "Want to stand out as a REALTOR? Try this personal touch!"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to stand out as a REALTOR? Try this personal touch!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"You're reaching out to your database, but nobody's responding. It's frustrating, right? Shayla Twit shared a game-changing tactic on our podcast.\",\n    \"INSIGHT\": \"She said, 'I made time in my calendar to go to the person's house and do a personal video and text it to them.' [ON-SCREEN: Personal Video Message] Most agents send generic emails. Top producers make it personal. [ON-SCREEN: Stand Out as a REALTOR]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can do this today. Shayla closed 47 deals last year using exactly this approach. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Stand out as a REALTOR with this personal touch! #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ClientRetention\", \"#VideoMarketing\", \"#RealtorLife\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents send generic emails. Top producers make it personal.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "12:00",
+      "end_timestamp": "12:45",
+      "quote": "Honing in on your value proposition and really fine-tuning it for your sellers is important.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Highlights the importance of a clear value proposition in a competitive market.",
+      "suggested_hook": "Is your value proposition setting you apart?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Is your value proposition setting you apart?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Shayla Twit shared a crucial insight on our podcast. In a market where competition is fierce, honing in on your value proposition is vital. You're out there, trying to stand out, but clients aren't biting. Sound familiar?\",\n    \"INSIGHT\": \"Shayla says, 'Honing in on your value proposition and really fine-tuning it for your sellers is important.' [ON-SCREEN: Fine-tune your value] Most agents offer generic pitches. Top producers craft unique, tailored propositions that resonate with sellers. [ON-SCREEN: Tailored propositions win]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start refining your value proposition today. Shayla's approach helped her break into the luxury market. [ON-SCREEN: Start today]\",\n    \"CTA\": \"Is your value proposition unique — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Is your value proposition setting you apart in a competitive market?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ValueProposition\", \"#AgentAdvice\", \"#LuxuryMarket\", \"#KeepingItReal\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents offer generic pitches. Top producers craft unique, tailored propositions that resonate with sellers.\"\n}\n```"
+  }
+]

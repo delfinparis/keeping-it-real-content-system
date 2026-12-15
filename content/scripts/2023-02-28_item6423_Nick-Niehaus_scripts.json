@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "Sending a 10-second happy birthday video can have a lasting impact and be remembered for months.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "It highlights the power of personal touch in video communication.",
+      "suggested_hook": "Want to make a lasting impression with minimal effort? Try this simple video tactic."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to make a lasting impression with just 10 seconds?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Nick Niehaus shared a game-changing tip on our podcast. You're reaching out to your database, but nobody's responding. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Nick suggests sending a 10-second happy birthday video. It's personal and memorable. [ON-SCREEN: 10-second video] Most agents send a text. Top producers use video to stand out. [ON-SCREEN: Personal touch matters]\",\n    \"REFRAME/APPLICATION\": \"This matters because personal touch builds trust. Try it today — it’s quick and impactful. Nick's approach helped him build lasting relationships.\",\n    \"CTA\": \"Have you tried this yet — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"A 10-second video can leave a lasting impression. Try it today! #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#VideoMarketing\", \"#ClientRelationships\", \"#RealEstateAdvice\", \"#KeepingItReal\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents send a text. Top producers use video to stand out.\"\n}\n```"
+  }
+]

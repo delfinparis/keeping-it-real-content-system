@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Kim Rittberg",
+    "title": "Marketing and Media Specialist",
+    "company": "Not explicitly mentioned",
+    "production_level": "Award-winning digital content strategist",
+    "specialty": "Coaching real estate agents on video and social media content",
+    "location": "Brooklyn, New York"
+  },
+  "main_topics": [
+    "Importance of video content for REALTORS",
+    "Overcoming fear of being on camera",
+    "Creating engaging and authentic content",
+    "Using social media strategically",
+    "Developing a personal brand through video"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "Fear of being on camera and not liking one's voice or appearance",
+      "solution_summary": "Adopt the PATCH system to prepare mindset and message, be authentic, turn off distractions, build confidence, and harness energy.",
+      "timestamp": "25:00"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Ineffective social media strategies",
+      "solution_summary": "Focus on educational and entertaining content rather than just listed/sold posts to build relationships and generate leads.",
+      "timestamp": "20:00"
+    },
+    {
+      "category": "time_productivity",
+      "specific_problem": "Perception that video production is too time-consuming and costly",
+      "solution_summary": "Use an iPhone and simple tools to create authentic content efficiently, focusing on strategy and messaging.",
+      "timestamp": "15:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents often struggle with establishing a personal brand and using video effectively.",
+      "key_takeaway": "Start with simple, authentic video content using the PATCH system to build confidence and engage your audience."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Intermediate agents may rely too heavily on traditional posts and need to diversify their content strategy.",
+      "key_takeaway": "Shift focus from just listed/sold posts to educational and entertaining videos to rekindle old relationships and attract new clients."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "32:00",
+      "end_timestamp": "33:00",
+      "quote": "Your first 100 videos are going to be garbage, and that's okay. Just try to get 1% better each time.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages listeners to overcome perfectionism and focus on gradual improvement.",
+      "suggested_hook": "Why your first 100 videos don't need to be perfect."
+    },
+    {
+      "timestamp": "20:00",
+      "end_timestamp": "21:00",
+      "quote": "Just listed and just sold is not a social media strategy. It's the basics, but it doesn't show why people should work with you.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges a common practice among REALTORS and encourages deeper engagement.",
+      "suggested_hook": "Why 'just listed' posts aren't enough for your real estate brand."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use the PATCH system for on-camera confidence.",
+      "context": "To improve comfort and effectiveness in video content.",
+      "timestamp": "25:00"
+    },
+    {
+      "tactic": "Create content based on client questions.",
+      "context": "Use frequently asked questions as a source for engaging video topics.",
+      "timestamp": "49:00"
+    },
+    {
+      "tactic": "Film multiple videos at once to save time.",
+      "context": "Batch content creation to maintain consistency and efficiency.",
+      "timestamp": "56:00"
+    }
+  ],
+  "quotable_insights": [
+    "Video is the biggest growth tactic for marketing.",
+    "People don't like to be sold to; they want to be educated and entertained."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "YouTube book by Mr. Beast's mentor",
+      "context": "Discusses the importance of not worrying about perfection in your first 100 videos."
+    }
+  ],
+  "episode_summary": "Kim Rittberg shares insights on leveraging video content to build a personal brand and generate leads in real estate. She emphasizes the importance of authenticity, consistency, and strategic content creation. By overcoming the fear of being on camera and focusing on educational and entertaining content, REALTORS can effectively engage their audience and grow their business.",
+  "_metadata": {
+    "source_file": "2023-02-23_item6413_Kim-Rittberg",
+    "analyzed_at": "2026-12-15T23:50:48.079132",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}
