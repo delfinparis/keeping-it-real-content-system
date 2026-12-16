@@ -1,0 +1,77 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Top 1% Producer",
+    "company": "Carrie McCormick Real Estate Group with @properties",
+    "production_level": "Top 15 out of 47,000 producers",
+    "specialty": "First-time home buyers, veteran investors, luxury properties, high-end developments",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Lifestyle consulting in real estate",
+    "Negotiation strategies",
+    "Understanding client psychology",
+    "Market reports for client engagement",
+    "Handling multiple offer situations"
+  ],
+  "problems_addressed": [
+    {
+      "category": "client_management",
+      "specific_problem": "Clients hesitant to sell due to low locked-in interest rates",
+      "solution_summary": "Focus on lifestyle needs and future goals rather than just financial aspects",
+      "timestamp": "04:00"
+    },
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Ineffective negotiation tactics",
+      "solution_summary": "Research client personalities and motivations to tailor negotiation strategies",
+      "timestamp": "10:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides advanced negotiation strategies and client management tips",
+      "key_takeaway": "Understanding client psychology and motivations can significantly improve negotiation outcomes"
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "04:00",
+      "end_timestamp": "05:00",
+      "quote": "You invited me here to talk about selling your home. So put the interest rate aside, why do you want to move?",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It challenges the conventional focus on financials by emphasizing lifestyle decisions.",
+      "suggested_hook": "Are you focusing too much on numbers when selling a home?"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Research client and opposing side's personalities through online profiles",
+      "context": "Use this information to tailor negotiation strategies",
+      "timestamp": "12:00"
+    },
+    {
+      "tactic": "Send neighborhood market reports instead of blind CMAs",
+      "context": "Engage clients by offering to do a deeper dive into their specific property",
+      "timestamp": "27:00"
+    }
+  ],
+  "quotable_insights": [
+    "As REALTORS, we become consultants to our clients, focusing on lifestyle rather than just transactions."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for lead generation and conversion"
+    }
+  ],
+  "episode_summary": "This episode with Carrie McCormick explores the importance of shifting from a transactional mindset to a lifestyle consulting approach in real estate. It delves into advanced negotiation strategies, emphasizing the need to understand client psychology and motivations. Additionally, it offers practical tips for engaging clients through market reports and handling multiple offer situations effectively.",
+  "_metadata": {
+    "source_file": "2023-02-20_item6401_Carrie-McCormick",
+    "analyzed_at": "2026-12-16T15:11:19.574219",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

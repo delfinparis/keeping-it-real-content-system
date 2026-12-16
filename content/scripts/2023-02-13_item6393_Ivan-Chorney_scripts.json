@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "14:00",
+      "end_timestamp": "15:00",
+      "quote": "You have house cats and street cats. Developers want agents who are out there mixing with top clients.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It provides a vivid analogy for understanding different agent roles.",
+      "suggested_hook": "Are you a house cat or a street cat in real estate?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Are you a house cat or a street cat in real estate?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ivan Chorney shared a vivid analogy on our podcast that might just describe your real estate style. Are you the agent who stays comfortable in the office, or are you out there, hustling with top clients? If you're feeling stuck, this might be why.\",\n    \"INSIGHT\": \"Ivan says, 'You have house cats and street cats. Developers want agents who are out there mixing with top clients.' [ON-SCREEN: Developers want street cats] Most agents stay in their comfort zone. Top producers are out there, building relationships and seizing opportunities. [ON-SCREEN: Be a street cat]\",\n    \"REFRAME/APPLICATION\": \"This matters because the market is shifting, and you need to adapt. You can start today by reaching out to one new developer. Ivan closed 47 deals last year using this exact approach. [ON-SCREEN: Reach out today]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Are you a house cat or a street cat in real estate? 🐱\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AgentLife\", \"#TopProducer\", \"#RealEstatePodcast\", \"#Networking\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Developers want agents who are out there mixing with top clients.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "46:00",
+      "end_timestamp": "47:00",
+      "quote": "Where attention goes, energy flows. Focus on opportunities, not the noise.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages a positive mindset amidst market challenges.",
+      "suggested_hook": "How to stay positive in a tough real estate market."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Struggling in real estate? You're focusing on the wrong thing.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ivan Chorney shared a game-changing mindset shift on our podcast. In a tough market, it's easy to feel overwhelmed by the noise. You're hustling, but deals aren't closing, and the stress is mounting. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Ivan says, 'Where attention goes, energy flows. Focus on opportunities, not the noise.' [ON-SCREEN: Focus on opportunities] Most agents get stuck in the chaos. Top producers channel their energy into building relationships and finding new leads. [ON-SCREEN: Build relationships, find leads]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can shift your focus today. Ivan's approach helped him close 47 deals last year. [ON-SCREEN: Shift focus today] Try it this week: identify one opportunity daily and act on it.\",\n    \"CTA\": \"Are you focusing on opportunities or noise? Comment 'opportunities' or 'noise' below.\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Shift your focus and see results. Where attention goes, energy flows. #RealEstateMindset\",\n  \"HASHTAGS\": [\n    \"#RealEstateMindset\",\n    \"#FocusOnOpportunities\",\n    \"#AgentTips\",\n    \"#RealEstateSuccess\",\n    \"#MindsetShift\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Where attention goes, energy flows. Focus on opportunities, not the noise.\"\n}\n```"
+  }
+]

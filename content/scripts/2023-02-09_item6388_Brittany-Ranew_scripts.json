@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "17:00",
+      "end_timestamp": "18:00",
+      "quote": "A podcast is way easier to start because it's just audio. I can just get a business owner on the other side of the mic and ask them questions.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a simple, actionable strategy for community engagement.",
+      "suggested_hook": "Looking to build your brand without breaking the bank? Here's how podcasting can help."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to build your brand without spending a dime?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Brittany Ranew shared a game-changing strategy on our podcast. You're trying to connect with your community, but it's costly and time-consuming. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"A podcast is way easier to start because it's just audio. [ON-SCREEN: Easy to Start] I can just get a business owner on the other side of the mic and ask them questions. [ON-SCREEN: Community Engagement] Most agents struggle with expensive marketing. Top producers build relationships through conversations. [ON-SCREEN: Build Relationships]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start a podcast today and engage your community without breaking the bank. [ON-SCREEN: Start Today] Brittany's approach helped her build a strong personal brand.\",\n    \"CTA\": \"Are you podcasting to engage your community — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Build your brand with podcasting! Start today without breaking the bank. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#Podcasting\",\n    \"#CommunityEngagement\",\n    \"#BrandBuilding\",\n    \"#AgentAdvice\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents struggle with expensive marketing. Top producers build relationships through conversations.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "27:00",
+      "end_timestamp": "28:00",
+      "quote": "I was my own obstacle. It was all coming back to me. It was limiting beliefs that I had for myself.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Highlights the importance of self-awareness in overcoming personal barriers.",
+      "suggested_hook": "Is your mindset holding you back? Discover how to break free from limiting beliefs."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Is your mindset secretly sabotaging your success?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Brittany Ranew shared a powerful insight on our podcast. Ever feel like you're stuck, despite doing everything right? You're reaching out, but nothing's clicking. It's frustrating, right? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Brittany said, 'I was my own obstacle. It was all coming back to me. It was limiting beliefs that I had for myself.' [ON-SCREEN: 'I was my own obstacle'] Most agents blame external factors, but top producers look inward. [ON-SCREEN: 'Limiting beliefs']\",\n    \"REFRAME/APPLICATION\": \"This matters because mindset shifts can unlock new opportunities. You can start today by identifying one limiting belief and challenging it. Brittany's approach helped her build a thriving personal brand.\",\n    \"CTA\": \"Which belief do you need to challenge today — drop it below.\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Is your mindset the real obstacle? Discover how to break free from limiting beliefs.\",\n  \"HASHTAGS\": [\"#MindsetShift\", \"#RealEstateSuccess\", \"#LimitingBeliefs\", \"#AgentTips\", \"#PersonalDevelopment\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"Most agents blame external factors, but top producers look inward.\"\n}\n```"
+  }
+]

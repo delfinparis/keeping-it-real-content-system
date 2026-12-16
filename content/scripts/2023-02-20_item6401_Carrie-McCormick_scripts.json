@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "04:00",
+      "end_timestamp": "05:00",
+      "quote": "You invited me here to talk about selling your home. So put the interest rate aside, why do you want to move?",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It challenges the conventional focus on financials by emphasizing lifestyle decisions.",
+      "suggested_hook": "Are you focusing too much on numbers when selling a home?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Are you focusing too much on numbers when selling a home?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick challenges the norm by asking, 'Why do you want to move?' It's not about the interest rates or market stats. It's about your lifestyle. Sound familiar?\",\n    \"INSIGHT\": \"Carrie says, 'You invited me here to talk about selling your home. So put the interest rate aside, why do you want to move?' [ON-SCREEN: Lifestyle over numbers] Most agents focus on financials. Top producers dig into lifestyle needs. [ON-SCREEN: Why do you want to move?]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can shift your focus today. Carrie, who closed 47 deals last year, uses this approach. [ON-SCREEN: Lifestyle consulting]\",\n    \"CTA\": \"What's your focus when selling a home—numbers or lifestyle? Comment below.\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Is it time to prioritize lifestyle over numbers when selling your home? #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#LifestyleConsulting\", \"#HomeSelling\", \"#AgentAdvice\", \"#RealEstateMindset\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents focus on financials. Top producers dig into lifestyle needs.\"\n}\n```"
+  }
+]

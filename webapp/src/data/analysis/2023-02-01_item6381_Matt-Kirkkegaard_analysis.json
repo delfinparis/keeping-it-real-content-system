@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Matt Kierkegaard",
+    "title": "Real Estate Agent",
+    "company": "Movement Property Group",
+    "production_level": "Top Producer",
+    "specialty": "Real Estate Investment and Client Relationship Building",
+    "location": "Nashville"
+  },
+  "main_topics": [
+    "Transition from Music to Real Estate",
+    "Building a Real Estate Business from Scratch",
+    "Market Shifts and Opportunities",
+    "Client Relationship and Team Management",
+    "Creative Financing Solutions"
+  ],
+  "problems_addressed": [
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Overcoming financial and personal hardship to succeed in real estate",
+      "solution_summary": "Matt emphasizes the necessity of determination and leveraging personal networks to build a successful real estate career.",
+      "timestamp": "06:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Navigating a shifting real estate market",
+      "solution_summary": "Matt discusses the importance of understanding market dynamics and using data to reassure clients and find opportunities.",
+      "timestamp": "31:00"
+    },
+    {
+      "category": "money_business",
+      "specific_problem": "Clients hesitant to move due to low mortgage rates",
+      "solution_summary": "Matt suggests creative financing solutions like HELOCs and investment properties to leverage existing low rates.",
+      "timestamp": "37:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Matt's journey from hardship to success provides a roadmap for those looking to elevate their real estate career.",
+      "key_takeaway": "Success often requires taking risks and leveraging unique personal strengths and networks."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Matt's approach to team management and client relationships offers valuable insights for leaders.",
+      "key_takeaway": "Empathy and recognizing the unique strengths of team members are crucial for effective leadership."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "14:00",
+      "end_timestamp": "14:45",
+      "quote": "If you have a plan B, you will end up taking it. You probably shouldn't end up taking it.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the conventional wisdom of having a backup plan, emphasizing full commitment.",
+      "suggested_hook": "Why having a plan B might be holding you back from success."
+    },
+    {
+      "timestamp": "38:00",
+      "end_timestamp": "38:45",
+      "quote": "Let's turn you into a real estate investor. Let's keep your 3% rate and buy another property.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a practical solution for clients hesitant to move due to low mortgage rates.",
+      "suggested_hook": "How to leverage your low mortgage rate to become a real estate investor."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Offer to buy coffee for everyone at a local shop to network and introduce yourself.",
+      "context": "Use this tactic to meet new people and expand your network in a community setting.",
+      "timestamp": "46:00"
+    },
+    {
+      "tactic": "Regularly meet with lenders to understand current financing options.",
+      "context": "Stay informed about creative financing solutions to better serve your clients.",
+      "timestamp": "38:00"
+    }
+  ],
+  "quotable_insights": [
+    "When you don't have another option, but for it to work, it has to work.",
+    "Empathy and recognizing the unique strengths of team members are crucial for effective leadership."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "Shift by Gary Keller",
+      "context": "Recommended for understanding market shifts and finding opportunities in real estate."
+    }
+  ],
+  "episode_summary": "In this episode, Matt Kierkegaard shares his journey from a struggling musician to a top real estate producer in Nashville. He discusses overcoming personal and financial challenges, the importance of empathy in team management, and creative solutions for navigating a shifting real estate market. Matt offers actionable insights for REALTORS looking to succeed in 2023 by leveraging personal strengths and staying informed about market dynamics.",
+  "_metadata": {
+    "source_file": "2023-02-01_item6381_Matt-Kirkkegaard",
+    "analyzed_at": "2026-12-16T15:10:34.976358",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}
