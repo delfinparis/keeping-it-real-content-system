@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Steve Shull",
+    "title": "Real Estate Coach and Author",
+    "company": "Performance Coaching",
+    "production_level": "Coaches agents doing $100M+ in sales",
+    "specialty": "Real Estate Coaching",
+    "location": "Southern California"
+  },
+  "main_topics": [
+    "Building a repeat and referral business",
+    "Mindset of harmony",
+    "Time blocking for productivity",
+    "Effective use of CRM",
+    "Tactical empathy in real estate"
+  ],
+  "problems_addressed": [
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Agents worrying about market predictions",
+      "solution_summary": "Focus on daily actions and mindset rather than market predictions.",
+      "timestamp": "15:00"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Handling unrealistic seller expectations",
+      "solution_summary": "Use tactical empathy and ask calibrated questions to guide sellers to realistic pricing.",
+      "timestamp": "50:00"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Ineffective CRM usage",
+      "solution_summary": "Organize CRM with the right contacts and ensure regular, meaningful communication.",
+      "timestamp": "30:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides strategies to build a sustainable, high-volume business.",
+      "key_takeaway": "Focus on building relationships and using tactical empathy to become a trusted advisor."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Offers insights into moving from transactional to relational business models.",
+      "key_takeaway": "Shift focus from chasing transactions to fostering trust and repeat business."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "20:00",
+      "end_timestamp": "21:00",
+      "quote": "World records don't get broken when you're ready. World records get broken when the day is ready.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It emphasizes the importance of being prepared for opportunities.",
+      "suggested_hook": "Are you ready to seize the moment when opportunity strikes?"
+    },
+    {
+      "timestamp": "44:00",
+      "end_timestamp": "45:00",
+      "quote": "You cannot overcome emotion with fact, logic, and reason.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the conventional sales approach of using logic over emotion.",
+      "suggested_hook": "Why facts and logic aren't enough to close a deal."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use a pre-listing Zoom call to determine if you're the favorite or the fool.",
+      "context": "Before going on a listing appointment, use this call to assess your standing.",
+      "timestamp": "1:16:00"
+    },
+    {
+      "tactic": "Call every contact in your CRM every 90 days.",
+      "context": "Maintain relationships and ensure you're top of mind for referrals.",
+      "timestamp": "34:00"
+    }
+  ],
+  "quotable_insights": [
+    "Every deal you do is a miracle.",
+    "Make them feel understood, not just heard."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "The Full Fee Agent",
+      "context": "Steve's book on building a trust-based real estate business."
+    },
+    {
+      "type": "book",
+      "name": "Never Split the Difference",
+      "context": "Co-authored by Chris Voss, focusing on negotiation tactics."
+    }
+  ],
+  "episode_summary": "In this episode, Steve Shull shares insights on building a sustainable real estate business through repeat and referral clients. He emphasizes the importance of mindset, time blocking, and effective CRM use. Steve also introduces tactical empathy as a key strategy for handling client interactions and ensuring agents are seen as trusted advisors.",
+  "_metadata": {
+    "source_file": "2023-01-12_item6353_Steve-Shull",
+    "analyzed_at": "2026-12-17T10:08:59.862717",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

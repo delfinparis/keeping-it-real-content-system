@@ -1,0 +1,81 @@
+{
+  "guest_info": {
+    "name": "Sarah Maslowski",
+    "title": "Real Estate Agent",
+    "company": null,
+    "production_level": "$150M+ producer",
+    "specialty": "YouTube-driven real estate sales",
+    "location": "North Georgia"
+  },
+  "main_topics": [
+    "YouTube content strategy for real estate",
+    "Targeting the right audience over high view counts",
+    "Organizing content into categories",
+    "Using client questions to generate video topics"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Attracting the wrong audience with high-view videos",
+      "solution_summary": "Focus on creating content that targets specific buyer needs rather than general entertainment.",
+      "timestamp": "00:03:30"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Inconsistent content planning",
+      "solution_summary": "Use a four-bucket system to organize content and maintain a consistent posting schedule.",
+      "timestamp": "00:11:41"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides strategies for leveraging YouTube to generate high-quality leads.",
+      "key_takeaway": "Focus on creating videos that attract potential clients with specific real estate needs rather than broad entertainment."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "00:07:10",
+      "end_timestamp": "00:07:45",
+      "quote": "A view is not a lead, and a subscriber is not a client.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It challenges the common misconception that high view counts equate to business success.",
+      "suggested_hook": "Why your YouTube views might not be helping your real estate business."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Four-bucket content system",
+      "context": "Organize your video topics into four categories to ensure variety and consistency.",
+      "timestamp": "00:11:41"
+    },
+    {
+      "tactic": "Use client questions for content ideas",
+      "context": "Base your video topics on real questions asked by clients to ensure relevance.",
+      "timestamp": "00:14:20"
+    }
+  ],
+  "quotable_insights": [
+    "The video that gets the most views isn't necessarily the video that's going to bring in your next client."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks AI Connect",
+      "context": "Recommended for creating superior local market content efficiently."
+    },
+    {
+      "type": "tool",
+      "name": "corded.io",
+      "context": "Suggested for identifying agents likely to move and tailoring recruitment pitches."
+    }
+  ],
+  "episode_summary": "Sarah Maslowski shares her insights on using YouTube effectively for real estate lead generation, emphasizing the importance of targeting the right audience over achieving high view counts. She introduces a four-bucket content system to maintain consistency and relevance in video topics, and highlights the value of using client questions to guide content creation.",
+  "_metadata": {
+    "source_file": "2026-12-16_item9687_Sarah-Maslowski",
+    "analyzed_at": "2026-12-17T10:09:33.140982",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

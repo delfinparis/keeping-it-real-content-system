@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "36:08",
+      "end_timestamp": "37:05",
+      "quote": "They saw the interest rates go up and they eliminated all the competition.",
+      "clip_type": "pattern_reveal",
+      "why_clipworthy": "This highlights a strategic move by major players in the market, offering a lesson in seizing opportunities.",
+      "suggested_hook": "Why did JP Morgan buy a billion dollars in single-family homes at high interest rates?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Why did JP Morgan buy homes at high interest rates?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Donald Hyun Kiolbassa revealed a bold move by market giants. You're watching interest rates rise, feeling the pinch, and wondering how to stay competitive. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"They saw the interest rates go up and they eliminated all the competition. [ON-SCREEN: 'Eliminate Competition'] While most agents hesitate, top players seize the moment. [ON-SCREEN: 'Seize the Moment'] JP Morgan invested a billion dollars in single-family homes, betting on future gains. [ON-SCREEN: '$1 Billion Investment']\",\n    \"REFRAME/APPLICATION\": \"This matters now because opportunities hide in plain sight. You can start identifying undervalued properties today. [ON-SCREEN: 'Identify Opportunities'] Donald's insight shows how strategic moves pay off.\",\n    \"CTA\": \"Are you spotting these opportunities — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Why did JP Morgan buy homes at high interest rates? Discover the strategy. #RealEstate #MarketTrends\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#MarketTrends\", \"#InvestmentStrategy\", \"#HighInterest\", \"#AgentTips\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"They saw the interest rates go up and they eliminated all the competition.\"\n}\n```"
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Leslie Singer",
+    "title": "Award-winning Broker",
+    "company": "Brown Harris Stevens",
+    "production_level": "Top 1% Producer",
+    "specialty": "New York City Real Estate",
+    "location": "New York City"
+  },
+  "main_topics": [
+    "Client Acquisition Strategies",
+    "Importance of Mentorship",
+    "Navigating Market Cycles",
+    "Social Media Marketing",
+    "Client Relationship Management"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Starting with no clients",
+      "solution_summary": "Leverage personal network by asking friends for introductions to potential clients and start a newsletter.",
+      "timestamp": "13:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Navigating uncertain market conditions",
+      "solution_summary": "Focus on the long-term view and recognize opportunities during market downturns.",
+      "timestamp": "49:00"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Managing client expectations and emotions",
+      "solution_summary": "Anticipate client needs and handle stressful situations without involving the client unnecessarily.",
+      "timestamp": "32:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "Leslie shares how she started with no clients and built a successful career.",
+      "key_takeaway": "Start by leveraging your existing network and focus on building genuine relationships."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Leslie discusses advanced strategies for client management and market navigation.",
+      "key_takeaway": "Understanding market cycles and client psychology can lead to sustained success."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "13:00",
+      "end_timestamp": "14:00",
+      "quote": "I went to 10 of my really good friends and asked each of them for 10 names of people I could contact.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a clear, actionable strategy for new agents to build their client base.",
+      "suggested_hook": "Struggling to find your first clients? Here's a simple strategy that works."
+    },
+    {
+      "timestamp": "49:00",
+      "end_timestamp": "50:00",
+      "quote": "Date the rate, marry the home.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "Offers a memorable perspective on handling interest rate concerns.",
+      "suggested_hook": "Worried about rising interest rates? Here's a mindset shift you need."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use direct mail to establish brand presence in new developments.",
+      "context": "When moving into a new area or targeting a specific building.",
+      "timestamp": "15:00"
+    },
+    {
+      "tactic": "Preview properties before showing them to clients.",
+      "context": "To better understand the property and focus on client reactions during the showing.",
+      "timestamp": "35:00"
+    }
+  ],
+  "quotable_insights": [
+    "Every deal has a moment, and you have to be ready to handle it.",
+    "You can't want the deal more than your client."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "As a technology partner for real estate agents to generate more business."
+    }
+  ],
+  "episode_summary": "Leslie Singer shares her journey from a marketing executive to a top real estate broker in NYC. She discusses strategies for client acquisition, the importance of mentorship, and how to navigate market cycles. Leslie also highlights the power of social media marketing and the significance of maintaining strong client relationships.",
+  "_metadata": {
+    "source_file": "2023-01-20_item6364_Leslie-Singer",
+    "analyzed_at": "2026-12-17T10:09:21.251452",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

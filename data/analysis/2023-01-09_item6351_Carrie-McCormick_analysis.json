@@ -1,0 +1,88 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Top 1% Producer",
+    "company": "Carrie McCormick Real Estate Group with @properties",
+    "production_level": "Ranked number 13 in production in the Chicago land area",
+    "specialty": "First-time home buyers, investors, luxury properties, high-end developments",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Authenticity and kindness in real estate",
+    "Market outlook for 2023",
+    "Effective client communication strategies",
+    "The role of technology and tools in real estate",
+    "Building and maintaining personal brand"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "How to be authentic and kind while building a brand",
+      "solution_summary": "Be your own brand ambassador and lead with authenticity and kindness to make high-impact personal connections.",
+      "timestamp": "04:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Navigating a challenging real estate market in 2023",
+      "solution_summary": "Start the year with a defined business plan and focus on relationship building.",
+      "timestamp": "03:30"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Clients relying on inaccurate Zestimates",
+      "solution_summary": "Reach out to clients to provide accurate market valuations and educate them on Zestimates.",
+      "timestamp": "12:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides insights from a top producer on maintaining success through authenticity and kindness.",
+      "key_takeaway": "Authenticity and kindness can drive success and build strong client relationships."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Offers strategies for navigating a challenging market and improving client communication.",
+      "key_takeaway": "Develop a solid business plan and focus on genuine client interactions to thrive in a tough market."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "04:22",
+      "end_timestamp": "05:01",
+      "quote": "Having authentic actions in everything you do is key to making high-impact personal connections with people.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Emphasizes the importance of authenticity in building relationships, a key differentiator in real estate.",
+      "suggested_hook": "Want to make a lasting impact in real estate? Start with authenticity."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Call clients to provide market updates based on their Zestimate.",
+      "context": "Use this as a reason to engage clients and offer value by providing accurate market insights.",
+      "timestamp": "12:30"
+    }
+  ],
+  "quotable_insights": [
+    "Being authentic and leading with kindness is going to be your plan for 2023."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for real estate agents to generate more business."
+    },
+    {
+      "type": "tool",
+      "name": "Follow Up Boss",
+      "context": "Highlighted as a CRM used by top REALTORS to drive more leads and improve follow-up."
+    }
+  ],
+  "episode_summary": "In this episode, Carrie McCormick shares insights on maintaining success in real estate through authenticity and kindness. She discusses strategies for navigating the 2023 market, including the importance of having a defined business plan and building genuine client relationships. The episode also covers practical tips for using technology and tools to enhance client communication and brand building.",
+  "_metadata": {
+    "source_file": "2023-01-09_item6351_Carrie-McCormick",
+    "analyzed_at": "2026-12-17T10:08:49.900211",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

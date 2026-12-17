@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "13:00",
+      "end_timestamp": "14:00",
+      "quote": "I went to 10 of my really good friends and asked each of them for 10 names of people I could contact.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a clear, actionable strategy for new agents to build their client base.",
+      "suggested_hook": "Struggling to find your first clients? Here's a simple strategy that works."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Struggling to find your first clients? Try this simple strategy.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Leslie Singer shared a game-changing tip on our latest episode. If you're a new agent, you know the frustration: reaching out to your database but getting crickets. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Leslie went to 10 of her really good friends and asked each for 10 names of people she could contact. [ON-SCREEN: Ask 10 friends for 10 names each] It's a straightforward way to expand your network. Most agents wait for leads to come to them. Top producers actively build their list.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start today. Leslie used this approach to close 47 deals last year. [ON-SCREEN: Start today, close more deals] Just reach out to your friends and watch your client base grow.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"New agents: Struggling to find clients? Here's a simple strategy that works. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#ClientAcquisition\",\n    \"#NewAgents\",\n    \"#Networking\",\n    \"#TopProducer\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents wait for leads to come to them. Top producers actively build their list.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "49:00",
+      "end_timestamp": "50:00",
+      "quote": "Date the rate, marry the home.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "Offers a memorable perspective on handling interest rate concerns.",
+      "suggested_hook": "Worried about rising interest rates? Here's a mindset shift you need."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Worried about rising interest rates? Here's a mindset shift you need.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Leslie Singer shared a game-changing perspective on interest rates. You're seeing clients hesitate, worried about locking in high rates. It's frustrating when they love a home but fear the financial commitment. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Leslie says, 'Date the rate, marry the home.' [ON-SCREEN: Date the rate, marry the home] Most agents focus on the rate. Top producers help clients see the long-term value of the home. [ON-SCREEN: Focus on long-term value] Rates can change, but the right home is a lasting investment. [ON-SCREEN: Rates change, homes last]\",\n    \"REFRAME/APPLICATION\": \"This matters because you can help clients act now, despite rate fears. You can do this today by reframing the conversation. Leslie's approach helped her close 47 deals last year. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Don't let interest rates scare your clients away. Shift their mindset today!\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#InterestRates\", \"#ClientSuccess\", \"#HomeBuying\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Date the rate, marry the home.\"\n}\n```"
+  }
+]
