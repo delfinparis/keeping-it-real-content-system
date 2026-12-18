@@ -1,0 +1,107 @@
+{
+  "guest_info": {
+    "name": "Ben Lalez",
+    "title": "Team Lead",
+    "company": "Ben Lalez Team",
+    "production_level": "$275M producer",
+    "specialty": "Business Planning and Team Leadership",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Business Planning",
+    "Key Performance Indicators (KPIs)",
+    "Importance of a Coach",
+    "Content Creation for Real Estate",
+    "Agent Recruitment"
+  ],
+  "problems_addressed": [
+    {
+      "category": "systems_operations",
+      "specific_problem": "Agents not using their business plans effectively",
+      "solution_summary": "Condense the business plan to one page and keep it readily accessible.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Lack of motivation to perform daily tasks",
+      "solution_summary": "Identify and focus on a strong personal 'why' to drive daily actions.",
+      "timestamp": "00:15:05"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Ineffective social media strategy",
+      "solution_summary": "Analyze past successes and focus on what works; create a KPI for social media activities.",
+      "timestamp": "00:07:04"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode provides strategies for improving business plans and using KPIs effectively.",
+      "key_takeaway": "Simplify your business plan and focus on key activities that drive results."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Ben shares insights on team management and recruitment strategies.",
+      "key_takeaway": "Recruit based on character and potential, not just production."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "00:00:00",
+      "end_timestamp": "00:00:11",
+      "quote": "If it takes you seven minutes to find your business plan, you're not using it.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It's a strong opening statement that highlights the importance of accessibility and efficiency.",
+      "suggested_hook": "Is your business plan collecting dust?"
+    },
+    {
+      "timestamp": "00:15:05",
+      "end_timestamp": "00:16:14",
+      "quote": "Why must I achieve this? Because you need to remind yourself of your big 'why' to get through the hard stuff.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It emphasizes the importance of having a strong personal motivation.",
+      "suggested_hook": "What's your 'why' in real estate?"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Condense your business plan to one page and keep it accessible.",
+      "context": "To ensure you are consistently using and referencing your plan.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "tactic": "Identify and focus on key performance indicators (KPIs) from past successes.",
+      "context": "Use past data to determine which activities to focus on for future success.",
+      "timestamp": "00:07:04"
+    },
+    {
+      "tactic": "Hire a coach to provide accountability and avoid costly mistakes.",
+      "context": "A coach can help you stay on track and make better business decisions.",
+      "timestamp": "00:20:04"
+    }
+  ],
+  "quotable_insights": [
+    "If it takes you seven minutes to find your business plan, you're not using it.",
+    "Why must I achieve this? Because you need to remind yourself of your big 'why' to get through the hard stuff."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "Traction",
+      "context": "Recommended for providing a framework for small business operations."
+    },
+    {
+      "type": "book",
+      "name": "Story Brand by Donald Miller",
+      "context": "Recommended for transforming branding strategies to focus on the client."
+    }
+  ],
+  "episode_summary": "In this episode, Ben Lalez discusses the importance of having a concise and accessible business plan, focusing on key performance indicators, and the role of a strong personal 'why' in achieving success. He also emphasizes the value of hiring a coach for accountability and avoiding costly mistakes. The episode provides actionable insights for agents looking to improve their business strategies and recruitment processes.",
+  "_metadata": {
+    "source_file": "2026-12-17_item9701_Ben-Lalez",
+    "analyzed_at": "2026-12-18T10:24:41.643476",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

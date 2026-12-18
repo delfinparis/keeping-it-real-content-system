@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "12:30",
+      "end_timestamp": "13:15",
+      "quote": "When somebody buys a home, they do not automatically become a real estate expert... I challenged REALTORS to set a schedule to become their buyers' pro bono real estate financial advisor every year.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "This challenges the conventional transactional relationship between agents and clients.",
+      "suggested_hook": "Are you just a REALTOR, or are you your clients' lifelong real estate advisor?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Are you just a REALTOR, or are you your clients' lifelong real estate advisor?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Chris Linsell recently pointed out something crucial. When someone buys a home, they don't instantly become a real estate expert. Sound familiar? You're closing deals, but clients aren't coming back. Why? Because they need more than a transaction.\",\n    \"INSIGHT\": \"Chris challenges REALTORS to set a schedule to become their buyers' pro bono real estate financial advisor every year. [ON-SCREEN: Pro Bono Real Estate Advisor] Most agents stop at the sale. Top producers build lasting relationships. [ON-SCREEN: Build Lasting Relationships]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start this week by scheduling annual check-ins with past clients. [ON-SCREEN: Schedule Annual Check-Ins] Imagine the trust you'll build.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Transform from a transactional agent to a lifelong advisor. Are you ready?\",\n  \"HASHTAGS\": [\"#RealEstateAdvice\", \"#ClientRelationships\", \"#RealtorTips\", \"#RealEstateStrategy\", \"#KeepingItReal\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents stop at the sale. Top producers build lasting relationships.\"\n}\n```"
+  }
+]

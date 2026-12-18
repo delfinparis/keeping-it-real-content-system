@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Skye Michiels",
+    "title": "National Head of Agent Development",
+    "company": "Compass",
+    "production_level": null,
+    "specialty": "Agent Development and Training",
+    "location": "Philadelphia, National"
+  },
+  "main_topics": [
+    "Deepening relationships with clients",
+    "Agent development and training",
+    "Adapting to market changes",
+    "Importance of authenticity and vulnerability",
+    "Building a personal brand"
+  ],
+  "problems_addressed": [
+    {
+      "category": "client_management",
+      "specific_problem": "Maintaining client relationships between transactions",
+      "solution_summary": "Use social media to stay updated on clients' lives and reach out with personalized messages.",
+      "timestamp": "31:00"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Anxiety about market changes",
+      "solution_summary": "Focus on actionable steps and solutions rather than the problem itself.",
+      "timestamp": "26:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Navigating a shifting real estate market",
+      "solution_summary": "Educate clients on life goals over financial goals and prepare for market corrections.",
+      "timestamp": "39:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode provides strategies for maintaining client relationships and adapting to market changes.",
+      "key_takeaway": "Deepen client relationships through authenticity and proactive communication."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Offers insights into leveraging market shifts to gain market share.",
+      "key_takeaway": "Focus on life events of clients to drive transactions and prepare for market rebounds."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "05:04",
+      "end_timestamp": "06:00",
+      "quote": "Our brains are wired to connect visually. Much quicker than we are when we read something.",
+      "clip_type": "pattern_reveal",
+      "why_clipworthy": "Highlights the importance of visual storytelling in building connections.",
+      "suggested_hook": "Why visuals are your secret weapon in real estate."
+    },
+    {
+      "timestamp": "25:00",
+      "end_timestamp": "26:00",
+      "quote": "The solution to anxiety is action.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages proactive behavior in uncertain times.",
+      "suggested_hook": "Feeling anxious about the market? Here's your solution."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Create a digital recipe book by asking clients for their favorite recipes.",
+      "context": "Use this as a way to engage clients during the holiday season.",
+      "timestamp": "34:00"
+    },
+    {
+      "tactic": "Conduct a CRM audit to update client information.",
+      "context": "Use downtime to prepare for future engagement opportunities.",
+      "timestamp": "30:00"
+    }
+  ],
+  "quotable_insights": [
+    "Real estate is more about creating connection and caring for people than it is about selling houses.",
+    "Authenticity is the most powerful thing we have in real estate."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "6AMers.com",
+      "context": "Platform for Skye's accountability group and podcast."
+    },
+    {
+      "type": "book",
+      "name": "The Miracle Morning",
+      "context": "Referenced as a popular read among REALTORS for morning routines."
+    }
+  ],
+  "episode_summary": "In this episode, Skye Michiels discusses the importance of deepening client relationships through authenticity and proactive communication. He shares strategies for navigating a shifting real estate market and emphasizes the power of visual storytelling in building connections. Skye also introduces his 6AMers accountability group, which focuses on personal development and maintaining a healthy mindset.",
+  "_metadata": {
+    "source_file": "2022-12-15_item6288_Skye-Michiels",
+    "analyzed_at": "2026-12-18T10:23:33.158690",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

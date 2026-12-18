@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "05:04",
+      "end_timestamp": "06:00",
+      "quote": "Our brains are wired to connect visually. Much quicker than we are when we read something.",
+      "clip_type": "pattern_reveal",
+      "why_clipworthy": "Highlights the importance of visual storytelling in building connections.",
+      "suggested_hook": "Why visuals are your secret weapon in real estate."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to connect faster? Use visuals.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Skye Michiels shared a game-changing insight on our latest episode. You're sending emails, making calls, but clients aren't engaging. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Skye says, 'Our brains are wired to connect visually. Much quicker than we are when we read something.' [ON-SCREEN: Visuals connect faster] Most agents rely on text. Top producers leverage visuals to tell their story. [ON-SCREEN: Use visuals to tell your story]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? In a crowded market, visuals cut through the noise. You can start today by adding a simple video tour to your listings. [ON-SCREEN: Start today with video tours]\",\n    \"CTA\": \"Are you using visuals in your strategy — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Visual storytelling is your secret weapon in real estate. Are you using it?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#VisualStorytelling\", \"#AgentAdvice\", \"#RealEstateMarketing\", \"#KeepingItReal\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Our brains are wired to connect visually. Much quicker than we are when we read something.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "25:00",
+      "end_timestamp": "26:00",
+      "quote": "The solution to anxiety is action.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages proactive behavior in uncertain times.",
+      "suggested_hook": "Feeling anxious about the market? Here's your solution."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Feeling anxious about the market? Here's your solution.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Skye Michiels recently shared a game-changing mindset shift on our podcast. If you're feeling overwhelmed by the market's unpredictability, you're not alone. Many agents are stuck in analysis paralysis, unsure of their next move. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Skye says, 'The solution to anxiety is action.' [ON-SCREEN: The solution to anxiety is action.] Instead of waiting for the perfect moment, take small, decisive steps. Most agents wait for clarity. Top producers create it by engaging with clients and adapting to changes. [ON-SCREEN: Engage and adapt.]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start today by reaching out to just three clients. [ON-SCREEN: Reach out to 3 clients today.] Skye's approach has helped agents deepen relationships and build trust, even in uncertain times.\",\n    \"CTA\": \"Are you taking action today — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Feeling anxious about the market? Action is your solution. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AgentMindset\", \"#MarketShift\", \"#ClientRelationships\", \"#Proactive\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"The solution to anxiety is action.\"\n}\n```"
+  }
+]

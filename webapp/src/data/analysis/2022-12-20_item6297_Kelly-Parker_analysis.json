@@ -1,0 +1,103 @@
+{
+  "guest_info": {
+    "name": "Kelly Parker",
+    "title": "Top Producer",
+    "company": "Chicago Home Collective with Compass",
+    "production_level": "Top 1% team",
+    "specialty": "Residential real estate, mentorship for female REALTORS",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Goal setting and personal growth",
+    "Building a relationship-based business",
+    "Navigating market challenges",
+    "Importance of celebrating achievements",
+    "Developing personal power and authenticity"
+  ],
+  "problems_addressed": [
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Stress about market conditions in 2023",
+      "solution_summary": "Focus on personal growth and skill development rather than market conditions.",
+      "timestamp": "31:14"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Feeling disconnected from business goals",
+      "solution_summary": "Align actions with personal values and passions instead of setting rigid goals.",
+      "timestamp": "10:59"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Transactional client relationships",
+      "solution_summary": "Build a relationship-based business by sharing your 'why' with clients.",
+      "timestamp": "25:07"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights on achieving top production levels without traditional goal setting.",
+      "key_takeaway": "Focus on personal development and authentic client relationships to drive success."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Kelly shares her approach to building and leading a successful team.",
+      "key_takeaway": "Mentorship and shared values can create a strong, cohesive team."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "10:59",
+      "end_timestamp": "12:03",
+      "quote": "I don't set goals. I don't have production goals or financial goals... The reason you do things changes the way you do things.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the conventional wisdom of goal setting in business.",
+      "suggested_hook": "Why this top producer doesn't set goals and still succeeds."
+    },
+    {
+      "timestamp": "25:07",
+      "end_timestamp": "26:40",
+      "quote": "Share your why. Why do you do this? Because people want to know.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of authenticity in client relationships.",
+      "suggested_hook": "The secret to building lasting client relationships: Share your 'why'."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Focus on personal growth and skill development.",
+      "context": "Use this approach to navigate uncertain market conditions.",
+      "timestamp": "31:14"
+    },
+    {
+      "tactic": "Share your 'why' with clients.",
+      "context": "Build deeper, more authentic relationships with clients.",
+      "timestamp": "25:07"
+    }
+  ],
+  "quotable_insights": [
+    "The journey is just as dear as the destination.",
+    "The reason you do things changes the way you do things.",
+    "Our homes provide a place where we can be free to be our full authentic selves."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "Chicago Home Collective",
+      "context": "Learn more about Kelly and her team."
+    },
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Technology partner for real estate agents."
+    }
+  ],
+  "episode_summary": "In this episode, Kelly Parker shares her unique approach to real estate success, focusing on personal growth and authentic client relationships rather than traditional goal setting. She discusses the importance of celebrating achievements and maintaining personal power, offering insights into navigating market challenges with confidence. Her perspective provides valuable lessons for REALTORS looking to build a sustainable and fulfilling career.",
+  "_metadata": {
+    "source_file": "2022-12-20_item6297_Kelly-Parker",
+    "analyzed_at": "2026-12-18T10:24:02.043666",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

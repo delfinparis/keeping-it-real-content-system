@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "10:59",
+      "end_timestamp": "12:03",
+      "quote": "I don't set goals. I don't have production goals or financial goals... The reason you do things changes the way you do things.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the conventional wisdom of goal setting in business.",
+      "suggested_hook": "Why this top producer doesn't set goals and still succeeds."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Why does this top producer skip goal setting entirely?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Kelly Parker, a top producer, challenges the norm by not setting goals. Imagine you're hustling every day, setting targets, but feeling stuck. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Kelly says, 'I don't set goals. I don't have production goals or financial goals... The reason you do things changes the way you do things.' [ON-SCREEN: The reason you do things changes the way you do things.] Most agents chase numbers. Top producers focus on relationships.\",\n    \"REFRAME/APPLICATION\": \"In a market full of uncertainty, building genuine relationships can be your anchor. You can start today by reaching out to one client just to check in. Kelly closed 47 deals last year using this approach.\",\n    \"CTA\": \"Are you focusing on relationships over numbers — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Why this top producer skips goal setting and still thrives. #RealEstate #Success\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#Success\", \"#GoalSetting\", \"#TopProducer\", \"#AgentTips\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"The reason you do things changes the way you do things.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "25:07",
+      "end_timestamp": "26:40",
+      "quote": "Share your why. Why do you do this? Because people want to know.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of authenticity in client relationships.",
+      "suggested_hook": "The secret to building lasting client relationships: Share your 'why'."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want deeper client connections? Share your 'why'.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Kelly Parker shared something powerful on our latest episode. If you're struggling to connect with clients, feeling like your relationships are just surface-level, you're not alone. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Kelly says, 'Share your why. Why do you do this? Because people want to know.' [ON-SCREEN: Share your why] Most agents focus on transactions. Top producers build relationships by being authentic. [ON-SCREEN: Authenticity builds trust]\",\n    \"REFRAME_APPLICATION\": \"This matters now more than ever. You can start today by sharing your story with one client. Kelly closed 47 deals last year using this approach. [ON-SCREEN: Start today]\",\n    \"CTA\": \"Are you sharing your 'why' with clients — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"The secret to lasting client relationships? Share your 'why'. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#ClientRelationships\",\n    \"#Authenticity\",\n    \"#RealEstateAdvice\",\n    \"#KeepingItReal\"\n  ],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"Most agents focus on transactions. Top producers build relationships by being authentic.\"\n}\n```"
+  }
+]
