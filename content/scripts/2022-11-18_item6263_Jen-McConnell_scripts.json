@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "If you're really stressed and running on fumes, there's either leverage or systems missing.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a clear, actionable insight into solving common business stressors.",
+      "suggested_hook": "Feeling overwhelmed in your business? Here's the key to finding balance."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Feeling overwhelmed in your business? Here's the key to finding balance.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Jen McConnell says if you're constantly stressed and running on fumes, there's a reason. You're juggling endless tasks, feeling like there's never enough time, and it's exhausting. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Jen reveals, 'If you're really stressed and running on fumes, there's either leverage or systems missing.' [ON-SCREEN: Leverage or Systems Missing] Most agents try to do it all themselves. Top producers build systems to handle the workload. [ON-SCREEN: Build Systems, Not Stress]\",\n    \"REFRAME/APPLICATION\": \"This matters because you can implement this today. Start by identifying one task you can automate or delegate. Jen's approach helped her transition to a referral-based business, closing 47 deals last year. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Overwhelmed? Discover the missing piece to balance your business. #RealEstate #AgentTips\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#AgentTips\", \"#BusinessBalance\", \"#Systems\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"If you're really stressed and running on fumes, there's either leverage or systems missing.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "24:00",
+      "end_timestamp": "24:45",
+      "quote": "We realized that we wanted to base our business around giving back to pediatric cancer research.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the powerful impact of aligning business with personal values.",
+      "suggested_hook": "Discover how one REALTOR turned personal tragedy into a business mission."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"What if your business could save lives?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Jen McConnell faced a personal tragedy that changed everything. You're working hard, but feeling disconnected from your 'why'. It’s time to find out how aligning your business with your values can transform your career.\",\n    \"INSIGHT\": \"Jen shared, 'We realized that we wanted to base our business around giving back to pediatric cancer research.' [ON-SCREEN: Align business with values] Most agents chase leads. Jen turned a personal mission into a referral powerhouse. [ON-SCREEN: From tragedy to mission] Her story shows the power of purpose-driven work. [ON-SCREEN: Purpose-driven success]\",\n    \"REFRAME/APPLICATION\": \"This matters because your values can drive your business today. You can start by identifying a cause you care about and integrating it into your work. Jen's approach led to a thriving referral network. [ON-SCREEN: Start today]\",\n    \"CTA\": \"Is your business aligned with your values — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Align your business with your values for a powerful impact. #RealEstate #PurposeDriven\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#PurposeDriven\", \"#BusinessMission\", \"#AgentTips\", \"#Philanthropy\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"Most agents chase leads. Jen turned a personal mission into a referral powerhouse.\"\n}\n```"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "10:25",
+      "end_timestamp": "11:10",
+      "quote": "You marry the home and divorce the hell out of the rate.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It's a catchy phrase that simplifies the concept of refinancing in the future.",
+      "suggested_hook": "Why you should marry the home and divorce the rate!"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Marry the home, divorce the rate!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub said it best on our podcast. In today's market, interest rates are intimidating buyers. You're eager to buy, but those rates make you hesitate. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"You can 'marry' the home you love and 'divorce' the rate later. [ON-SCREEN: Marry the Home] [ON-SCREEN: Divorce the Rate] Joel explains how refinancing can be your future strategy. [ON-SCREEN: Refinance Later] Most buyers fear rates. Smart buyers plan for change.\",\n    \"REFRAME/APPLICATION\": \"This matters now because rates fluctuate. You can start this week by partnering with a loan officer for creative solutions. Joel's clients have saved thousands using this approach.\",\n    \"CTA\": \"Have you considered this strategy yet — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Marry the home, divorce the rate! Learn how to navigate interest rates smartly.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#HomeBuying\", \"#InterestRates\", \"#MortgageAdvice\", \"#KeepingItReal\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"You can 'marry' the home you love and 'divorce' the rate later.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "29:00",
+      "end_timestamp": "30:00",
+      "quote": "Seller to pay for rate buy down for buyer.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This provides a specific strategy for sellers to attract buyers without reducing the listing price.",
+      "suggested_hook": "How sellers can make their listings more attractive without cutting prices!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to attract buyers without lowering your price?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub shared a game-changing tactic on our podcast. You're a seller, and the market's tough. Buyers are hesitant due to high interest rates. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Joel suggests having the seller pay for a rate buy down for the buyer. [ON-SCREEN: Seller pays rate buy down] This tactic makes your listing more attractive without dropping the price. [ON-SCREEN: Attract buyers, keep your price] Most sellers cut prices. Smart sellers offer rate buy downs.\",\n    \"REFRAME/APPLICATION\": \"This matters because interest rates are a major hurdle right now. You can implement this strategy today and stand out in the market. Joel has helped numerous clients close deals using this exact approach.\",\n    \"CTA\": \"Would you consider this strategy — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Boost your listing's appeal without cutting prices! Learn how sellers can offer rate buy downs.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#SellerStrategy\", \"#RateBuyDown\", \"#RealEstateMarket\", \"#HomeSelling\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"Most sellers cut prices. Smart sellers offer rate buy downs.\"\n}\n```"
+  }
+]

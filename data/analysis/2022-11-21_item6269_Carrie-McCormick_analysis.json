@@ -1,0 +1,101 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Top 1% Producer",
+    "company": "Carrie McCormick Real Estate Group with @properties",
+    "production_level": "Top 1% producer in Chicago, top 15 out of 46,000 agents",
+    "specialty": "First-time home buyers, veteran investors, luxury properties, high-end developments",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Market slowdown and interest rates",
+    "Business planning for 2023",
+    "Effective marketing strategies",
+    "Time management and productivity",
+    "Client relationship management"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Market slowdown due to high interest rates",
+      "solution_summary": "Communicate market data to sellers and adjust business strategies accordingly.",
+      "timestamp": "04:00"
+    },
+    {
+      "category": "money_business",
+      "specific_problem": "Ineffective marketing spend",
+      "solution_summary": "Monitor online spend monthly and evaluate ROI on print advertising to optimize marketing budget.",
+      "timestamp": "08:30"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Maintaining client relationships",
+      "solution_summary": "Use personal milestones like anniversaries to stay in touch and demonstrate care.",
+      "timestamp": "14:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides insights on maintaining top producer status through strategic planning and client management.",
+      "key_takeaway": "Regularly evaluate your business strategies and client engagement methods to sustain high performance."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Offers practical advice on improving marketing ROI and managing time effectively.",
+      "key_takeaway": "Focus on high-ROI activities and streamline your marketing efforts to break through plateaus."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "07:00",
+      "end_timestamp": "07:45",
+      "quote": "Gather your numbers and figure out what worked and what did not work. That's the important part of it.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Encourages agents to take a data-driven approach to business planning.",
+      "suggested_hook": "Are you ready to make 2023 your best year yet? Start by analyzing your 2022 performance!"
+    },
+    {
+      "timestamp": "14:00",
+      "end_timestamp": "14:45",
+      "quote": "It's the little things that matter. Remembering anniversaries can make a big impact.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of personal touches in client relationships.",
+      "suggested_hook": "Want to stand out in your clients' minds? Here's a simple yet powerful tip!"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Monthly monitoring of online marketing spend",
+      "context": "To quickly identify and adjust strategies that are not yielding results.",
+      "timestamp": "08:30"
+    },
+    {
+      "tactic": "Use personal milestones to maintain client relationships",
+      "context": "Reach out to clients on anniversaries and birthdays to show you care.",
+      "timestamp": "14:00"
+    }
+  ],
+  "quotable_insights": [
+    "Sometimes it's not what you're willing to do that makes the difference. It's what you're no longer willing to stand."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for real estate agents to generate more business."
+    },
+    {
+      "type": "tool",
+      "name": "Follow Up Boss",
+      "context": "CRM tool used by top REALTORS to manage leads and client relationships."
+    }
+  ],
+  "episode_summary": "In this episode, Carrie McCormick discusses the current real estate market slowdown and offers strategies for agents to adapt, including effective business planning and marketing tactics. She emphasizes the importance of personal client engagement and provides actionable tips for optimizing marketing spend and improving productivity. The episode is a valuable resource for agents looking to enhance their business strategies in 2023.",
+  "_metadata": {
+    "source_file": "2022-11-21_item6269_Carrie-McCormick",
+    "analyzed_at": "2026-12-19T09:58:26.712772",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

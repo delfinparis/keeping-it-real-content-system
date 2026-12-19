@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "14:00",
+      "end_timestamp": "15:00",
+      "quote": "Shifting from an evidence of action to an evidence of expertise is a tough thing to do, but once you do it, it's incredibly effective.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It challenges agents to rethink their marketing approach and focus on expertise.",
+      "suggested_hook": "Are you still using outdated marketing tactics? It's time for a change."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Are you still using outdated marketing tactics? It's time for a change.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Chris Linsell challenges agents to rethink their marketing. You're sending out flyers, posting generic listings, but nothing's sticking. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Shifting from an evidence of action to an evidence of expertise is a tough thing to do, but once you do it, it's incredibly effective. [ON-SCREEN: Evidence of Expertise] Most agents show they're busy. Top producers show they're experts. [ON-SCREEN: Expertise Over Action]\",\n    \"REFRAME\": \"Why does this matter now? Because the market's evolving. You can start showcasing your expertise today. Chris Linsell's approach helped agents close more deals last year.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Stop showing you're busy. Start showing you're an expert. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#MarketingStrategy\",\n    \"#AgentAdvice\",\n    \"#ExpertiseMatters\",\n    \"#RealEstatePodcast\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents show they're busy. Top producers show they're experts.\"\n}\n```"
+  }
+]

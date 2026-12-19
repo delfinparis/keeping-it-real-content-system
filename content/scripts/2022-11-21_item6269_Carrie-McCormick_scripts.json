@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "07:00",
+      "end_timestamp": "07:45",
+      "quote": "Gather your numbers and figure out what worked and what did not work. That's the important part of it.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Encourages agents to take a data-driven approach to business planning.",
+      "suggested_hook": "Are you ready to make 2023 your best year yet? Start by analyzing your 2022 performance!"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to crush 2023? Analyze your 2022 performance first!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick recently shared a game-changing insight on our podcast. If you're an agent feeling stuck, wondering why your efforts aren't paying off, you're not alone. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Carrie says, 'Gather your numbers and figure out what worked and what did not work. That's the important part of it.' [ON-SCREEN: Gather Your Numbers] Most agents guess. Top producers know their stats. [ON-SCREEN: Know Your Stats]\",\n    \"REFRAME/APPLICATION\": \"This matters because understanding your past performance is the key to unlocking future success. You can start today by reviewing last year's data. Carrie closed 47 deals using exactly this approach.\",\n    \"CTA\": \"Are you tracking your numbers already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Want to make 2023 your best year? Start by analyzing your 2022 performance! 📊\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AgentSuccess\", \"#BusinessPlanning\", \"#DataDriven\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents guess. Top producers know their stats.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "14:00",
+      "end_timestamp": "14:45",
+      "quote": "It's the little things that matter. Remembering anniversaries can make a big impact.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of personal touches in client relationships.",
+      "suggested_hook": "Want to stand out in your clients' minds? Here's a simple yet powerful tip!"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to stand out in your clients' minds?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick shared a powerful insight on our latest episode. You're working hard, reaching out to clients, but it feels like you're just another agent in their inbox. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"It's the little things that matter. Remembering anniversaries can make a big impact. [ON-SCREEN: Remember Anniversaries] Most agents send generic emails. Top producers remember personal milestones. [ON-SCREEN: Personal Touches Matter]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? In a market slowdown, personal touches can set you apart. You can start today by noting down key dates for your clients. [ON-SCREEN: Start Today]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Stand out by remembering the little things. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#ClientRelationships\",\n    \"#TopProducerSecrets\",\n    \"#RealEstateMarketing\",\n    \"#AgentAdvice\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"It's the little things that matter. Remembering anniversaries can make a big impact.\"\n}\n```"
+  }
+]

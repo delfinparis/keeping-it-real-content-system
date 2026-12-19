@@ -1,0 +1,66 @@
+{
+  "guest_info": {
+    "name": "Chris Linsell",
+    "title": "Staff Writer and Real Estate Coach",
+    "company": "The Close",
+    "production_level": "Licensed agent in Michigan",
+    "specialty": "Real estate marketing, lead generation, transactional best practices",
+    "location": "Michigan"
+  },
+  "main_topics": [
+    "Shifts in the real estate market",
+    "Traditional vs. modern marketing strategies",
+    "Evidence of expertise vs. evidence of action",
+    "Niche marketing and specialization",
+    "Adapting to changing market conditions"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Ineffective traditional marketing strategies in a changing market",
+      "solution_summary": "Shift from broad marketing tactics to niche-focused strategies that demonstrate specific expertise.",
+      "timestamp": "09:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode is relevant because it addresses how to adapt marketing strategies to current market conditions.",
+      "key_takeaway": "Focus on demonstrating specific expertise to attract the right clients, rather than using broad, outdated marketing tactics."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "14:00",
+      "end_timestamp": "15:00",
+      "quote": "Shifting from an evidence of action to an evidence of expertise is a tough thing to do, but once you do it, it's incredibly effective.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It challenges agents to rethink their marketing approach and focus on expertise.",
+      "suggested_hook": "Are you still using outdated marketing tactics? It's time for a change."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Hyper-segment your prospect list by their needs.",
+      "context": "Identify specific audiences with similar needs and tailor your marketing to demonstrate expertise in those areas.",
+      "timestamp": "17:00"
+    }
+  ],
+  "quotable_insights": [
+    "The agents who can pivot away from being an opportunity vacuum cleaner to a samurai sword approach will find the most success."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "The Close",
+      "context": "Recommended for its in-depth articles and strategic insights for real estate professionals."
+    }
+  ],
+  "episode_summary": "In this episode, Chris Linsell discusses the importance of adapting marketing strategies to current real estate market conditions. He emphasizes the shift from broad, traditional tactics to niche-focused strategies that demonstrate specific expertise. By hyper-segmenting prospect lists and targeting specific audiences, agents can better meet the needs of their clients and succeed in a tighter market.",
+  "_metadata": {
+    "source_file": "2022-11-22_item6271_Chris-Linsell",
+    "analyzed_at": "2026-12-19T09:58:36.022077",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Jen McConnell",
+    "title": "Broker in Charge",
+    "company": "McConnell Real Estate Partners",
+    "production_level": "Top 2% of agents in Charleston",
+    "specialty": "Luxury real estate and custom home building",
+    "location": "Charleston, South Carolina"
+  },
+  "main_topics": [
+    "Importance of systems and processes",
+    "Transitioning from buying leads to referral-based business",
+    "Balancing work and personal life",
+    "Building a client-focused business",
+    "Philanthropy and community involvement"
+  ],
+  "problems_addressed": [
+    {
+      "category": "systems_operations",
+      "specific_problem": "Managing all aspects of the business alone",
+      "solution_summary": "Identify missing systems or people and delegate tasks to focus on core strengths.",
+      "timestamp": "10:50"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Maintaining client relationships post-transaction",
+      "solution_summary": "Implement client events and personalized touches to keep in contact and provide value.",
+      "timestamp": "35:00"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Finding purpose and motivation in business",
+      "solution_summary": "Align business goals with personal values and philanthropic efforts.",
+      "timestamp": "24:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Jen's journey from a solo practitioner to a top producer offers insights into scaling a real estate business.",
+      "key_takeaway": "Focus on systems and leverage to free up time for high-impact activities."
+    },
+    {
+      "avatar_id": "burned_out_veteran",
+      "relevance": "Jen discusses the importance of work-life balance and finding a deeper purpose.",
+      "key_takeaway": "Integrate personal values into your business to reignite passion and motivation."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "If you're really stressed and running on fumes, there's either leverage or systems missing.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a clear, actionable insight into solving common business stressors.",
+      "suggested_hook": "Feeling overwhelmed in your business? Here's the key to finding balance."
+    },
+    {
+      "timestamp": "24:00",
+      "end_timestamp": "24:45",
+      "quote": "We realized that we wanted to base our business around giving back to pediatric cancer research.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the powerful impact of aligning business with personal values.",
+      "suggested_hook": "Discover how one REALTOR turned personal tragedy into a business mission."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use a branded moving truck as a client service and marketing tool.",
+      "context": "Provide clients with a moving truck to enhance their moving experience and increase brand visibility.",
+      "timestamp": "31:48"
+    },
+    {
+      "tactic": "Segment clients into pods for targeted marketing.",
+      "context": "Group clients by life stage or interests to tailor events and communications.",
+      "timestamp": "35:59"
+    }
+  ],
+  "quotable_insights": [
+    "If you're really stressed and running on fumes, there's either leverage or systems missing.",
+    "Aligning business goals with personal values can propel your business to new heights."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "Profit First",
+      "context": "Recommended for new agents to manage finances and reinvest in their business."
+    },
+    {
+      "type": "tool",
+      "name": "Follow Up Boss",
+      "context": "CRM recommended for managing client relationships and automating follow-ups."
+    }
+  ],
+  "episode_summary": "In this episode, Jen McConnell shares her journey from a solo practitioner to a top producer by focusing on systems, delegation, and aligning her business with personal values. She discusses the importance of maintaining client relationships through personalized touches and community involvement, and how these strategies have transformed her business into a referral-based powerhouse.",
+  "_metadata": {
+    "source_file": "2022-11-18_item6263_Jen-McConnell",
+    "analyzed_at": "2026-12-19T09:58:14.062661",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

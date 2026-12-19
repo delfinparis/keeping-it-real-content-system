@@ -1,0 +1,72 @@
+{
+  "guest_info": {
+    "name": "Lindsay Barton Barrett",
+    "title": "Veteran New York City Broker",
+    "company": "Douglas Elliman",
+    "production_level": "Over $1 billion in total transactions",
+    "specialty": "Working with developers, luxury real estate",
+    "location": "New York City, specifically Brooklyn and Manhattan"
+  },
+  "main_topics": [
+    "Transition from law to real estate",
+    "Building a real estate business from scratch",
+    "Working with developers",
+    "Market challenges and opportunities",
+    "Client relationship management"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Starting a real estate business without a client base",
+      "solution_summary": "Leverage open houses, referrals, and newsletters to build a client base.",
+      "timestamp": "12:30"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Adapting to changing market conditions with rising interest rates",
+      "solution_summary": "Educate clients about long-term investment perspectives and the fluid nature of interest rates.",
+      "timestamp": "43:43"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Lindsay's journey from law to top producer provides a roadmap for ambitious agents.",
+      "key_takeaway": "Understanding client needs and building strong relationships are key to long-term success."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "29:01",
+      "end_timestamp": "30:19",
+      "quote": "It's important to communicate that you will protect them by only coming to them with things that you have evaluated yourself.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights the importance of understanding and aligning with client interests.",
+      "suggested_hook": "Want to earn your client's trust? Here's how to align with their interests."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use newsletters as a cost-effective way to stay in touch with clients.",
+      "context": "Send regular newsletters to maintain client relationships and generate referrals.",
+      "timestamp": "19:45"
+    }
+  ],
+  "quotable_insights": [
+    "Real estate is a long-term play, and rates are fluid. They go up, but they also come down."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for real estate agents."
+    }
+  ],
+  "episode_summary": "In this episode, Lindsay Barton Barrett shares her journey from being a real estate attorney to becoming a top broker in New York City. She discusses the importance of understanding client needs, building strong relationships, and adapting to market changes. Lindsay also offers actionable insights on leveraging newsletters for client engagement and the significance of aligning with client interests when working with developers.",
+  "_metadata": {
+    "source_file": "2022-12-01_item6279_Lindsay-Barton-Barrett",
+    "analyzed_at": "2026-12-19T09:58:54.996625",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

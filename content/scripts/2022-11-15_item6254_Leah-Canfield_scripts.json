@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "21:04",
+      "end_timestamp": "21:40",
+      "quote": "Reach out to your local newspaper... if you help them and say, 'Hey, this is super interesting,' nine times out of ten, they're going to call you back.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a specific, actionable tactic for gaining media exposure.",
+      "suggested_hook": "Want to get your name in the paper? Here's how Leah Canfield does it."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to get your name in the paper? Here's how!\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Leah Canfield shared a game-changing tactic on our latest episode. You're trying to build credibility, but reaching out to media feels like shouting into the void. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Leah says, 'Reach out to your local newspaper... if you help them and say, 'Hey, this is super interesting,' nine times out of ten, they're going to call you back.' [ON-SCREEN: Reach out to local newspapers] Most agents wait for media to find them. Top producers make the first move. [ON-SCREEN: 9 out of 10 times, they'll call back]\",\n    \"REFRAME_APPLICATION\": \"This matters because media exposure boosts your credibility instantly. You can do this today. Leah built her luxury brand using this exact approach. [ON-SCREEN: Boost your credibility today]\",\n    \"CTA\": \"Are you reaching out to your local media — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Want media exposure? Leah Canfield's tactic is a game-changer. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#MediaExposure\", \"#AgentSuccess\", \"#LuxuryRealEstate\", \"#BrandBuilding\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Reach out to your local newspaper and they'll call you back 9 times out of 10.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "34:03",
+      "end_timestamp": "34:30",
+      "quote": "I realized that I can provide the level of service that I want to my clients while also enjoying my life.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Challenges the traditional hustle mentality by advocating for balance.",
+      "suggested_hook": "Can you really have it all? Leah Canfield thinks so."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Can you really have it all? Leah Canfield thinks so.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Leah Canfield, a luxury real estate agent, shared a revelation that challenges the grind culture. You're hustling non-stop, but is it worth sacrificing your life balance?\",\n    \"INSIGHT\": \"Leah realized, 'I can provide the level of service I want to my clients while also enjoying my life.' [ON-SCREEN: Balance is possible] Most agents believe in the hustle. Leah shows you can succeed without the grind. [ON-SCREEN: Anti-grind success]\",\n    \"REFRAME/APPLICATION\": \"This matters because you can start balancing work and life today. Leah transitioned from sports to real estate and built a personal brand without burning out. [ON-SCREEN: Start today]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Can you succeed in real estate without the grind? Leah Canfield says yes.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#WorkLifeBalance\", \"#AgentAdvice\", \"#LuxuryRealEstate\", \"#AntiGrind\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"I can provide the level of service I want to my clients while also enjoying my life.\"\n}\n```"
+  }
+]
