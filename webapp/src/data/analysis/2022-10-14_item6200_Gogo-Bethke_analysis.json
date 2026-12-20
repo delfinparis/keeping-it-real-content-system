@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "GoGo Bethke",
+    "title": "Social Media Expert and Team Leader",
+    "company": "GoGo's Real Estate",
+    "production_level": "$75M+ producer",
+    "specialty": "Social Media Marketing",
+    "location": "Michigan and Florida"
+  },
+  "main_topics": [
+    "Building a Real Estate Team",
+    "Leveraging Social Media for Real Estate",
+    "Remote Team Management",
+    "Agent Recruitment and Retention",
+    "Time and Task Management"
+  ],
+  "problems_addressed": [
+    {
+      "category": "systems_operations",
+      "specific_problem": "Managing a real estate team remotely",
+      "solution_summary": "Implement structured systems and processes, including weekly meetings and lead tracking, to ensure team productivity and accountability.",
+      "timestamp": "04:53"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating leads through social media",
+      "solution_summary": "Use social media platforms to drive traffic to a website or funnel, capture leads, and automate follow-ups through a CRM.",
+      "timestamp": "39:28"
+    },
+    {
+      "category": "time_productivity",
+      "specific_problem": "Maximizing productivity without increasing personal workload",
+      "solution_summary": "Hire transaction coordinators and virtual assistants to handle low-value tasks, freeing up time for high-value activities.",
+      "timestamp": "14:02"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "team_leader",
+      "relevance": "This episode provides insights into building and managing a real estate team effectively, especially remotely.",
+      "key_takeaway": "Implement structured systems and leverage technology to manage a team from anywhere."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Offers strategies to scale a real estate business by building a team and leveraging social media.",
+      "key_takeaway": "Focus on creating systems that allow for scaling your business without increasing personal workload."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "09:00",
+      "end_timestamp": "09:45",
+      "quote": "Every listing should bring you two buyers. One is going to buy the house, one is going to buy something else in the same price range.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a clear, actionable strategy for maximizing the value of each listing.",
+      "suggested_hook": "Are you maximizing the potential of every listing?"
+    },
+    {
+      "timestamp": "17:00",
+      "end_timestamp": "17:30",
+      "quote": "If I told you, give me 300 and I'll give you $3,000, would you do it?",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "Highlights the value of outsourcing low-value tasks to increase profitability.",
+      "suggested_hook": "Why spending $300 could earn you $3,000."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Hire a transaction coordinator to handle paperwork.",
+      "context": "Free up your time for high-value tasks by outsourcing low-value administrative work.",
+      "timestamp": "12:25"
+    },
+    {
+      "tactic": "Implement a lead tracker to monitor all leads and their status.",
+      "context": "Use a structured system to ensure no lead is lost and to track conversion rates.",
+      "timestamp": "21:16"
+    }
+  ],
+  "quotable_insights": [
+    "You can't grow something you don't track.",
+    "Leverage is the key to scaling your business without increasing your workload."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "kvCORE",
+      "context": "Used as a CRM to automate lead follow-up and manage client relationships."
+    },
+    {
+      "type": "course",
+      "name": "GoGo's Boot Camp",
+      "context": "Provides training on social media marketing and building a real estate business."
+    }
+  ],
+  "episode_summary": "In this episode, GoGo Bethke shares her journey from a solo agent to leading a team of over a thousand agents using social media and structured systems. She discusses the importance of leveraging technology and outsourcing tasks to maximize productivity and scale a real estate business effectively. Listeners will gain insights into building and managing a remote team, generating leads through social media, and implementing efficient processes to ensure business growth.",
+  "_metadata": {
+    "source_file": "2022-10-14_item6200_Gogo-Bethke",
+    "analyzed_at": "2026-12-20T09:48:08.745980",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "14:30",
+      "end_timestamp": "15:15",
+      "quote": "I sit in my car at the beach and make cold calls for four hours every day.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Shows a unique and disciplined approach to lead generation.",
+      "suggested_hook": "Want to know how a top producer makes $33M in sales? It starts with a car and a phone."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to know how a top producer makes $33M in sales?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Brandon Zellers shared a game-changing strategy that might sound crazy but works. Imagine sitting in your car, feeling stuck because your leads aren't converting. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Brandon sits in his car at the beach and makes cold calls for four hours every day. [ON-SCREEN: $33M in sales] Most agents avoid cold calling. Top producers like Brandon embrace it. [ON-SCREEN: 4 hours daily] This disciplined approach is his secret to success. [ON-SCREEN: Unique strategy]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start today. This approach helped Brandon close $33M in sales. [ON-SCREEN: Start today] Imagine what it could do for you.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Transform your sales strategy with this unique cold calling approach. #RealEstateSuccess\",\n  \"HASHTAGS\": [\"#RealEstateSuccess\", \"#ColdCalling\", \"#TopProducer\", \"#SalesStrategy\", \"#AgentTips\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Brandon sits in his car at the beach and makes cold calls for four hours every day.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "07:00",
+      "end_timestamp": "07:45",
+      "quote": "I was at a low point in my life, but I decided to bet on myself and pursue real estate.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Inspires listeners by showing personal transformation and resilience.",
+      "suggested_hook": "Feeling stuck? Here's how one agent turned his life around and found success."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Feeling stuck? Here's how one agent turned his life around.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Brandon Zellers hit rock bottom, but he didn't stay there. If you're feeling trapped in your current situation, this story is for you. You're working hard but not seeing results...\",\n    \"INSIGHT\": \"Brandon said, 'I was at a low point in my life, but I decided to bet on myself and pursue real estate.' [ON-SCREEN: Bet on yourself] He started with cold calling strategies, focusing on real estate investment and personal development. [ON-SCREEN: Cold calling strategies] Most agents give up after a few calls. Brandon persisted and found success. [ON-SCREEN: Persistence pays off]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start today. Brandon balanced multiple ventures and became a top producer. [ON-SCREEN: Start today] You can do this too.\",\n    \"CTA\": \"Have you ever bet on yourself? Yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Feeling stuck? Discover how Brandon Zellers turned his life around with real estate.\",\n  \"HASHTAGS\": [\"#RealEstateSuccess\", \"#BetOnYourself\", \"#ColdCalling\", \"#AgentTips\", \"#EntrepreneurMindset\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"I was at a low point in my life, but I decided to bet on myself and pursue real estate.\"\n}\n```"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "08:46",
+      "end_timestamp": "09:54",
+      "quote": "I reordered the picture to put the view first, even though it didn't make sense... we had a showing this morning.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Demonstrates a specific, actionable change that led to immediate results.",
+      "suggested_hook": "Want to increase showings? Here's a simple photo trick that worked wonders."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to increase showings? Here's a simple photo trick that worked wonders.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick shared a game-changing tactic on our podcast. You're listing a property, but the showings just aren't happening. The photos look good, but something's missing. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Carrie said, 'I reordered the picture to put the view first, even though it didn't make sense... we had a showing this morning.' [ON-SCREEN: Reorder photos, increase showings] Most agents focus on the living room first. Top producers highlight the unique view or feature that grabs attention. [ON-SCREEN: Unique feature first]\",\n    \"REFRAME/APPLICATION\": \"This matters because a simple photo reorder can change your listing's appeal instantly. You can do this today. Carrie, who closed 47 deals last year, swears by it. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"A simple photo reorder can boost your showings. Try it today! #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ListingStrategy\", \"#PhotographyHack\", \"#TopProducerSecrets\", \"#AgentAdvice\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents focus on the living room first. Top producers highlight the unique view.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "18:25",
+      "end_timestamp": "19:23",
+      "quote": "Date the rate, marry the home... rates will come down and you just refinance.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Offers a fresh perspective on buying in a high-interest rate environment.",
+      "suggested_hook": "Think it's a bad time to buy? This mindset shift might change your mind."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Think it's a bad time to buy? Here's why you're wrong.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick just dropped a game-changer for buyers in today's market. You're seeing high interest rates and thinking, 'Now's not the time.' But what if that's not the whole story?\",\n    \"INSIGHT\": \"Carrie says, 'Date the rate, marry the home.' [ON-SCREEN: Date the rate, marry the home] Rates will come down, and you just refinance. [ON-SCREEN: Refinance when rates drop] Most agents shy away from high rates. Top producers see opportunity. [ON-SCREEN: Opportunity in high rates]\",\n    \"REFRAME/APPLICATION\": \"This matters because buyers are hesitating. You can guide them today. Carrie closed 47 deals last year using this mindset. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you ready to shift your mindset — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Think high rates mean no buying? Think again. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#MarketShift\", \"#HomeBuying\", \"#InterestRates\", \"#RealEstateMindset\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"Date the rate, marry the home.\"\n}\n```"
+  }
+]

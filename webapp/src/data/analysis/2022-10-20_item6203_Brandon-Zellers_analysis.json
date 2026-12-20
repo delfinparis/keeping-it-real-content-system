@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Brandon Zellers",
+    "title": "Sales Associate",
+    "company": "Spires Group with Compass",
+    "production_level": "$33M producer in first year",
+    "specialty": "Real estate sales, investor relations",
+    "location": "Destin, Florida"
+  },
+  "main_topics": [
+    "Cold calling strategies",
+    "Real estate investment",
+    "Personal development and recovery",
+    "Entrepreneurship in real estate",
+    "Balancing multiple business ventures"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating leads as a new real estate agent",
+      "solution_summary": "Consistent cold calling and focusing on investor clients",
+      "timestamp": "13:00"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Overcoming personal challenges to succeed professionally",
+      "solution_summary": "Betting on oneself and leveraging past experiences for growth",
+      "timestamp": "07:00"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Managing multiple business ventures",
+      "solution_summary": "Hiring key personnel and establishing systems for efficiency",
+      "timestamp": "34:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "Brandon's story of starting from scratch and achieving success quickly is inspiring.",
+      "key_takeaway": "Consistent effort and strategic cold calling can lead to significant success even for new agents."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Brandon's rapid rise to success offers insights into scaling production.",
+      "key_takeaway": "Focus on investor clients and maintain a disciplined routine to achieve high production levels."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "14:30",
+      "end_timestamp": "15:15",
+      "quote": "I sit in my car at the beach and make cold calls for four hours every day.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Shows a unique and disciplined approach to lead generation.",
+      "suggested_hook": "Want to know how a top producer makes $33M in sales? It starts with a car and a phone."
+    },
+    {
+      "timestamp": "07:00",
+      "end_timestamp": "07:45",
+      "quote": "I was at a low point in my life, but I decided to bet on myself and pursue real estate.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Inspires listeners by showing personal transformation and resilience.",
+      "suggested_hook": "Feeling stuck? Here's how one agent turned his life around and found success."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Cold calling from a distraction-free environment",
+      "context": "Drive to a peaceful location like a beach to focus on making calls.",
+      "timestamp": "14:30"
+    },
+    {
+      "tactic": "Prospecting with purpose",
+      "context": "Call previous buyers with updated market valuations to generate interest.",
+      "timestamp": "18:00"
+    }
+  ],
+  "quotable_insights": [
+    "Consistent effort and strategic cold calling can lead to significant success even for new agents.",
+    "Bet on yourself and leverage past experiences for growth."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Turo",
+      "context": "Used to start a luxury car rental business."
+    }
+  ],
+  "episode_summary": "In this episode, Brandon Zellers shares how he achieved $33 million in real estate sales in his first year through disciplined cold calling and focusing on investor clients. He discusses overcoming personal challenges, the importance of betting on oneself, and managing multiple business ventures. Listeners will gain insights into effective lead generation strategies and the power of consistent effort.",
+  "_metadata": {
+    "source_file": "2022-10-20_item6203_Brandon-Zellers",
+    "analyzed_at": "2026-12-20T09:48:20.779830",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

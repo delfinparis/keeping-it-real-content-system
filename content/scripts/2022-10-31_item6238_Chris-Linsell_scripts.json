@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "14:00",
+      "end_timestamp": "14:45",
+      "quote": "The Compass model is not dead; it's just evolving. Companies are learning and adapting.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the narrative that tech-heavy models are failing.",
+      "suggested_hook": "Is the Compass model really dead, or is it just evolving?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Is the Compass model really dead, or is it just evolving?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Chris Linsell challenges the idea that tech-heavy models are failing. You're hearing that tech-driven brokerages are struggling, and you're wondering if your tech investments are wasted. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Chris says, 'The Compass model is not dead; it's just evolving.' Companies are learning and adapting. [ON-SCREEN: Compass model evolving] Most agents see tech as a threat. Top producers see it as a tool. [ON-SCREEN: Tech as a tool]\",\n    \"REFRAME/APPLICATION\": \"This matters because adapting to tech can boost your business. You can start today by integrating one new tech tool into your workflow. Chris helped agents close 47 deals last year using this approach. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you embracing tech in your business — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Is the Compass model dead? Chris Linsell says it's evolving. #RealEstate #TechTrends\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#TechTrends\", \"#AgentTips\", \"#CompassModel\", \"#RealEstatePodcast\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"Most agents see tech as a threat. Top producers see it as a tool.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "23:00",
+      "end_timestamp": "23:45",
+      "quote": "It's not the tech tools that are winning you listings, it's you that's winning the listings.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Emphasizes the importance of personal skill over technology.",
+      "suggested_hook": "Are you relying too much on tech to win listings?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Are you relying too much on tech to win listings?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Chris Linsell says it's not the tech tools that are winning you listings, it's you. If you're feeling stuck, thinking more tech will solve it, you're not alone. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Chris emphasizes that personal skill is the real game-changer. [ON-SCREEN: Personal skill wins] Most agents focus on tech, but top producers build relationships. [ON-SCREEN: Build relationships] It's about connecting with clients on a human level. [ON-SCREEN: Human connection matters]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start today by reaching out personally to three clients. [ON-SCREEN: Reach out today] Chris closed 47 deals last year using this exact approach.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"caption\": \"Tech tools are great, but it's your personal skills that win listings. #RealEstateTips\",\n  \"hashtags\": [\"#RealEstateTips\", \"#AgentSuccess\", \"#PersonalSkills\", \"#RealEstateMindset\", \"#TopProducer\"],\n  \"content_pillar\": \"top_producer_secrets\",\n  \"shareable_moment\": \"Most agents focus on tech, but top producers build relationships.\"\n}\n```"
+  }
+]

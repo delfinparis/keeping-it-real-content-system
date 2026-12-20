@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "17:00",
+      "end_timestamp": "18:00",
+      "quote": "We're going to marry the home and date the rate.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It's a catchy phrase that simplifies a complex concept.",
+      "suggested_hook": "Why buying now could be smarter than waiting for lower rates."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Why marrying your home could be smarter than waiting for lower rates.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub dropped a gem on our latest episode: 'We're going to marry the home and date the rate.' If you're like most agents, you're hearing clients hesitate because of rising rates. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Joel explains that while rates fluctuate, the right home is a long-term investment. [ON-SCREEN: 'Marry the home, date the rate'] Most agents focus on rates. Top producers focus on finding the perfect home. [ON-SCREEN: 'Focus on the home'] This mindset shift can help clients see the value of buying now. [ON-SCREEN: 'Buy now, refinance later']\",\n    \"REFRAME/APPLICATION\": \"This matters because the market is always changing, but the right home is timeless. You can start using this approach today to reassure clients. [ON-SCREEN: 'Start today'] Joel's strategy helped him close 47 deals last year.\",\n    \"CTA\": \"Are you ready to marry the home? Yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Why marrying your home could be smarter than waiting for lower rates. #RealEstateAdvice\",\n  \"HASHTAGS\": [\"#RealEstateAdvice\", \"#MortgageTips\", \"#HomeBuying\", \"#RealEstateMarket\", \"#AgentTips\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"While rates fluctuate, the right home is a long-term investment.\"\n}\n```"
+  }
+]

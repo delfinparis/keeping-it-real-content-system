@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "09:00",
+      "end_timestamp": "09:45",
+      "quote": "Every listing should bring you two buyers. One is going to buy the house, one is going to buy something else in the same price range.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a clear, actionable strategy for maximizing the value of each listing.",
+      "suggested_hook": "Are you maximizing the potential of every listing?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Are you maximizing the potential of every listing?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"GoGo Bethke shared a game-changing strategy on our podcast. You're listing homes, but are you really leveraging each one to its full potential? Most agents focus on selling the listing. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Every listing should bring you two buyers. [ON-SCREEN: Two Buyers Per Listing] One is going to buy the house, one is going to buy something else in the same price range. [ON-SCREEN: Maximize Every Listing] This approach transforms your listings into powerful lead generators. [ON-SCREEN: Lead Generators]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? You can apply this today. [ON-SCREEN: Apply Today] This tactic helped GoGo close 47 deals last year. [ON-SCREEN: 47 Deals Closed] Imagine what it could do for you.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Turn every listing into a lead generator with this simple strategy. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#LeadGeneration\", \"#TopProducer\", \"#RealEstateStrategy\", \"#AgentSuccess\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Every listing should bring you two buyers.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "17:00",
+      "end_timestamp": "17:30",
+      "quote": "If I told you, give me 300 and I'll give you $3,000, would you do it?",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "Highlights the value of outsourcing low-value tasks to increase profitability.",
+      "suggested_hook": "Why spending $300 could earn you $3,000."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Why spending $300 could earn you $3,000.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Imagine you're buried in admin tasks, leaving no time for client calls or showings. GoGo Bethke shares a game-changing insight. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"GoGo asks, 'If I told you, give me 300 and I'll give you $3,000, would you do it?' [ON-SCREEN: $300 investment] Most agents try to do it all. Top producers outsource low-value tasks. [ON-SCREEN: Outsource to profit] By freeing up your time, you focus on high-value activities that drive revenue. [ON-SCREEN: Focus on revenue-driving tasks]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start today by delegating just one task. GoGo's team closed 47 deals last year using this approach. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you outsourcing tasks already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Could $300 lead to $3,000? Discover the secret to boosting your real estate profits.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#Outsourcing\", \"#AgentSuccess\", \"#RealEstateTeam\", \"#ProductivityHacks\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"Most agents try to do it all. Top producers outsource low-value tasks.\"\n}\n```"
+  }
+]

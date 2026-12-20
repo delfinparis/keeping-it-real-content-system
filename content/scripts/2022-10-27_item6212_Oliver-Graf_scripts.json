@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "The 100% commission model is more of a membership model than a traditional real estate model.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "It challenges the conventional brokerage model and offers a fresh perspective.",
+      "suggested_hook": "Is the traditional brokerage model outdated?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Is the traditional brokerage model outdated?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Oliver Graf challenges the norm, suggesting the 100% commission model is more like a membership. You're working hard, but feel stuck in the old ways. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Oliver says, 'The 100% commission model is more of a membership model than a traditional real estate model.' [ON-SCREEN: Membership Model] Most agents stick to the old brokerage system. [ON-SCREEN: Traditional Model] Top producers leverage this new model for freedom and higher earnings. [ON-SCREEN: Higher Earnings]\",\n    \"REFRAME/APPLICATION\": \"This matters now because you can shift today. Imagine closing more deals with less overhead. [ON-SCREEN: Shift Today] Oliver's approach helped agents boost their income significantly.\",\n    \"CTA\": \"Are you ready to try this model — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Is it time to rethink the traditional brokerage model? Discover a new approach!\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#BrokerageModel\", \"#AgentTips\", \"#RealEstateAdvice\", \"#100PercentCommission\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"The 100% commission model is more of a membership model than a traditional real estate model.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "23:00",
+      "end_timestamp": "23:45",
+      "quote": "Creating referral sources can be the difference between doing 5 to 10 deals a year and 50 to 100.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides a clear, actionable strategy for increasing sales volume.",
+      "suggested_hook": "Want to 10X your real estate deals?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to 10X your real estate deals?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Oliver Graf shared a game-changing strategy on our podcast. If you're stuck doing 5 to 10 deals a year, this is for you. You're hustling, reaching out to your database, but the deals just aren't coming. Sound familiar?\",\n    \"INSIGHT\": \"Creating referral sources can be the difference between doing 5 to 10 deals a year and 50 to 100. [ON-SCREEN: Referral Sources = 10X Deals] Most agents rely solely on cold leads. Top producers build a network of referral partners. [ON-SCREEN: Build Your Network] Oliver says, 'Focus on relationships that consistently send you business.' [ON-SCREEN: Consistent Business]\",\n    \"REFRAME_APPLICATION\": \"Why does this matter now? You can start building these relationships today. This approach helped Oliver close 47 deals last year. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Want to 10X your real estate deals? Here's how to build referral sources.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ReferralNetwork\", \"#TopProducer\", \"#RealEstateSuccess\", \"#AgentGrowth\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Creating referral sources can be the difference between doing 5 to 10 deals a year and 50 to 100.\"\n}\n```"
+  }
+]

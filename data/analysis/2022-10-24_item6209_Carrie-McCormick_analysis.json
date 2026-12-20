@@ -1,0 +1,108 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Top 1% Producer",
+    "company": "Carrie McCormick Real Estate Group with @properties",
+    "production_level": "Top 15 out of 46,000 real estate agents in Chicago",
+    "specialty": "First-time home buyers, veteran investors, luxury properties, high-end developments",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Market shifts and statistics",
+    "Effective communication with sellers",
+    "Marketing strategies for real estate listings",
+    "Handling property imperfections",
+    "Opportunities in a high-interest rate market"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Significant market shift with declining inventory and sales",
+      "solution_summary": "Focus on communication, marketing adjustments, and strategic pricing to adapt to market changes.",
+      "timestamp": "04:08"
+    },
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Listings not moving due to market conditions",
+      "solution_summary": "Consider price changes only after exhausting all other marketing and communication strategies.",
+      "timestamp": "05:54"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Sellers reluctant to fix property issues",
+      "solution_summary": "Communicate the importance of fixing issues upfront to avoid negative buyer impressions.",
+      "timestamp": "10:03"
+    },
+    {
+      "category": "money_business",
+      "specific_problem": "High interest rates deterring buyers",
+      "solution_summary": "Educate buyers on the potential financial benefits of purchasing now despite higher rates.",
+      "timestamp": "17:04"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode provides strategies for handling stagnant listings and adapting to market shifts.",
+      "key_takeaway": "Effective communication and strategic marketing can help navigate a challenging market."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Offers insights into maintaining high performance despite market downturns.",
+      "key_takeaway": "Adaptability and informed decision-making are key to thriving in any market condition."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "08:46",
+      "end_timestamp": "09:54",
+      "quote": "I reordered the picture to put the view first, even though it didn't make sense... we had a showing this morning.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Demonstrates a specific, actionable change that led to immediate results.",
+      "suggested_hook": "Want to increase showings? Here's a simple photo trick that worked wonders."
+    },
+    {
+      "timestamp": "18:25",
+      "end_timestamp": "19:23",
+      "quote": "Date the rate, marry the home... rates will come down and you just refinance.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Offers a fresh perspective on buying in a high-interest rate environment.",
+      "suggested_hook": "Think it's a bad time to buy? This mindset shift might change your mind."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Reorder listing photos to highlight unique selling points first.",
+      "context": "Use this tactic when online engagement is low to capture buyer interest quickly.",
+      "timestamp": "08:46"
+    },
+    {
+      "tactic": "Communicate with sellers using current CMAs and feedback from showings.",
+      "context": "Keep sellers informed and engaged to facilitate smoother price change discussions.",
+      "timestamp": "05:02"
+    }
+  ],
+  "quotable_insights": [
+    "Date the rate, marry the home.",
+    "Effective communication is key to navigating market shifts."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended for real estate sales and marketing solutions."
+    },
+    {
+      "type": "tool",
+      "name": "Rebly Aerial Maps",
+      "context": "Suggested for creating professional aerial retail maps quickly."
+    }
+  ],
+  "episode_summary": "In this episode, Carrie McCormick shares strategies for navigating a shifting real estate market, emphasizing the importance of communication, marketing adjustments, and strategic pricing. She also discusses the potential benefits of buying in a high-interest rate environment and offers actionable tactics for increasing property showings. The episode provides valuable insights for agents looking to adapt and thrive despite current market challenges.",
+  "_metadata": {
+    "source_file": "2022-10-24_item6209_Carrie-McCormick",
+    "analyzed_at": "2026-12-20T09:48:31.476323",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}
