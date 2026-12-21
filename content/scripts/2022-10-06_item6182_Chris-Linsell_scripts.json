@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "08:00",
+      "end_timestamp": "08:30",
+      "quote": "66% of real estate professionals are women, making them the driving force in our industry.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Highlights the significant role of women in real estate, challenging traditional perceptions.",
+      "suggested_hook": "Did you know women are leading the charge in real estate?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Did you know women are leading the charge in real estate?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Chris Linsell shared a surprising statistic: 66% of real estate professionals are women. Think about your team meetings or networking events — women are the driving force. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Chris highlighted that this isn't just a number. It's a shift in the industry dynamics. [ON-SCREEN: 66% of agents are women] Women are not just participating; they're leading. [ON-SCREEN: Women are leading] Most agents overlook this, but top producers recognize and harness this power.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because understanding this trend can reshape your recruitment and training strategies. You can start today by acknowledging and empowering the women on your team. [ON-SCREEN: Empower your team]\",\n    \"CTA\": \"Are you recognizing this shift in your business — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Women are leading the charge in real estate. Are you recognizing this shift?\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#WomenInRealEstate\", \"#AgentTips\", \"#IndustryTrends\", \"#Empowerment\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"Women are not just participating; they're leading.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "10:00",
+      "end_timestamp": "10:30",
+      "quote": "18% of agents have had their license for less than a year. This means there's a lot of new talent to train and mentor.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Emphasizes the opportunity for experienced agents to mentor and guide new entrants.",
+      "suggested_hook": "Are you ready to mentor the next generation of real estate agents?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Are you ready to mentor the next generation of real estate agents?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Chris Linsell shared a surprising stat: 18% of agents have had their license for less than a year. If you're an experienced agent, you know the struggle of starting out. Remember the frustration of cold calls and open houses with no bites?\",\n    \"INSIGHT\": \"Chris emphasized, 'There's a lot of new talent to train and mentor.' [ON-SCREEN: 18% of agents are new] Most agents focus on their own growth, but top producers invest in others. [ON-SCREEN: Mentor new agents] This is your chance to shape the future of real estate.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start mentoring today. Imagine the impact you can have. [ON-SCREEN: Start mentoring today] Chris says, 'This approach builds a stronger team and a stronger market.'\",\n    \"CTA\": \"Are you mentoring new agents — yes or no? Comment below.\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"18% of agents are new. Are you ready to guide them? #RealEstateMentor\",\n  \"HASHTAGS\": [\n    \"#RealEstateMentor\",\n    \"#AgentTraining\",\n    \"#RealEstateTips\",\n    \"#Mentorship\",\n    \"#RealEstateGrowth\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents focus on their own growth, but top producers invest in others.\"\n}\n```"
+  }
+]

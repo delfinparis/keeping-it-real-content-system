@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "16:00",
+      "end_timestamp": "16:30",
+      "quote": "Remember this phrase: you can marry the home and date the rate.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It's a catchy phrase that simplifies a complex concept, making it easy for clients to understand and remember.",
+      "suggested_hook": "Worried about high interest rates? Here's why you shouldn't be."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Worried about high interest rates? Here's why you shouldn't be.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Joel Schaub shared a game-changing mindset shift on our latest episode. You're eyeing that dream home, but those rising interest rates make you hesitate. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Remember this phrase: 'You can marry the home and date the rate.' [ON-SCREEN: Marry the home, date the rate] Joel explains that while interest rates might seem daunting now, they can change. [ON-SCREEN: Interest rates change] The key is to secure the home you love, knowing you can refinance later. [ON-SCREEN: Refinance later]\",\n    \"REFRAME/APPLICATION\": \"This matters because home ownership builds equity over time. You can start applying this today by advising clients to focus on the long-term benefits. Joel's clients have thrived using this strategy.\",\n    \"CTA\": \"Are you advising clients to 'marry the home'? Yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Marry the home, date the rate. Here's why interest rates shouldn't scare you. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#HomeBuying\", \"#InterestRates\", \"#RealEstateAdvice\", \"#HomeOwnership\"],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"Remember this phrase: 'You can marry the home and date the rate.'\"\n}\n```"
+  }
+]

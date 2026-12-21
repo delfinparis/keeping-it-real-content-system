@@ -1,0 +1,107 @@
+{
+  "guest_info": {
+    "name": "Ryan Di April",
+    "title": "Progressive Thought Leader",
+    "company": "Di April Properties",
+    "production_level": "25-30M producer",
+    "specialty": "Motivational skills, coaching, and training",
+    "location": "Chicagoland, Wisconsin, Indiana, Michigan, Florida"
+  },
+  "main_topics": [
+    "Preparing for future real estate markets",
+    "Importance of CRM and tracking business",
+    "Proactive vs. reactive business strategies",
+    "Consistency in real estate practices",
+    "Leveraging networks for referrals"
+  ],
+  "problems_addressed": [
+    {
+      "category": "systems_operations",
+      "specific_problem": "Agents not knowing their pipeline and future business",
+      "solution_summary": "Use a CRM to track leads, active clients, and forecast future business.",
+      "timestamp": "05:09"
+    },
+    {
+      "category": "time_productivity",
+      "specific_problem": "Agents being reactive rather than proactive",
+      "solution_summary": "Plan your day the night before and focus on proactive outreach to your network.",
+      "timestamp": "06:51"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Lack of referrals from existing network",
+      "solution_summary": "Stay in consistent contact with your network and nurture those relationships.",
+      "timestamp": "22:19"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode provides strategies for agents who have plateaued and need to grow their business.",
+      "key_takeaway": "Consistent use of a CRM and proactive engagement with your network can significantly increase your business."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Offers insights into how top producers maintain and grow their business.",
+      "key_takeaway": "Focus on relationship building and tracking your business metrics to achieve high production levels."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "05:39",
+      "end_timestamp": "06:02",
+      "quote": "If you're not committed, you're never going to start, but if you're not consistent, you're never going to finish.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "This quote encapsulates the importance of consistency in achieving success.",
+      "suggested_hook": "Are you struggling to finish what you start? Here's why consistency is key."
+    },
+    {
+      "timestamp": "17:03",
+      "end_timestamp": "17:30",
+      "quote": "If you're a reactive real estate agent when the market dips, your business will dip too.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the common reactive approach many agents take.",
+      "suggested_hook": "Is your business prepared for market dips? Here's what you need to know."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Review and plan your day the night before.",
+      "context": "To ensure you start the day with a clear focus and proactive mindset.",
+      "timestamp": "06:51"
+    },
+    {
+      "tactic": "Use a CRM to track and forecast your business.",
+      "context": "To maintain awareness of your pipeline and future opportunities.",
+      "timestamp": "05:09"
+    },
+    {
+      "tactic": "Engage with your network regularly to nurture relationships.",
+      "context": "To generate referrals and maintain a steady flow of business.",
+      "timestamp": "22:19"
+    }
+  ],
+  "quotable_insights": [
+    "Treat the market like God, and like God, it will give and take away. Control your marketplace instead.",
+    "It's never crowded along the extra mile."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Zinello",
+      "context": "A custom CRM used by Di April Properties to track and manage business."
+    },
+    {
+      "type": "tool",
+      "name": "Client Giant",
+      "context": "Recommended for sending personalized, non-branded gifts to clients."
+    }
+  ],
+  "episode_summary": "In this episode, Ryan Di April discusses the importance of using a CRM to track and forecast business, emphasizing the need for proactive engagement with your network to generate referrals. He highlights the difference between reactive and proactive business strategies and shares insights into maintaining consistency to achieve high production levels. Listeners will gain actionable tactics to improve their productivity and business outcomes.",
+  "_metadata": {
+    "source_file": "2022-10-11_item6187_Coaching-Moments",
+    "analyzed_at": "2026-12-21T10:55:09.592940",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

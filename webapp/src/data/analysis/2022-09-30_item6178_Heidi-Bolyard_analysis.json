@@ -1,0 +1,77 @@
+{
+  "guest_info": {
+    "name": "Heidi Bolyard",
+    "title": "Architect",
+    "company": "Soul by Design",
+    "production_level": null,
+    "specialty": "Teaching REALTORS how to think like architects",
+    "location": "Columbus, Ohio"
+  },
+  "main_topics": [
+    "How architects can assist REALTORS",
+    "The importance of understanding client needs",
+    "Identifying renovation opportunities",
+    "The value of architectural knowledge in real estate",
+    "Trends in home design and renovation"
+  ],
+  "problems_addressed": [
+    {
+      "category": "client_management",
+      "specific_problem": "REALTORS often miss architectural opportunities in homes.",
+      "solution_summary": "Heidi teaches REALTORS to ask detailed questions and understand architectural possibilities to better serve their clients.",
+      "timestamp": "07:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Lack of architectural knowledge among REALTORS.",
+      "solution_summary": "Heidi offers courses that teach REALTORS to think like architects, improving their service offering.",
+      "timestamp": "13:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights into how REALTORS can differentiate themselves by understanding architectural aspects.",
+      "key_takeaway": "Learning to think like an architect can significantly enhance your value proposition to clients."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "If you're asking them all these questions, they're going to be really impressed that you've taken the time to really get to know them.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "It highlights the importance of deep client engagement.",
+      "suggested_hook": "Want to impress your real estate clients? Here's how asking the right questions can set you apart."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Visit clients' existing homes to understand what they love and what they want to change.",
+      "context": "Use this insight to find or design a home that meets their needs.",
+      "timestamp": "14:00"
+    },
+    {
+      "tactic": "Attend home inspections and learn from inspectors.",
+      "context": "Gain insights into potential issues and how to address them.",
+      "timestamp": "16:00"
+    }
+  ],
+  "quotable_insights": [
+    "Clutter creates chaos, so keeping spaces organized can enhance functionality and joy."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "soldbydesign.net",
+      "context": "Heidi's website offers resources and courses for REALTORS to learn architectural thinking."
+    }
+  ],
+  "episode_summary": "In this episode, architect Heidi Bolyard discusses how REALTORS can benefit from thinking like architects. She emphasizes the importance of understanding client needs and identifying renovation opportunities. Heidi also shares insights into current home design trends and offers resources for REALTORS to enhance their architectural knowledge.",
+  "_metadata": {
+    "source_file": "2022-09-30_item6178_Heidi-Bolyard",
+    "analyzed_at": "2026-12-21T10:54:43.070548",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}
