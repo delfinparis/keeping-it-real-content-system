@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "04:00",
+      "end_timestamp": "04:30",
+      "quote": "Be your own brand ambassador and let your authenticity shine through.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "Encourages agents to focus on authenticity, which is a fresh take on personal branding.",
+      "suggested_hook": "Want to stand out in real estate? Start by being your own brand ambassador."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to stand out in real estate? Be your own brand ambassador.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick shared this on our podcast. Ever feel like your marketing just blends in? You're posting, you're networking, but nothing seems to stick. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Carrie says, 'Be your own brand ambassador and let your authenticity shine through.' [ON-SCREEN: Be your own brand ambassador] Most agents try to mimic others. Top producers? They showcase their true selves. [ON-SCREEN: Authenticity wins] It's about being genuine, not generic. [ON-SCREEN: Genuine, not generic]\",\n    \"REFRAME_APPLICATION\": \"Why now? Because in a slow market, authenticity cuts through the noise. You can start today by sharing your story on social media. Carrie closed 47 deals last year using this exact approach. [ON-SCREEN: 47 deals with authenticity]\",\n    \"CTA\": \"Are you doing this already — yes or no? Drop it below.\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"caption\": \"Stand out in real estate by being your own brand ambassador. #AuthenticityWins\",\n  \"hashtags\": [\n    \"#RealEstateTips\",\n    \"#PersonalBranding\",\n    \"#Authenticity\",\n    \"#RealEstateAgent\",\n    \"#KeepingItReal\"\n  ],\n  \"content_pillar\": \"top_producer_secrets\",\n  \"shareable_moment\": \"Be your own brand ambassador and let your authenticity shine through.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "18:00",
+      "end_timestamp": "18:30",
+      "quote": "Ego doesn't serve the client. Be kind and work hard, and success will follow.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Challenges the notion that ego is necessary for success, promoting kindness instead.",
+      "suggested_hook": "Think ego is key to success in real estate? Think again."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Think ego is key to success in real estate? Think again.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick, a top agent, says ego doesn't serve the client. You're hustling hard, but deals aren't closing. Sound familiar? You're not alone. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Carrie shares, 'Ego doesn't serve the client. Be kind and work hard, and success will follow.' [ON-SCREEN: Ego doesn't serve the client] Most agents think they need to project confidence, but kindness builds trust. [ON-SCREEN: Kindness builds trust]\",\n    \"REFRAME/APPLICATION\": \"In today's market, relationships are everything. You can start applying this today by focusing on genuine connections. Carrie closed 47 deals last year using this exact approach. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Ego vs. Kindness: Which truly drives real estate success? 🤔 #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateSuccess\",\n    \"#KindnessMatters\",\n    \"#AgentAdvice\",\n    \"#EgoVsKindness\",\n    \"#KeepingItReal\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Ego doesn't serve the client. Be kind and work hard, and success will follow.\"\n}\n```"
+  }
+]

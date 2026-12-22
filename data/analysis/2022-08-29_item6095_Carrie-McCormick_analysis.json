@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Real Estate Agent",
+    "company": "Carrie McCormick Real Estate Group",
+    "production_level": "Top 1% producer, $186M last year",
+    "specialty": "First-time home buyers, veteran investors, luxury properties",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Building a personal brand through social media",
+    "Navigating slow real estate markets",
+    "Importance of networking and relationships",
+    "Adapting business strategies in changing markets",
+    "Maintaining a positive mindset and kindness"
+  ],
+  "problems_addressed": [
+    {
+      "category": "personal_brand",
+      "specific_problem": "How to effectively use social media for personal branding",
+      "solution_summary": "Be authentic and let your true self shine through your social media posts.",
+      "timestamp": "04:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Dealing with a slow real estate market",
+      "solution_summary": "Use slow periods to revamp your business, automate systems, and prepare for future opportunities.",
+      "timestamp": "07:00"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Maintaining motivation during market slowdowns",
+      "solution_summary": "Focus on working on your business rather than in it, and prepare for the next market upswing.",
+      "timestamp": "08:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides insights into building a strong personal brand and leveraging social media effectively.",
+      "key_takeaway": "Authenticity in branding and maintaining strong relationships are key to long-term success."
+    },
+    {
+      "avatar_id": "burned_out_veteran",
+      "relevance": "Offers strategies to revitalize business operations during slow periods.",
+      "key_takeaway": "Use market slowdowns as an opportunity to innovate and prepare for future growth."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "04:00",
+      "end_timestamp": "04:30",
+      "quote": "Be your own brand ambassador and let your authenticity shine through.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "Encourages agents to focus on authenticity, which is a fresh take on personal branding.",
+      "suggested_hook": "Want to stand out in real estate? Start by being your own brand ambassador."
+    },
+    {
+      "timestamp": "18:00",
+      "end_timestamp": "18:30",
+      "quote": "Ego doesn't serve the client. Be kind and work hard, and success will follow.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Challenges the notion that ego is necessary for success, promoting kindness instead.",
+      "suggested_hook": "Think ego is key to success in real estate? Think again."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Revamp and automate business systems during slow periods.",
+      "context": "When the market slows down, use the time to improve efficiency.",
+      "timestamp": "07:00"
+    },
+    {
+      "tactic": "Reach out to clients without asking for anything.",
+      "context": "Use this approach to strengthen relationships and provide value.",
+      "timestamp": "08:00"
+    }
+  ],
+  "quotable_insights": [
+    "Be your own brand ambassador and let your authenticity shine through.",
+    "Ego doesn't serve the client. Be kind and work hard, and success will follow."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for real estate agents."
+    },
+    {
+      "type": "tool",
+      "name": "Follow Up Boss",
+      "context": "Used by top REALTORS for CRM and lead management."
+    }
+  ],
+  "episode_summary": "In this episode, Carrie McCormick shares insights on building a personal brand through authentic social media use and leveraging slow market periods to revamp business operations. She emphasizes the importance of maintaining strong relationships and a positive mindset, offering practical advice for agents to prepare for future market opportunities.",
+  "_metadata": {
+    "source_file": "2022-08-29_item6095_Carrie-McCormick",
+    "analyzed_at": "2026-12-22T10:37:36.216124",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

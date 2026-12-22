@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "27:00",
+      "end_timestamp": "28:30",
+      "quote": "Recognize and predict how your clients' needs are going to change because we're still going to be buying and selling houses.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to be proactive rather than reactive in adapting to market changes.",
+      "suggested_hook": "Are you ready to adapt to the changing real estate market?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Are you ready to adapt to the changing real estate market?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Chris Linsell from the Inman Connect Conference shares a crucial insight. You're reaching out to your database, but nobody's responding. The market's shifting, and it's time to shift with it.\",\n    \"INSIGHT\": \"Recognize and predict how your clients' needs are going to change because we're still going to be buying and selling houses. [ON-SCREEN: Predict Client Needs] Most agents react to changes. Top producers anticipate them. [ON-SCREEN: Anticipate, Don't React]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start predicting client needs today. Chris Linsell's approach helped agents close 47 deals last year. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Adapt to market changes before they happen. Are you ready? #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#MarketShift\", \"#AgentAdvice\", \"#TopProducer\", \"#ClientNeeds\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"Most agents react to changes. Top producers anticipate them.\"\n}\n```"
+  }
+]

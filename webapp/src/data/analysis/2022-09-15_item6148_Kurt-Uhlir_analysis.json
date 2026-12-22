@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Kurt Uhlir",
+    "title": "Marketer, Operator, and Speaker",
+    "company": "Showcase IDX",
+    "production_level": "Globally recognized",
+    "specialty": "Marketing and innovation",
+    "location": "Roswell, Georgia"
+  },
+  "main_topics": [
+    "Real estate marketing strategies",
+    "Importance of niche marketing",
+    "Utilizing IDX for lead generation",
+    "Servant leadership in business",
+    "Leveraging technology for productivity"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Agents not effectively using their websites for lead generation",
+      "solution_summary": "Use IDX to create a home search experience on your site to retain visitors and generate organic leads.",
+      "timestamp": "08:00"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Agents not using technology to automate follow-ups",
+      "solution_summary": "Implement CRM systems to automate reminders and follow-ups, ensuring consistent client engagement.",
+      "timestamp": "36:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Agents failing to niche down in their marketing",
+      "solution_summary": "Focus on a specific demographic or geographic niche to stand out and attract more targeted leads.",
+      "timestamp": "12:15"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "This episode provides insights into using technology and niche marketing to break through plateaus.",
+      "key_takeaway": "Niche down your marketing efforts and leverage IDX technology to enhance lead generation and client retention."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "The discussion on servant leadership offers valuable strategies for managing and motivating a team.",
+      "key_takeaway": "Adopt a servant leadership approach to foster a more motivated and productive team environment."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "12:15",
+      "end_timestamp": "13:10",
+      "quote": "Agents don't niche down. They're scared when they have low volume about excluding somebody, not realizing that when you exclude people, you actually become more attractive to others.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It challenges the common fear of niching down and highlights the benefits of focusing on a specific market.",
+      "suggested_hook": "Are you afraid of niching down in your real estate business? Here's why you shouldn't be."
+    },
+    {
+      "timestamp": "36:00",
+      "end_timestamp": "37:00",
+      "quote": "Our brain is programmed to be lazy. That's why using systems to automate tasks is crucial for productivity.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a practical tip on overcoming natural human tendencies to improve productivity.",
+      "suggested_hook": "Struggling with productivity? Here's how automation can help you overcome your brain's natural laziness."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Set up open house alerts for past clients to keep them engaged and informed about their neighborhood.",
+      "context": "Use this to increase referrals and maintain top-of-mind awareness.",
+      "timestamp": "24:00"
+    },
+    {
+      "tactic": "Use CRM systems to automate follow-ups and reminders.",
+      "context": "Ensure consistent engagement with clients and manage tasks efficiently.",
+      "timestamp": "36:00"
+    }
+  ],
+  "quotable_insights": [
+    "Niche marketing makes you more attractive to your ideal clients.",
+    "Our brain is programmed to be lazy, so use systems to automate and stay productive."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Showcase IDX",
+      "context": "Recommended for creating a home search experience on real estate websites to improve lead generation."
+    },
+    {
+      "type": "tool",
+      "name": "Missinglettr",
+      "context": "Used for scheduling and automating social media posts to maintain consistent engagement."
+    }
+  ],
+  "episode_summary": "In this episode, Kurt Uhlir discusses the importance of niche marketing and leveraging IDX technology to enhance lead generation and client retention in real estate. He emphasizes the role of servant leadership in building successful teams and shares practical tips on using technology to automate tasks and improve productivity. The conversation provides actionable insights for real estate professionals looking to grow their business and maintain client relationships.",
+  "_metadata": {
+    "source_file": "2022-09-15_item6148_Kurt-Uhlir",
+    "analyzed_at": "2026-12-22T10:38:13.473979",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

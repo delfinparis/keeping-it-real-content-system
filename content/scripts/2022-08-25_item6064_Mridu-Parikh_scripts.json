@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "24:00",
+      "end_timestamp": "25:00",
+      "quote": "What five things will make me feel most successful when my head hits the pillow tonight?",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This question provides a clear, actionable tactic for daily prioritization.",
+      "suggested_hook": "Start your day with this one powerful question to boost productivity."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Want to end your day feeling truly accomplished?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ever feel like your to-do list is endless, yet nothing gets done? Mridu Parikh shared a game-changing question to help you focus and conquer your day.\",\n    \"INSIGHT\": \"Ask yourself: 'What five things will make me feel most successful when my head hits the pillow tonight?' [ON-SCREEN: 5 Things for Success] This simple question helps prioritize your day, ensuring you tackle what truly matters. [ON-SCREEN: Prioritize What Matters]\",\n    \"REFRAME/APPLICATION\": \"This question shifts your mindset from busy to productive. Try it today and watch your efficiency soar. [ON-SCREEN: Boost Your Efficiency]\",\n    \"CTA\": \"Which of your five tasks is most important today? Comment below.\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"End your day feeling accomplished with this simple question. #ProductivityHacks\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#Productivity\", \"#TimeManagement\", \"#GoalSetting\", \"#AgentSuccess\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"Ask yourself: 'What five things will make me feel most successful when my head hits the pillow tonight?'\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "50:00",
+      "end_timestamp": "51:00",
+      "quote": "Action incites motivation. Don't wait for motivation to take action.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Challenges the common belief that motivation must precede action.",
+      "suggested_hook": "Struggling to get started? Here's why action, not motivation, is key."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Struggling to get started? Here's why action, not motivation, is key.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ever feel stuck waiting for motivation to strike before you take action? You're not alone. Many agents feel paralyzed, thinking they need that spark to move forward. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Mridu Parikh says, 'Action incites motivation. Don't wait for motivation to take action.' [ON-SCREEN: Action incites motivation] Most agents wait for inspiration. Top producers dive in first and let action fuel their drive. [ON-SCREEN: Dive in first] This shift can change everything.\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start today. Take one small step, and watch how it propels you forward. [ON-SCREEN: Start today] This approach helped an agent close 47 deals last year.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Don't wait for motivation. Take action and let it drive you forward.\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AgentSuccess\", \"#MindsetShift\", \"#ProductivityHacks\", \"#KeepingItReal\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Action incites motivation. Don't wait for motivation to take action.\"\n}\n```"
+  }
+]

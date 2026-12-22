@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Mridu Parikh",
+    "title": "Productivity Coach",
+    "company": "Life Is Organized",
+    "production_level": null,
+    "specialty": "Productivity and Organization",
+    "location": "Nashville"
+  },
+  "main_topics": [
+    "Time Management and Productivity",
+    "Prioritization and Goal Setting",
+    "Overcoming Overwhelm",
+    "Delegation and Automation",
+    "Mindset and Motivation"
+  ],
+  "problems_addressed": [
+    {
+      "category": "time_productivity",
+      "specific_problem": "Feeling overwhelmed and scattered with too many tasks",
+      "solution_summary": "Break down projects into actionable tasks and prioritize them on your calendar.",
+      "timestamp": "35:00"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Lack of motivation to start difficult tasks",
+      "solution_summary": "Start your day with the hardest task to build momentum and energy.",
+      "timestamp": "51:00"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Inefficient use of time due to lack of systems",
+      "solution_summary": "Implement systems and automation to multiply your time and efficiency.",
+      "timestamp": "44:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents often struggle with managing numerous tasks and feeling overwhelmed.",
+      "key_takeaway": "Break down tasks into smaller steps and prioritize them to reduce overwhelm."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Intermediate agents may feel stuck due to lack of efficient systems.",
+      "key_takeaway": "Implement automation and delegation to free up time for high-priority tasks."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "24:00",
+      "end_timestamp": "25:00",
+      "quote": "What five things will make me feel most successful when my head hits the pillow tonight?",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This question provides a clear, actionable tactic for daily prioritization.",
+      "suggested_hook": "Start your day with this one powerful question to boost productivity."
+    },
+    {
+      "timestamp": "50:00",
+      "end_timestamp": "51:00",
+      "quote": "Action incites motivation. Don't wait for motivation to take action.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Challenges the common belief that motivation must precede action.",
+      "suggested_hook": "Struggling to get started? Here's why action, not motivation, is key."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Break down projects into smaller tasks",
+      "context": "When feeling overwhelmed by large projects",
+      "timestamp": "35:00"
+    },
+    {
+      "tactic": "Start your day with the hardest task",
+      "context": "To build momentum and energy for the rest of the day",
+      "timestamp": "51:00"
+    },
+    {
+      "tactic": "Use a master list for all tasks",
+      "context": "To keep track of everything in one place and avoid scattered notes",
+      "timestamp": "30:00"
+    }
+  ],
+  "quotable_insights": [
+    "If it does not work on paper, it's not going to work in real life.",
+    "Willpower is short-lived; tackle the hardest task first."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Evernote",
+      "context": "Recommended for capturing and organizing tasks and ideas."
+    }
+  ],
+  "episode_summary": "In this episode, Mridu Parikh shares actionable strategies for improving productivity and managing time effectively. She emphasizes the importance of breaking down projects into smaller tasks, prioritizing the hardest tasks first, and using systems and automation to multiply time. Listeners will learn how to reduce overwhelm and increase efficiency in their daily routines.",
+  "_metadata": {
+    "source_file": "2022-08-25_item6064_Mridu-Parikh",
+    "analyzed_at": "2026-12-22T10:37:23.693733",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

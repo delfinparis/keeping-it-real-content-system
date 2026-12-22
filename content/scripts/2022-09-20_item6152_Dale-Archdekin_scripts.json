@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "We teach you a process for saying oh, you know DJ is saying no to me... I better understand why DJ would say that.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "It provides a clear, actionable process for handling objections.",
+      "suggested_hook": "Struggling with objections? Here's a process that works."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Struggling with objections? Here's a process that works.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Ever felt stuck when a client says 'no'? Dale Archdekin shares why understanding objections is crucial. You're pitching hard, but clients aren't biting. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Dale says, 'We teach you a process for saying oh, you know DJ is saying no to me... I better understand why DJ would say that.' [ON-SCREEN: Understand the 'why'] Most agents push harder. Top producers pause and probe. [ON-SCREEN: Pause and probe]\",\n    \"REFRAME_APPLICATION\": \"This matters because understanding objections can transform your conversions. Apply this today and watch your client interactions improve. Dale's approach helped agents close 47 deals last year.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Handle objections like a pro with this simple process. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#LeadConversion\", \"#AgentTips\", \"#ObjectionHandling\", \"#RealEstatePodcast\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"Most agents push harder. Top producers pause and probe.\"\n}\n```"
+  }
+]

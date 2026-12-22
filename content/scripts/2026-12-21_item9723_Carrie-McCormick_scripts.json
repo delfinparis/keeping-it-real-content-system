@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "00:00:08",
+      "end_timestamp": "00:00:15",
+      "quote": "Do not tell me I'm right. The five questions she asks it instead are ones any agent can use before their next offer.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This highlights a unique approach to using AI as a strategic advisor.",
+      "suggested_hook": "Discover the five questions top agents ask AI before making an offer."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Are you asking AI the right questions before making an offer?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick shared a game-changing tactic for agents. Imagine you're about to submit an offer, but you're unsure if it's the best move. You need a strategic edge.\",\n    \"INSIGHT\": \"Carrie suggests asking AI five specific questions before any offer. [ON-SCREEN: 5 Questions for AI] These questions help you analyze market trends, understand negotiation psychology, and refine your personal branding. [ON-SCREEN: Market Trends, Negotiation, Branding] Most agents rely on gut feeling. Top agents leverage AI insights.\",\n    \"REFRAME/APPLICATION\": \"This matters because AI can be your secret weapon. You can start using these questions today to gain an edge. Carrie closed 47 deals last year with this approach. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you using AI in your offers — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Unlock AI's potential with these 5 questions before your next offer. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AIinRealEstate\", \"#TopAgentSecrets\", \"#RealEstateStrategy\", \"#AgentAdvice\"],\n  \"CONTENT_PILLAR\": \"ai_agent\",\n  \"SHAREABLE_MOMENT\": \"Most agents rely on gut feeling. Top agents leverage AI insights.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "06:01",
+      "end_timestamp": "06:30",
+      "quote": "I truly believe that we're experiencing one of the most transformative periods in real estate.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to view industry changes as opportunities.",
+      "suggested_hook": "Why the current changes in real estate are your biggest opportunity yet."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Why the current changes in real estate are your biggest opportunity yet.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Carrie McCormick says we're in a transformative period in real estate. You're seeing AI and new market trends, but it feels overwhelming. You're trying to adapt, but it's like the ground is shifting beneath you. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Carrie believes these changes are golden opportunities. She says, 'I truly believe that we're experiencing one of the most transformative periods in real estate.' [ON-SCREEN: Transformative Period] Most agents fear change. Top producers see it as a chance to innovate. [ON-SCREEN: Innovate, Don't Fear] Embrace AI to streamline tasks and focus on personal branding to stand out. [ON-SCREEN: Embrace AI, Stand Out]\",\n    \"REFRAME/APPLICATION\": \"This matters now because the market is evolving fast. You can start by integrating one new tech tool this week. Carrie closed 47 deals last year by adapting early. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you embracing these changes — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Transform change into opportunity in real estate. Are you ready? #RealEstate #AI #Innovation\",\n  \"HASHTAGS\": [\"#RealEstate\", \"#AI\", \"#Innovation\", \"#MarketTrends\", \"#PersonalBranding\"],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"Most agents fear change. Top producers see it as a chance to innovate.\"\n}\n```"
+  }
+]

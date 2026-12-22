@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Real Estate Agent",
+    "company": "Carrie McCormick Luxury Group with @properties Christie's International Real Estate",
+    "production_level": "Top 1%",
+    "specialty": "Luxury properties",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Artificial Intelligence in Real Estate",
+    "Evolution of Real Estate Brokers",
+    "Psychology of Negotiation",
+    "Personal Branding",
+    "Market Trends for 2027"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Adapting to changes in the real estate industry",
+      "solution_summary": "View changes as opportunities to pivot and evolve, leveraging AI as a business advisor.",
+      "timestamp": "06:01"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Establishing a professional identity amidst industry consolidation",
+      "solution_summary": "Develop a strong personal brand by auditing your online presence and ensuring it communicates your value.",
+      "timestamp": "16:03"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Understanding client behavior in negotiations",
+      "solution_summary": "Use AI to analyze and understand client behavior, and take notes to tailor your approach.",
+      "timestamp": "13:28"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides insights into leveraging AI and personal branding to enhance business strategies.",
+      "key_takeaway": "Use AI not just for tasks but as a strategic advisor to challenge and refine your business strategies."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "The episode discusses industry trends and personal branding, crucial for leading a successful team.",
+      "key_takeaway": "Focus on building a strong personal and team brand to stand out in a competitive market."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "00:00:08",
+      "end_timestamp": "00:00:15",
+      "quote": "Do not tell me I'm right. The five questions she asks it instead are ones any agent can use before their next offer.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "This highlights a unique approach to using AI as a strategic advisor.",
+      "suggested_hook": "Discover the five questions top agents ask AI before making an offer."
+    },
+    {
+      "timestamp": "06:01",
+      "end_timestamp": "06:30",
+      "quote": "I truly believe that we're experiencing one of the most transformative periods in real estate.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to view industry changes as opportunities.",
+      "suggested_hook": "Why the current changes in real estate are your biggest opportunity yet."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use AI as a business advisor",
+      "context": "Before negotiations, use AI to challenge your strategy and identify weaknesses.",
+      "timestamp": "08:05"
+    },
+    {
+      "tactic": "Audit your personal brand online",
+      "context": "Regularly check your online presence to ensure it aligns with your professional identity.",
+      "timestamp": "16:03"
+    }
+  ],
+  "quotable_insights": [
+    "I don't use AI to replace my thinking. I use it to challenge my thinking.",
+    "Whenever there's change, you have to pivot and evolve."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks AI Connect",
+      "context": "Recommended for creating superior local market content."
+    },
+    {
+      "type": "tool",
+      "name": "corded.io",
+      "context": "AI-powered tool for recruiting and retaining real estate agents."
+    }
+  ],
+  "episode_summary": "In this episode, Carrie McCormick discusses the transformative changes in the real estate industry, emphasizing the role of AI as a strategic advisor. She highlights the importance of personal branding and understanding client psychology to stay competitive. The episode provides actionable insights for agents to leverage technology and build a strong professional identity.",
+  "_metadata": {
+    "source_file": "2026-12-21_item9723_Carrie-McCormick",
+    "analyzed_at": "2026-12-22T10:38:36.230330",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

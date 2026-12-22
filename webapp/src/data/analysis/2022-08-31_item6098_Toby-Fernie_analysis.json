@@ -1,0 +1,101 @@
+{
+  "guest_info": {
+    "name": "Toby Fernie",
+    "title": "Realtor",
+    "company": "Coldwell Banker",
+    "production_level": "International President's Elite category, top 3%",
+    "specialty": "YouTube marketing, working with teachers",
+    "location": "Monterey, California"
+  },
+  "main_topics": [
+    "Using YouTube for lead generation",
+    "Creating niche content for real estate",
+    "Building a personal brand through video",
+    "Challenges and successes in real estate marketing",
+    "Transitioning from traditional to digital marketing"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating high-quality leads",
+      "solution_summary": "Using YouTube to provide valuable content about local areas, attracting more informed and serious buyers.",
+      "timestamp": "08:00"
+    },
+    {
+      "category": "conversion_sales",
+      "specific_problem": "Converting soft leads into clients",
+      "solution_summary": "Providing consistent, informative content that builds trust and familiarity with potential clients.",
+      "timestamp": "12:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Standing out in a crowded market",
+      "solution_summary": "Creating niche content that addresses specific community needs and interests.",
+      "timestamp": "04:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights into leveraging YouTube for business growth, a strategy many top producers use.",
+      "key_takeaway": "Building a YouTube channel can significantly increase your reach and lead quality."
+    },
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents can learn how to start building their brand and generating leads without a large budget.",
+      "key_takeaway": "You can start a successful YouTube channel with minimal investment and grow your business."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "10:30",
+      "end_timestamp": "11:15",
+      "quote": "YouTube is not flooded in the same way as some of these other marketing websites out there like Zillow.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "Challenges the notion that all digital platforms are saturated, highlighting YouTube's potential.",
+      "suggested_hook": "Think all digital platforms are saturated? Think again."
+    },
+    {
+      "timestamp": "27:00",
+      "end_timestamp": "27:45",
+      "quote": "I've got about a 28 to one return on the investment from my YouTube channel.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Demonstrates the high ROI potential of using YouTube for real estate marketing.",
+      "suggested_hook": "Want a 28:1 ROI on your marketing efforts?"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Create content based on common client questions.",
+      "context": "Use frequently asked questions from clients to generate video topics.",
+      "timestamp": "31:00"
+    },
+    {
+      "tactic": "Use a gimbal for steady video shots.",
+      "context": "When filming property tours or neighborhood walkthroughs.",
+      "timestamp": "37:00"
+    }
+  ],
+  "quotable_insights": [
+    "YouTube has turned into modern day television, where people are willing to sit down and watch longer periods of time."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "course",
+      "name": "YouTube for REALTORS",
+      "context": "Toby Fernie's course on setting up and optimizing a YouTube channel for real estate."
+    },
+    {
+      "type": "tool",
+      "name": "Wondershare Filmora 9",
+      "context": "Recommended as an easy-to-use editing software for beginners."
+    }
+  ],
+  "episode_summary": "In this episode, Toby Fernie discusses how he successfully uses YouTube to generate high-quality real estate leads by creating niche content that addresses specific community interests. He shares his journey from traditional marketing to digital strategies, providing actionable insights on setting up a YouTube channel, content creation, and achieving a remarkable ROI. This episode is a must-listen for REALTORS looking to expand their digital presence and improve lead quality.",
+  "_metadata": {
+    "source_file": "2022-08-31_item6098_Toby-Fernie",
+    "analyzed_at": "2026-12-22T10:37:49.261373",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}
