@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Angelica Ventrice",
+    "title": "CEO and Founder",
+    "company": "Fit For Life",
+    "production_level": null,
+    "specialty": "High performance mentor and health coach for female entrepreneurs, executives, and real estate agents",
+    "location": "Maui, Hawaii"
+  },
+  "main_topics": [
+    "Mental and physical health for REALTORS",
+    "Importance of mindset in weight loss and business success",
+    "Gut health and its impact on overall well-being",
+    "Balancing work and personal health routines",
+    "Holistic approach to life transformation"
+  ],
+  "problems_addressed": [
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Negative self-image and guilt around body weight",
+      "solution_summary": "Focus on self-love and releasing guilt through mindset work, meditation, and visualization.",
+      "timestamp": "15:00"
+    },
+    {
+      "category": "time_productivity",
+      "specific_problem": "Finding time to exercise with a busy REALTOR schedule",
+      "solution_summary": "Wake up 30 minutes earlier to fit in a workout and start with short sessions.",
+      "timestamp": "22:00"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Meal preparation for busy professionals",
+      "solution_summary": "Prepare meals in advance to avoid poor food choices during the day.",
+      "timestamp": "39:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents often struggle with time management and self-care.",
+      "key_takeaway": "Start small with manageable routines to integrate health into your daily schedule."
+    },
+    {
+      "avatar_id": "burned_out_veteran",
+      "relevance": "Veteran agents may neglect personal health due to career demands.",
+      "key_takeaway": "Implementing structured health routines can rejuvenate energy and improve business performance."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "12:30",
+      "end_timestamp": "13:15",
+      "quote": "Your body is your main vessel. If you're not taking care of it, at some point, you're going to reach burnout.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It emphasizes the importance of health as foundational to success.",
+      "suggested_hook": "Are you taking care of your most important asset?"
+    },
+    {
+      "timestamp": "45:00",
+      "end_timestamp": "45:45",
+      "quote": "You were born worthy. Your self-worth is not dependent on your weight or your income.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "It challenges the common belief that self-worth is tied to external achievements.",
+      "suggested_hook": "Struggling with self-worth? Here's a powerful reminder."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Prepare meals in advance",
+      "context": "To avoid making poor food choices during busy workdays.",
+      "timestamp": "39:00"
+    },
+    {
+      "tactic": "Start the day with meditation",
+      "context": "To reduce stress and improve focus before beginning work.",
+      "timestamp": "27:00"
+    }
+  ],
+  "quotable_insights": [
+    "Action always wins. Imperfect action is better than no action at all.",
+    "Your happiness cannot be dependent on something outside of you."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "angelicaventrice.com",
+      "context": "To learn more about Angelica's Fit For Life program and resources."
+    }
+  ],
+  "episode_summary": "In this episode, Angelica Ventrice discusses the importance of mental and physical health for REALTORS, emphasizing a holistic approach to life transformation. She provides actionable advice on integrating health routines into busy schedules, focusing on mindset, gut health, and the benefits of structured wellness programs.",
+  "_metadata": {
+    "source_file": "2022-08-18_item6055_Angelica-Ventrice",
+    "analyzed_at": "2026-12-23T10:26:08.541588",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

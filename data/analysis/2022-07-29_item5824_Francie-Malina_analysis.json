@@ -1,0 +1,96 @@
+{
+  "guest_info": {
+    "name": "Francie Malina",
+    "title": "Team Leader",
+    "company": "Francie Malina Team at Compass",
+    "production_level": "Top producer",
+    "specialty": "Luxury real estate",
+    "location": "Westchester County, New York"
+  },
+  "main_topics": [
+    "Building a successful real estate team",
+    "Challenges in the current real estate market",
+    "Importance of relationship-based business",
+    "Work-life balance for real estate agents"
+  ],
+  "problems_addressed": [
+    {
+      "category": "time_productivity",
+      "specific_problem": "Inability to schedule life due to weekend demands",
+      "solution_summary": "Utilize a team to cover for each other and time block leisure activities to ensure personal time.",
+      "timestamp": "14:58"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Impact of rising interest rates on buyers",
+      "solution_summary": "Educate clients on the market changes and adjust expectations accordingly.",
+      "timestamp": "16:11"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Clients feeling underserved by agents",
+      "solution_summary": "Focus on being a trusted advisor and provide comprehensive education about the market.",
+      "timestamp": "18:22"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "The episode provides insights into building a high-performing team and maintaining client relationships.",
+      "key_takeaway": "Focus on relationship-based business and leverage a team to scale operations."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Discusses strategies for managing a team and ensuring high productivity.",
+      "key_takeaway": "Implement systems and processes to streamline operations and support team members."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "12:03",
+      "end_timestamp": "12:45",
+      "quote": "We chase reviews, not commissions.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It's a powerful statement that encapsulates a client-first philosophy.",
+      "suggested_hook": "Why chasing reviews over commissions can transform your real estate business."
+    },
+    {
+      "timestamp": "34:01",
+      "end_timestamp": "34:45",
+      "quote": "Leave your phone upstairs for an hour and go downstairs and play with your kids. Did the world end?",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of setting boundaries for work-life balance.",
+      "suggested_hook": "The surprising impact of setting boundaries in real estate."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Time block leisure activities",
+      "context": "Ensure personal time is protected and prioritized.",
+      "timestamp": "34:06"
+    },
+    {
+      "tactic": "Use a team Slack channel for communication",
+      "context": "Facilitate quick communication and support among team members.",
+      "timestamp": "22:36"
+    }
+  ],
+  "quotable_insights": [
+    "We sell lifestyles, not houses.",
+    "If you don't have an assistant, you are the assistant."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Remarkable 2",
+      "context": "Used for organizing tasks and planning the week."
+    }
+  ],
+  "episode_summary": "In this episode, Francie Malina shares her journey to becoming a top producer in Westchester County, emphasizing the importance of relationship-based business and leveraging a team for success. She discusses the challenges of the current market, including rising interest rates and maintaining work-life balance, offering practical solutions for real estate professionals.",
+  "_metadata": {
+    "source_file": "2022-07-29_item5824_Francie-Malina",
+    "analyzed_at": "2026-12-23T10:25:16.374529",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

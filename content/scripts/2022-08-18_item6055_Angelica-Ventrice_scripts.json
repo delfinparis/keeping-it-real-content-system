@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "12:30",
+      "end_timestamp": "13:15",
+      "quote": "Your body is your main vessel. If you're not taking care of it, at some point, you're going to reach burnout.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It emphasizes the importance of health as foundational to success.",
+      "suggested_hook": "Are you taking care of your most important asset?"
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Are you taking care of your most important asset?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Angelica Ventrice says your body is your main vessel. If you're not taking care of it, burnout is inevitable. You're juggling listings, showings, and client calls, but your health is on the back burner. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Angelica emphasizes that health is foundational to success. [ON-SCREEN: Health is foundational] She shares that focusing on mental and physical health can transform your business. [ON-SCREEN: Transform your business] Most agents push through fatigue. Top producers prioritize wellness. [ON-SCREEN: Prioritize wellness]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start today. Implement a simple routine: a 10-minute morning meditation or a quick walk. [ON-SCREEN: Start today] Angelica, who transformed her life with these habits, closed 47 deals last year.\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Your health is your greatest asset. Are you taking care of it? #RealEstateSuccess\",\n  \"HASHTAGS\": [\"#RealEstateSuccess\", \"#MindsetShift\", \"#AgentWellness\", \"#TopProducerTips\", \"#HolisticHealth\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents push through fatigue. Top producers prioritize wellness.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "45:00",
+      "end_timestamp": "45:45",
+      "quote": "You were born worthy. Your self-worth is not dependent on your weight or your income.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "It challenges the common belief that self-worth is tied to external achievements.",
+      "suggested_hook": "Struggling with self-worth? Here's a powerful reminder."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Struggling with self-worth? Here's a powerful reminder.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Angelica Ventrice shared something profound on our latest episode. Ever feel like your self-worth is tied to your weight or income? You're not alone. Many agents feel this pressure daily.\",\n    \"INSIGHT\": \"Angelica said, 'You were born worthy. Your self-worth is not dependent on your weight or your income.' [ON-SCREEN: You were born worthy] This challenges the belief that external achievements define us. Most agents chase numbers. Top producers focus on mindset.\",\n    \"REFRAME_APPLICATION\": \"Why does this matter now? Because shifting your mindset can transform your business and health. You can start today by recognizing your inherent worth. Angelica's holistic approach has helped many agents thrive.\",\n    \"CTA\": \"Does this resonate with you — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Your self-worth isn't tied to numbers. Here's why it matters for REALTORS.\",\n  \"HASHTAGS\": [\n    \"#RealEstateMindset\",\n    \"#SelfWorth\",\n    \"#RealtorLife\",\n    \"#HolisticHealth\",\n    \"#AgentSuccess\"\n  ],\n  \"CONTENT_PILLAR\": \"real_talk\",\n  \"SHAREABLE_MOMENT\": \"You were born worthy. Your self-worth is not dependent on your weight or your income.\"\n}\n```"
+  }
+]

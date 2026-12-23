@@ -1,0 +1,82 @@
+{
+  "guest_info": {
+    "name": "Brielle Brown",
+    "title": "REALTOR",
+    "company": "Grusty Real Estate",
+    "production_level": "Multi-million dollar producer",
+    "specialty": "Digital marketing, AI marketing, and drone photography",
+    "location": "Eerie County, Pennsylvania and Southwest Florida"
+  },
+  "main_topics": [
+    "Agent-to-agent referrals",
+    "Referral tracking and management",
+    "Digital marketing strategies",
+    "Building a real estate team",
+    "Using AI in real estate"
+  ],
+  "problems_addressed": [
+    {
+      "category": "systems_operations",
+      "specific_problem": "Inefficient tracking of agent-to-agent referrals",
+      "solution_summary": "Use Preferral app to track referrals from handoff to closing with weekly updates and peer reviews.",
+      "timestamp": "10:00"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Finding the right agent for referrals",
+      "solution_summary": "Vet agents through phone calls, reviews, and responsiveness to ensure compatibility with clients.",
+      "timestamp": "12:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "Intermediate agents often struggle with managing referrals efficiently.",
+      "key_takeaway": "Implement systems like Preferral to streamline referral processes and improve closure rates."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Team leaders need efficient systems to manage referrals across multiple agents.",
+      "key_takeaway": "Use technology to maintain transparency and control over referral processes."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "10:00",
+      "end_timestamp": "10:45",
+      "quote": "Preferral is the preferred way to send agent-to-agent referrals...track it the whole way from handoff to closing.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights a specific tool that solves a common problem in real estate.",
+      "suggested_hook": "Struggling to track your real estate referrals? Here's a game-changing solution."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use Preferral to manage and track referrals.",
+      "context": "When sending or receiving agent-to-agent referrals to ensure transparency and efficiency.",
+      "timestamp": "10:00"
+    },
+    {
+      "tactic": "Vet potential referral agents through responsiveness and reviews.",
+      "context": "When selecting an agent to refer your client to, ensuring they align with your client's needs.",
+      "timestamp": "12:00"
+    }
+  ],
+  "quotable_insights": [
+    "Agent referrals are amazing, and with the right systems, you can ensure they close efficiently."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Preferral",
+      "context": "Recommended for tracking and managing agent-to-agent referrals."
+    }
+  ],
+  "episode_summary": "In this episode, Brielle Brown discusses the challenges and solutions for managing agent-to-agent referrals in real estate. She introduces Preferral, an app designed to streamline the referral process, ensuring transparency and efficiency. Brielle also shares insights on digital marketing and building a successful real estate team with her twin sister.",
+  "_metadata": {
+    "source_file": "2026-12-22_item9726_Brielle-Brown",
+    "analyzed_at": "2026-12-23T10:26:28.727038",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

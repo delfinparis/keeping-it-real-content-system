@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Bri Brenkus",
+    "title": "Listing Agent",
+    "company": "Brenkus Real Team Network at Keller Williams",
+    "production_level": "$44 million in volume, 107 listings in 2021",
+    "specialty": "Listing Specialist",
+    "location": "Las Vegas"
+  },
+  "main_topics": [
+    "Overcoming challenges in real estate",
+    "For Sale By Owner (FSBO) strategies",
+    "Importance of mindset in sales",
+    "Leveraging a team for success",
+    "Client relationship management"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Difficulty in converting FSBO leads",
+      "solution_summary": "Shift mindset from salesperson to educator and focus on providing value.",
+      "timestamp": "12:00"
+    },
+    {
+      "category": "mindset_motivation",
+      "specific_problem": "Feeling defeated after multiple rejections",
+      "solution_summary": "Adopt a mindset of service and not being attached to the outcome.",
+      "timestamp": "11:30"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Managing a high volume of listings",
+      "solution_summary": "Utilize team leverage with specialized roles for efficiency.",
+      "timestamp": "30:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Bri's success story and tactics provide a roadmap for achieving high production levels.",
+      "key_takeaway": "Success comes from a combination of mindset, discipline, and leveraging a team."
+    },
+    {
+      "avatar_id": "stuck_intermediate",
+      "relevance": "The episode offers strategies for breaking through plateaus, particularly with FSBOs.",
+      "key_takeaway": "Reframe your approach to challenging leads by focusing on education and service."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "11:30",
+      "end_timestamp": "12:30",
+      "quote": "I'm not a salesperson, I'm an educator. Let me come from a place of service.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It highlights a powerful mindset shift that can transform sales approaches.",
+      "suggested_hook": "Transform your sales approach with this simple mindset shift."
+    },
+    {
+      "timestamp": "20:00",
+      "end_timestamp": "20:45",
+      "quote": "Statistically, over 95% of all for sale by owners end up listing with an agent.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "This statistic challenges the perception of FSBOs and highlights an opportunity.",
+      "suggested_hook": "Think FSBOs are a lost cause? Think again."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Approach FSBOs by offering to bring buyers, not by pushing for listings.",
+      "context": "Use this tactic to get your foot in the door with FSBOs.",
+      "timestamp": "16:00"
+    },
+    {
+      "tactic": "Host client appreciation events regularly to maintain relationships.",
+      "context": "Use these events to stay top-of-mind with past clients.",
+      "timestamp": "24:00"
+    }
+  ],
+  "quotable_insights": [
+    "Your biggest challenge can become your biggest breakthrough.",
+    "No one succeeds alone; leverage your team."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for real estate agents."
+    },
+    {
+      "type": "tool",
+      "name": "Follow Up Boss",
+      "context": "CRM tool used by top real estate teams for lead management."
+    }
+  ],
+  "episode_summary": "In this episode, Bri Brenkus shares her journey from a real estate family to becoming a top producer with $44 million in volume. She discusses overcoming challenges with FSBOs, the importance of mindset shifts, and leveraging a team for success. Bri also highlights the significance of client relationship management through regular appreciation events.",
+  "_metadata": {
+    "source_file": "2022-08-12_item5978_Bri-Brenkus",
+    "analyzed_at": "2026-12-23T10:25:56.354588",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

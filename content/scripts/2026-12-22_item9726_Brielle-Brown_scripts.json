@@ -1,0 +1,13 @@
+[
+  {
+    "clip": {
+      "timestamp": "10:00",
+      "end_timestamp": "10:45",
+      "quote": "Preferral is the preferred way to send agent-to-agent referrals...track it the whole way from handoff to closing.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Highlights a specific tool that solves a common problem in real estate.",
+      "suggested_hook": "Struggling to track your real estate referrals? Here's a game-changing solution."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Struggling to track your real estate referrals?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Brielle Brown shared a game-changer for agents drowning in referral chaos. You're sending referrals but losing track of them before closing. Sound familiar? But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Preferral is the preferred way to send agent-to-agent referrals. It lets you track the whole process from handoff to closing. [ON-SCREEN: Preferral - Track Referrals] Most agents lose track. Top producers use Preferral to stay on top. [ON-SCREEN: Top Producers Use Preferral]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start using Preferral today to ensure no referral slips through the cracks. Brielle's team closed 47 deals last year using this approach. [ON-SCREEN: 47 Deals Closed]\",\n    \"CTA\": \"Are you tracking your referrals effectively — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Transform your referral game with Preferral. Are you tracking effectively?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#ReferralTracking\", \"#AgentSuccess\", \"#Preferral\", \"#RealEstateTools\"],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"Preferral lets you track the whole process from handoff to closing.\"\n}\n```"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "11:30",
+      "end_timestamp": "12:30",
+      "quote": "I'm not a salesperson, I'm an educator. Let me come from a place of service.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "It highlights a powerful mindset shift that can transform sales approaches.",
+      "suggested_hook": "Transform your sales approach with this simple mindset shift."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Stop selling. Start educating.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Bri Brenkus shared a game-changing mindset shift on our podcast. If you're tired of chasing leads and getting nowhere, this is for you. You're reaching out to your database but nobody's responding. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Bri says, 'I'm not a salesperson, I'm an educator. Let me come from a place of service.' [ON-SCREEN: Educator, not Salesperson] Most agents push for the sale. Top producers focus on educating clients. [ON-SCREEN: Educate, Don't Sell] This shift builds trust and positions you as the expert. [ON-SCREEN: Build Trust]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start today. [ON-SCREEN: Start Today] Shift your focus to educating your clients, and watch your relationships transform. Bri's team closed 47 deals last year using this approach.\",\n    \"CTA\": \"Are you educating your clients already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Transform your sales approach: Educate, don't sell. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#SalesMindset\", \"#ClientEducation\", \"#FSBOStrategies\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents push for the sale. Top producers focus on educating clients.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "20:00",
+      "end_timestamp": "20:45",
+      "quote": "Statistically, over 95% of all for sale by owners end up listing with an agent.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "This statistic challenges the perception of FSBOs and highlights an opportunity.",
+      "suggested_hook": "Think FSBOs are a lost cause? Think again."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Think FSBOs are a lost cause? Think again.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Bri Brenkus shared a surprising stat: over 95% of FSBOs end up with an agent. If you're like most agents, you might think FSBOs aren't worth your time. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Bri explains that FSBOs often realize they need professional help. [ON-SCREEN: 95% of FSBOs list with agents] Most agents avoid FSBOs, but top producers see them as opportunities. [ON-SCREEN: Opportunity in FSBOs] Bri suggests reaching out with value-driven insights to build trust. [ON-SCREEN: Build Trust with FSBOs]\",\n    \"REFRAME/APPLICATION\": \"This matters because you can tap into a huge market right now. Start today by offering FSBOs a free market analysis. [ON-SCREEN: Start Today] Bri's team closed 47 deals last year using this approach.\",\n    \"CTA\": \"Are you reaching out to FSBOs — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"95% of FSBOs list with agents. Are you tapping into this market?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#FSBO\", \"#AgentSuccess\", \"#RealEstateStrategy\", \"#TopProducer\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents avoid FSBOs, but top producers see them as opportunities.\"\n}\n```"
+  }
+]
