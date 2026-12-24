@@ -1,0 +1,83 @@
+{
+  "guest_info": {
+    "name": "Carrie McCormick",
+    "title": "Top 1% Producer",
+    "company": "Carrie McCormick Real Estate Group at Properties Christie's International",
+    "production_level": "Top 15 in Chicago",
+    "specialty": "First-time home buyers, veteran investors, luxury properties, high-end developments",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "Market slowdown and its implications",
+    "Importance of nurturing existing client database",
+    "Educational growth and continuous learning",
+    "Networking strategies for REALTORS",
+    "Impact of Zillow's Zestimate on real estate"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Market slowdown and rising interest rates",
+      "solution_summary": "Focus on nurturing existing clients, continuous education, and networking to adapt to market changes.",
+      "timestamp": "05:04"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Clients relying on inaccurate Zillow Zestimate",
+      "solution_summary": "Provide clients with personalized and accurate home value assessments.",
+      "timestamp": "08:09"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents may feel stressed about market changes and need guidance on client management.",
+      "key_takeaway": "Focus on building relationships with existing clients and educate them about market conditions."
+    },
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Experienced agents looking to maintain their edge during market shifts.",
+      "key_takeaway": "Leverage your database and continue learning to stay ahead in a changing market."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "15:45",
+      "end_timestamp": "16:30",
+      "quote": "What you focus on will expand, and that's 100% true. You focus on your business, you focus on whatever it is, and you stay focused on it, it's going to grow.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages agents to maintain focus and positivity, which is crucial during challenging times.",
+      "suggested_hook": "Are you focusing on the right things to grow your real estate business?"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Run personalized home value assessments for clients.",
+      "context": "When clients rely on Zillow's Zestimate, provide them with a more accurate assessment.",
+      "timestamp": "15:02"
+    },
+    {
+      "tactic": "Engage with your existing client database regularly.",
+      "context": "During market slowdowns, keep clients informed and engaged with market updates.",
+      "timestamp": "07:02"
+    }
+  ],
+  "quotable_insights": [
+    "Focus on your business, and it will grow.",
+    "Be kind to each other; kindness comes back to you."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Zillow",
+      "context": "Discussed in relation to its Zestimate feature and its impact on client perceptions."
+    }
+  ],
+  "episode_summary": "In this episode, Carrie McCormick discusses the current market slowdown and offers strategies for REALTORS to adapt, including focusing on existing client relationships and continuous education. She emphasizes the importance of providing accurate home value assessments to counteract reliance on Zillow's Zestimate. The episode provides actionable insights for agents to maintain and grow their business during challenging times.",
+  "_metadata": {
+    "source_file": "2022-07-11_item5641_Carrie-McCormick",
+    "analyzed_at": "2026-12-24T11:01:18.006907",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

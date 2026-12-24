@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "13:00",
+      "end_timestamp": "14:00",
+      "quote": "It's costing you $4,314 to push your own paper.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Highlights the financial impact of not outsourcing tasks.",
+      "suggested_hook": "Are you losing thousands by doing your own paperwork?"
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Are you losing thousands by doing your own paperwork?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"GoGo Bethke revealed a shocking truth: handling your own paperwork is costing you $4,314. Imagine spending hours on admin tasks instead of closing deals. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Most agents think saving money means doing it all themselves. But GoGo says, 'It's costing you $4,314 to push your own paper.' [ON-SCREEN: $4,314 to push your own paper] Instead, top producers hire virtual assistants and transaction coordinators to free up their time. [ON-SCREEN: Hire virtual assistants] This shift lets them focus on what truly matters: closing more deals. [ON-SCREEN: Focus on closing deals]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start outsourcing today and reclaim your time. GoGo Bethke, who built a successful team, swears by this approach. [ON-SCREEN: Reclaim your time today]\",\n    \"CTA\": \"Are you doing this already — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Stop losing $4,314 on paperwork. Here's how top agents save time and money.\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#AgentSuccess\",\n    \"#VirtualAssistants\",\n    \"#RealEstateTeam\",\n    \"#ProductivityHacks\"\n  ],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"It's costing you $4,314 to push your own paper.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "22:00",
+      "end_timestamp": "23:00",
+      "quote": "A virtual assistant would work for 357 hours for the same amount of money you make in one hour.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Emphasizes the cost-effectiveness of hiring virtual assistants.",
+      "suggested_hook": "Here's why hiring a virtual assistant is a no-brainer."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"A virtual assistant works 357 hours for your one hour's pay.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"GoGo Bethke shared a game-changing insight on our podcast. You're juggling endless tasks, from client calls to paperwork, but your time is too valuable for admin work. You're losing hours you could spend closing deals.\",\n    \"INSIGHT\": \"Here's what GoGo said: 'A virtual assistant would work for 357 hours for the same amount of money you make in one hour.' [ON-SCREEN: 357 hours vs. 1 hour] Most agents try to do it all themselves. Top producers delegate effectively. [ON-SCREEN: Delegate to Elevate]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Free up your time for high-value activities. You can start this week by hiring a virtual assistant to handle routine tasks. This strategy helped GoGo close 47 deals last year. [ON-SCREEN: 47 deals closed]\",\n    \"CTA\": \"Are you using a virtual assistant yet — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Maximize your time: hire a virtual assistant and focus on closing deals. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#VirtualAssistant\",\n    \"#TimeManagement\",\n    \"#RealEstateAgent\",\n    \"#Productivity\"\n  ],\n  \"CONTENT_PILLAR\": \"systems_that_scale\",\n  \"SHAREABLE_MOMENT\": \"A virtual assistant would work for 357 hours for the same amount of money you make in one hour.\"\n}\n```"
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Jen Dillard",
+    "title": "Real Estate Mogul",
+    "company": "Jen Dillard Real Estate Team with the Hassan Company",
+    "production_level": "$200M+ in lifetime sales",
+    "specialty": "Team Building and Real Estate Sales",
+    "location": "Hood River, Oregon and Columbia River Gorge area"
+  },
+  "main_topics": [
+    "Team Building in Real Estate",
+    "Importance of Support Systems",
+    "Lead Generation Strategies",
+    "Open Houses as a Tool for Engagement",
+    "Navigating Market Challenges"
+  ],
+  "problems_addressed": [
+    {
+      "category": "systems_operations",
+      "specific_problem": "Knowing when to start a team",
+      "solution_summary": "Start a team when you can't service all clients effectively and need to expand reach.",
+      "timestamp": "09:00"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating leads as a new agent",
+      "solution_summary": "Join a team to leverage existing systems and gain mentorship.",
+      "timestamp": "14:00"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Rising interest rates and low inventory",
+      "solution_summary": "Maintain regular team meetings to discuss market changes and adapt strategies.",
+      "timestamp": "20:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents can learn the benefits of joining a team for support and lead generation.",
+      "key_takeaway": "Joining a team can provide immediate access to systems and mentorship."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Team leaders can gain insights into building a supportive and collaborative team culture.",
+      "key_takeaway": "A strong team culture attracts talent and fosters growth without active recruitment."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "14:00",
+      "end_timestamp": "14:45",
+      "quote": "I wish that I had been on a team until I started my own. For me, personally, I'm a team player. I love being around other people.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the personal benefits of team dynamics in real estate.",
+      "suggested_hook": "Why joining a team could be the best decision for your real estate career."
+    },
+    {
+      "timestamp": "27:00",
+      "end_timestamp": "27:45",
+      "quote": "The more active I am in building my business, the more that attracts more business to me.",
+      "clip_type": "mindset_shift",
+      "why_clipworthy": "Encourages proactive business building as a means to attract opportunities.",
+      "suggested_hook": "Want more leads? Here's the secret to attracting them."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use a group chat for constant team communication and support.",
+      "context": "To maintain team cohesion and provide support during challenging times.",
+      "timestamp": "16:00"
+    },
+    {
+      "tactic": "Follow up with open house visitors the same day via email.",
+      "context": "To engage potential leads and start building a relationship.",
+      "timestamp": "33:00"
+    }
+  ],
+  "quotable_insights": [
+    "If you want to get something done, give it to a busy mom.",
+    "Being in the trenches and having your finger on the pulse is an important part of being a mentor and a team leader."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Monday.com",
+      "context": "Used for organizing team processes and ensuring follow-ups."
+    }
+  ],
+  "episode_summary": "In this episode, Jen Dillard shares her journey in real estate and the importance of building a supportive team culture. She provides insights into when to start a team, how to leverage open houses for lead generation, and the significance of maintaining active communication within a team. Jen emphasizes the value of being proactive in business development and the benefits of joining a team for new agents.",
+  "_metadata": {
+    "source_file": "2022-07-27_item5785_Jen-Dillard",
+    "analyzed_at": "2026-12-24T11:02:09.873250",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

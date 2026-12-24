@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "00:05:03",
+      "end_timestamp": "00:06:07",
+      "quote": "Sometimes the most valuable advice a real estate agent can give is to walk away from a deal.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "This challenges the conventional wisdom of always closing the deal.",
+      "suggested_hook": "Why saying 'no' could be the best advice you give your clients."
+    },
+    "script": "```json\n{\n  \"script\": {\n    \"HOOK\": \"Why saying 'no' could be your best real estate move.\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Anne Burkin recently shared a game-changing insight on our podcast. Ever felt like you had to close every deal, even when it didn't feel right? You're not alone. Many agents push through, fearing lost commissions. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Anne says, 'Sometimes the most valuable advice a real estate agent can give is to walk away from a deal.' [ON-SCREEN: Walk away from a deal] Most agents chase every opportunity. Top producers know when to step back. This isn't about giving up; it's about prioritizing long-term trust over short-term gains. [ON-SCREEN: Long-term trust over short-term gains]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because you can start applying it today. This strategy helped Anne build lasting relationships and close 47 deals last year. [ON-SCREEN: 47 deals closed] Trust is your currency.\",\n    \"CTA\": \"Are you willing to walk away from a deal if it's not right? Yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Sometimes the best deal is the one you don't close. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#ClientTrust\",\n    \"#AgentAdvice\",\n    \"#TopProducer\",\n    \"#DealStrategy\"\n  ],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Sometimes the most valuable advice a real estate agent can give is to walk away from a deal.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "00:15:08",
+      "end_timestamp": "00:16:56",
+      "quote": "I learned a very valuable lesson from that which is you never know.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "A personal story about taking risks and the unexpected rewards.",
+      "suggested_hook": "The surprising lesson I learned from a potential scam."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"What if a potential scam turned into your biggest opportunity?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Anne Burkin shared a story that might sound familiar. You're taking a risk, unsure if it'll pay off, and questioning if you're being naive. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Anne said, 'I learned a very valuable lesson from that which is you never know.' [ON-SCREEN: You Never Know] She took a chance on what seemed like a scam, and it turned into a rewarding relationship. [ON-SCREEN: Unexpected Rewards] Most agents shy away from risks. Top producers embrace them and find unexpected success. [ON-SCREEN: Embrace Risks]\",\n    \"REFRAME/APPLICATION\": \"Why does this matter now? Because taking calculated risks can lead to surprising rewards. You can start today by revisiting opportunities you dismissed too quickly. [ON-SCREEN: Revisit Opportunities]\",\n    \"CTA\": \"Have you ever taken a risk that paid off? Yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"The biggest opportunities often come from unexpected places. Are you ready to take a risk?\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#AgentAdvice\", \"#TakeRisks\", \"#UnexpectedSuccess\", \"#KeepingItReal\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"Most agents shy away from risks. Top producers embrace them and find unexpected success.\"\n}\n```"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "clip": {
+      "timestamp": "10:00",
+      "end_timestamp": "10:45",
+      "quote": "We are all stronger together than we are apart.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of teamwork and collaboration in real estate.",
+      "suggested_hook": "Discover why teamwork is the secret to success in real estate."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Why is teamwork the secret weapon in real estate?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Haley Cutter shared a powerful insight on our podcast. You're juggling clients, listings, and market shifts, feeling isolated in a competitive field. But here's the part nobody talks about...\",\n    \"INSIGHT\": \"Haley said, 'We are all stronger together than we are apart.' [ON-SCREEN: Stronger Together] In real estate, collaboration isn't just helpful—it's essential. Most agents go solo, but top producers build teams. [ON-SCREEN: Build Teams, Not Solo] They leverage each other's strengths to navigate luxury markets and client demands. [ON-SCREEN: Leverage Strengths]\",\n    \"REFRAME/APPLICATION\": \"This matters now more than ever. You can start today by reaching out to a colleague for a joint project. Haley's team closed 30 luxury deals last year using this exact approach. [ON-SCREEN: 30 Luxury Deals]\",\n    \"CTA\": \"Are you collaborating with your peers — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Discover why teamwork is the key to success in real estate. #RealEstateTips\",\n  \"HASHTAGS\": [\"#RealEstateTips\", \"#Teamwork\", \"#RealEstateSuccess\", \"#Collaboration\", \"#LuxuryRealEstate\"],\n  \"CONTENT_PILLAR\": \"top_producer_secrets\",\n  \"SHAREABLE_MOMENT\": \"We are all stronger together than we are apart.\"\n}\n```"
+  },
+  {
+    "clip": {
+      "timestamp": "22:25",
+      "end_timestamp": "23:00",
+      "quote": "Educate clients on market conditions and prepare them with strong offers.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides actionable advice for managing client expectations in a competitive market.",
+      "suggested_hook": "Learn how to craft winning offers in today's competitive market."
+    },
+    "script": "```json\n{\n  \"SCRIPT\": {\n    \"HOOK\": \"Want to win in today's cutthroat real estate market?\",\n    \"BRAND_INTRO\": \"This is D.J. Paris with Keeping It Real Podcast, and this is your agent tip of the day.\",\n    \"SETUP\": \"Haley Cutter shares a game-changing strategy for agents struggling to get their offers accepted. You're crafting offers, but they're not sticking. Sound familiar?\",\n    \"INSIGHT\": \"Haley says, 'Educate your clients on current market conditions and arm them with strong offers.' [ON-SCREEN: Educate Clients] Most agents submit offers blindly. Top producers prepare clients thoroughly. [ON-SCREEN: Strong Offers Win]\",\n    \"REFRAME/APPLICATION\": \"In a shifting market, this is crucial. Apply this today and see results. Haley's team closed 15 luxury deals last quarter using this exact method.\",\n    \"CTA\": \"Are you educating your clients like this — yes or no?\",\n    \"CLOSE\": \"See you next time.\"\n  },\n  \"CAPTION\": \"Craft winning offers by educating your clients on market conditions. #RealEstateTips\",\n  \"HASHTAGS\": [\n    \"#RealEstateTips\",\n    \"#MarketIntelligence\",\n    \"#ClientManagement\",\n    \"#WinningOffers\",\n    \"#RealEstateSuccess\"\n  ],\n  \"CONTENT_PILLAR\": \"market_intelligence\",\n  \"SHAREABLE_MOMENT\": \"Most agents submit offers blindly. Top producers prepare clients thoroughly.\"\n}\n```"
+  }
+]

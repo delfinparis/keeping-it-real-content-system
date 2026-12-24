@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "GoGo Bethke",
+    "title": "Queen of Social Media",
+    "company": "eXp Realty",
+    "production_level": "$100M+ in real estate transactions",
+    "specialty": "Social Media Marketing",
+    "location": "Michigan, USA"
+  },
+  "main_topics": [
+    "Determining Your Hourly Rate",
+    "Hiring Virtual Assistants",
+    "Importance of Transaction Coordinators",
+    "Social Media Strategies for REALTORS",
+    "Building a Real Estate Team"
+  ],
+  "problems_addressed": [
+    {
+      "category": "time_productivity",
+      "specific_problem": "Agents spending too much time on non-revenue generating tasks",
+      "solution_summary": "Hire virtual assistants and transaction coordinators to handle administrative tasks, freeing up time for lead generation and client interaction.",
+      "timestamp": "08:00"
+    },
+    {
+      "category": "money_business",
+      "specific_problem": "Not knowing when you can afford to hire help",
+      "solution_summary": "Calculate your hourly rate to determine when it's financially viable to hire assistants.",
+      "timestamp": "07:00"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Managing overwhelming tasks and messages",
+      "solution_summary": "Implement a red light/green light exercise to identify tasks that can be outsourced.",
+      "timestamp": "19:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents often struggle with managing time and tasks efficiently.",
+      "key_takeaway": "Start outsourcing administrative tasks early to focus on building your client base."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Team leaders need to maximize productivity and support their agents.",
+      "key_takeaway": "Use transaction coordinators and virtual assistants to streamline operations and increase team efficiency."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "13:00",
+      "end_timestamp": "14:00",
+      "quote": "It's costing you $4,314 to push your own paper.",
+      "clip_type": "surprising_statistic",
+      "why_clipworthy": "Highlights the financial impact of not outsourcing tasks.",
+      "suggested_hook": "Are you losing thousands by doing your own paperwork?"
+    },
+    {
+      "timestamp": "22:00",
+      "end_timestamp": "23:00",
+      "quote": "A virtual assistant would work for 357 hours for the same amount of money you make in one hour.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Emphasizes the cost-effectiveness of hiring virtual assistants.",
+      "suggested_hook": "Here's why hiring a virtual assistant is a no-brainer."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use the red light/green light exercise to identify tasks to outsource.",
+      "context": "Carry a clipboard for a week and note down tasks that can be delegated.",
+      "timestamp": "19:00"
+    },
+    {
+      "tactic": "Calculate your hourly rate to determine when to hire help.",
+      "context": "Divide your commission by the hours spent on a transaction.",
+      "timestamp": "07:00"
+    }
+  ],
+  "quotable_insights": [
+    "If you don't get paid, they don't get paid. It's not a cost to you.",
+    "You are losing money by not having a transaction coordinator."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "website",
+      "name": "smoothtc.com",
+      "context": "Recommended for hiring transaction coordinators."
+    },
+    {
+      "type": "website",
+      "name": "vclownu.com",
+      "context": "Platform for hiring and training virtual assistants."
+    }
+  ],
+  "episode_summary": "In this episode, GoGo Bethke shares strategies for maximizing productivity and profitability in real estate by determining your hourly rate and outsourcing non-revenue generating tasks. She emphasizes the importance of hiring transaction coordinators and virtual assistants to free up time for client interactions and lead generation. GoGo also provides insights into building a successful real estate team using social media.",
+  "_metadata": {
+    "source_file": "2022-07-26_item5772_Gogo-Bethke",
+    "analyzed_at": "2026-12-24T11:01:56.873371",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

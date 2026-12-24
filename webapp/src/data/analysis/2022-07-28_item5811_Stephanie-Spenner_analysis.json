@@ -1,0 +1,97 @@
+{
+  "guest_info": {
+    "name": "Stephanie Spenner",
+    "title": "Luxury Producer",
+    "company": "Compass",
+    "production_level": "Over $10M in rental sales equivalent",
+    "specialty": "Luxury rentals and transitioning renters to buyers",
+    "location": "Chicago"
+  },
+  "main_topics": [
+    "The importance of rentals in a REALTOR's business",
+    "Building a team and business culture",
+    "Leveraging social media for lead generation",
+    "Navigating the real estate market shifts",
+    "The role of intuition and proactive behavior in success"
+  ],
+  "problems_addressed": [
+    {
+      "category": "lead_generation",
+      "specific_problem": "Finding leads without a sphere of influence",
+      "solution_summary": "Utilize Facebook groups and social media to engage with potential clients and showcase expertise.",
+      "timestamp": "28:00"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Managing a high volume of rental transactions",
+      "solution_summary": "Implement systems for virtual tours and leverage team collaboration to handle multiple clients efficiently.",
+      "timestamp": "47:00"
+    },
+    {
+      "category": "personal_brand",
+      "specific_problem": "Establishing a niche in a competitive market",
+      "solution_summary": "Focus on a specific market segment like luxury rentals and build a brand around it using social media.",
+      "timestamp": "45:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "overwhelmed_newbie",
+      "relevance": "New agents can learn how to start generating leads without an existing client base.",
+      "key_takeaway": "Leverage social media and be proactive in reaching out to potential clients to build your business from scratch."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Insights into building a successful and collaborative team culture.",
+      "key_takeaway": "Create a supportive environment where team members can thrive and focus on their strengths."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "19:00",
+      "end_timestamp": "20:00",
+      "quote": "Jump at opportunities as quickly as you do at conclusions.",
+      "clip_type": "memorable_oneliner",
+      "why_clipworthy": "It's a powerful statement about seizing opportunities that can inspire action.",
+      "suggested_hook": "Are you ready to seize the next big opportunity in your career?"
+    },
+    {
+      "timestamp": "56:00",
+      "end_timestamp": "57:00",
+      "quote": "I closed 192 rentals in my first year because I followed the system and was consistent.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Demonstrates the power of systems and consistency in achieving high performance.",
+      "suggested_hook": "Want to know how to close nearly 200 rentals in a year?"
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Use Facebook groups for lead generation",
+      "context": "Join local community groups and engage with posts related to housing needs.",
+      "timestamp": "28:00"
+    },
+    {
+      "tactic": "Conduct virtual tours to increase efficiency",
+      "context": "Offer virtual tours to clients to close deals faster and handle more clients simultaneously.",
+      "timestamp": "47:00"
+    }
+  ],
+  "quotable_insights": [
+    "Be proactive: if you want something, go get it.",
+    "With big risk come big rewards."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks",
+      "context": "Recommended as a technology partner for agents to generate more business."
+    }
+  ],
+  "episode_summary": "In this episode, Stephanie Spenner shares her journey from managing luxury rentals to becoming a top producer at Compass. She discusses the importance of leveraging rentals as a gateway to real estate success, building a strong team culture, and using social media for lead generation. Her proactive approach and intuitive decision-making offer valuable insights for both new and experienced agents.",
+  "_metadata": {
+    "source_file": "2022-07-28_item5811_Stephanie-Spenner",
+    "analyzed_at": "2026-12-24T11:02:24.322232",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

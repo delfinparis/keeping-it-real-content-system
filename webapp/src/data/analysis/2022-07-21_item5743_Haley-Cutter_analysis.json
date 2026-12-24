@@ -1,0 +1,96 @@
+{
+  "guest_info": {
+    "name": "Haley Cutter",
+    "title": "Founder and Managing Broker",
+    "company": "Cutter Lux Living with Compass",
+    "production_level": "Top 1% REALTOR",
+    "specialty": "Luxury Real Estate",
+    "location": "Boston, Massachusetts"
+  },
+  "main_topics": [
+    "Building and managing a real estate team",
+    "Transitioning into luxury real estate",
+    "Client management in a shifting market",
+    "Work-life balance for real estate professionals"
+  ],
+  "problems_addressed": [
+    {
+      "category": "market_industry",
+      "specific_problem": "Navigating a shifting real estate market",
+      "solution_summary": "Stay informed about market trends and adjust strategies accordingly. Utilize team strengths to provide comprehensive client service.",
+      "timestamp": "22:01"
+    },
+    {
+      "category": "systems_operations",
+      "specific_problem": "Effective team management and role specialization",
+      "solution_summary": "Assign roles based on team members' strengths and ensure everyone contributes to the team's success.",
+      "timestamp": "10:00"
+    },
+    {
+      "category": "client_management",
+      "specific_problem": "Managing client expectations during competitive offers",
+      "solution_summary": "Educate clients on market conditions and prepare them with strong offers, including pre-underwriting and appraisal gap coverage.",
+      "timestamp": "22:25"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "This episode provides insights into how to transition into luxury real estate and build a successful team.",
+      "key_takeaway": "Focus on leveraging your strengths and building a team that complements your skills to excel in luxury real estate."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "The episode discusses strategies for effective team management and role specialization.",
+      "key_takeaway": "Identify and utilize the unique strengths of your team members to enhance overall productivity and client satisfaction."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "10:00",
+      "end_timestamp": "10:45",
+      "quote": "We are all stronger together than we are apart.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "Highlights the importance of teamwork and collaboration in real estate.",
+      "suggested_hook": "Discover why teamwork is the secret to success in real estate."
+    },
+    {
+      "timestamp": "22:25",
+      "end_timestamp": "23:00",
+      "quote": "Educate clients on market conditions and prepare them with strong offers.",
+      "clip_type": "tactical_specificity",
+      "why_clipworthy": "Provides actionable advice for managing client expectations in a competitive market.",
+      "suggested_hook": "Learn how to craft winning offers in today's competitive market."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Bring an inspector to open houses when inspections are waived.",
+      "context": "Use this tactic to reassure buyers about the condition of a property in competitive markets.",
+      "timestamp": "24:40"
+    },
+    {
+      "tactic": "Utilize team members' unique skills for specialized tasks.",
+      "context": "Assign roles based on strengths, such as language skills or marketing expertise, to enhance team efficiency.",
+      "timestamp": "10:00"
+    }
+  ],
+  "quotable_insights": [
+    "Luxury is not about wealth, but about living a lifestyle you feel uniquely abundant in.",
+    "It's always about the relationship, not the transaction."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "book",
+      "name": "The Miracle Morning",
+      "context": "Recommended for establishing a productive morning routine."
+    }
+  ],
+  "episode_summary": "In this episode, Haley Cutter shares her journey from advertising to founding a top luxury real estate team. She discusses the importance of leveraging team strengths, managing client expectations in a shifting market, and maintaining work-life balance. The episode offers valuable insights for aspiring top producers and team leaders looking to excel in luxury real estate.",
+  "_metadata": {
+    "source_file": "2022-07-21_item5743_Haley-Cutter",
+    "analyzed_at": "2026-12-24T11:01:43.254444",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "guest_info": {
+    "name": "Anne Burkin",
+    "title": "Founder",
+    "company": "Anne Burkin Group at Compass",
+    "production_level": "Top 1.5% of agents nationwide",
+    "specialty": "Luxury real estate",
+    "location": "Los Angeles, California and New York, New York"
+  },
+  "main_topics": [
+    "Honesty in client interactions",
+    "Building long-term client relationships",
+    "Social media strategy for real estate",
+    "Networking with agents nationwide",
+    "Handling difficult client situations"
+  ],
+  "problems_addressed": [
+    {
+      "category": "client_management",
+      "specific_problem": "Deciding when to advise clients against a purchase",
+      "solution_summary": "Anne advises being honest with clients about potential downsides of a property to build trust and long-term relationships.",
+      "timestamp": "00:05:03"
+    },
+    {
+      "category": "lead_generation",
+      "specific_problem": "Generating leads through social media without being self-promotional",
+      "solution_summary": "Anne focuses on creating helpful, audience-centered content rather than just promoting listings.",
+      "timestamp": "00:26:10"
+    },
+    {
+      "category": "market_industry",
+      "specific_problem": "Navigating the real estate market during slow periods",
+      "solution_summary": "Anne emphasizes playing the long game and maintaining integrity to build a sustainable business.",
+      "timestamp": "00:09:00"
+    }
+  ],
+  "target_avatars": [
+    {
+      "avatar_id": "aspiring_top_producer",
+      "relevance": "Anne shares strategies for building a top-tier real estate business through honesty and relationship-building.",
+      "key_takeaway": "Focus on long-term client relationships and honesty to achieve sustainable success."
+    },
+    {
+      "avatar_id": "team_leader",
+      "relevance": "Anne discusses the importance of team building and managing a growing business.",
+      "key_takeaway": "Building a team can help manage workload and facilitate business growth."
+    }
+  ],
+  "clip_worthy_moments": [
+    {
+      "timestamp": "00:05:03",
+      "end_timestamp": "00:06:07",
+      "quote": "Sometimes the most valuable advice a real estate agent can give is to walk away from a deal.",
+      "clip_type": "contrarian_take",
+      "why_clipworthy": "This challenges the conventional wisdom of always closing the deal.",
+      "suggested_hook": "Why saying 'no' could be the best advice you give your clients."
+    },
+    {
+      "timestamp": "00:15:08",
+      "end_timestamp": "00:16:56",
+      "quote": "I learned a very valuable lesson from that which is you never know.",
+      "clip_type": "emotional_resonance",
+      "why_clipworthy": "A personal story about taking risks and the unexpected rewards.",
+      "suggested_hook": "The surprising lesson I learned from a potential scam."
+    }
+  ],
+  "key_tactics": [
+    {
+      "tactic": "Advise clients honestly about property downsides",
+      "context": "Use this approach to build trust and long-term relationships.",
+      "timestamp": "00:05:03"
+    },
+    {
+      "tactic": "Create audience-centered social media content",
+      "context": "Focus on helpful information rather than self-promotion to engage your audience.",
+      "timestamp": "00:26:10"
+    }
+  ],
+  "quotable_insights": [
+    "Play the long game in real estate; honesty builds a reputation and client trust.",
+    "The best advice isn't always to close the deal; sometimes it's to walk away."
+  ],
+  "resources_mentioned": [
+    {
+      "type": "tool",
+      "name": "Real Geeks AI Connect",
+      "context": "Recommended for creating superior local market content."
+    },
+    {
+      "type": "tool",
+      "name": "corded.io",
+      "context": "Recommended for identifying agents looking to move brokerages."
+    }
+  ],
+  "episode_summary": "Anne Burkin shares her approach to real estate, emphasizing the importance of honesty and long-term client relationships. She discusses how advising clients against certain deals can build trust and lead to sustainable success. Anne also covers her strategies for creating engaging social media content and the value of networking with agents nationwide.",
+  "_metadata": {
+    "source_file": "2026-12-23_item9758_Anne-Burkin",
+    "analyzed_at": "2026-12-24T11:02:35.860339",
+    "provider": "openai",
+    "model": "gpt-4o"
+  }
+}
